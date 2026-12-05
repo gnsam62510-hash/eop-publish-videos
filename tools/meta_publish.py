@@ -78,19 +78,26 @@ def page_token():
 
 
 def post_fb(a):
+    # rupload.facebook.com cannot be used here: the proxy forces the system-user
+    # token onto it ("Supplied user is not the owner of this video"). Posting the
+    # vertical video to /{page}/videos with file_url publishes it as a Reel.
     pt = page_token()
-    s = call("POST", f"{G}/{PAGE_ID}/video_reels", {"upload_phase": "start", "access_token": pt})
-    vid = s["video_id"]
-    call("POST", f"https://rupload.facebook.com/video-upload/{V}/{vid}",
-         {"access_token": pt}, headers={"file_url": a.video_url, "Authorization": f"OAuth {pt}"})
-    params = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
-              "access_token": pt,
+    params = {"file_url": a.video_url, "access_token": pt,
               "description": open(a.fb_caption_file, encoding="utf-8").read()}
     if a.fb_title:
         params["title"] = a.fb_title
-    call("POST", f"{G}/{PAGE_ID}/video_reels", params)
-    return {"platform": "facebook", "id": vid,
-            "permalink": f"https://www.facebook.com/reel/{vid}"}
+    vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
+    t0 = time.time()
+    while time.time() - t0 < 600:
+        st = call("GET", f"{G}/{vid}", {"fields": "status,permalink_url", "access_token": pt})
+        ph = st.get("status", {}).get("publishing_phase", {})
+        if ph.get("publish_status") == "published":
+            return {"platform": "facebook", "id": vid,
+                    "permalink": "https://www.facebook.com" + st.get("permalink_url", f"/reel/{vid}/")}
+        if st.get("status", {}).get("video_status") == "error":
+            raise RuntimeError(f"FB video error: {st.get('status')}")
+        time.sleep(10)
+    raise RuntimeError(f"FB video {vid} not published after 600s")
 
 
 def main():
