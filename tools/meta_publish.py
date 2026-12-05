@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Post one finished EOP reel to Instagram (Trial Reel by default) and the Facebook Page
+through Meta's official Graph API.
+
+Auth: the token is NOT stored here. The cloud environment's network secret adds
+"Authorization: Bearer <page token>" to requests for graph.facebook.com /
+rupload.facebook.com. For local testing only, META_PAGE_TOKEN may be set instead.
+
+Usage:
+  python3 tools/meta_publish.py --video-url URL --cover-url URL \
+      --ig-caption-file ig.txt [--first-comment "..."] \
+      --fb-caption-file fb.txt [--fb-title "..."] [--ig-normal] [--only ig|fb] [--dry-run]
+Prints one JSON line per platform: {"platform":..,"id":..,"permalink":..} or {"error":..}.
+"""
+import argparse, json, os, sys, time, urllib.parse, urllib.request
+
+V = "v26.0"
+PAGE_ID = "536983366160288"          # EOP 線上英文家教
+IG_ID = "17841471492406521"          # eop_english
+G = f"https://graph.facebook.com/{V}"
+
+
+def call(method, url, params=None, headers=None, data=None):
+    h = dict(headers or {})
+    tok = os.environ.get("META_PAGE_TOKEN")
+    if tok:
+        h["Authorization"] = f"Bearer {tok}"
+    if params:
+        url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
+    req = urllib.request.Request(url, method=method, headers=h, data=data)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")
+        raise RuntimeError(f"HTTP {e.code} {method} {url.split('?')[0]}: {body[:500]}")
+
+
+def wait_container(cid, label, timeout=600):
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        st = call("GET", f"{G}/{cid}", {"fields": "status_code,status"})
+        code = st.get("status_code")
+        if code == "FINISHED":
+            return
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"{label} container {code}: {st.get('status')}")
+        time.sleep(10)
+    raise RuntimeError(f"{label} container not ready after {timeout}s")
+
+
+def post_ig(a):
+    params = {"media_type": "REELS", "video_url": a.video_url,
+              "caption": open(a.ig_caption_file, encoding="utf-8").read(),
+              "share_to_feed": "true"}
+    if a.cover_url:
+        params["cover_url"] = a.cover_url
+    if not a.ig_normal:
+        params["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
+    c = call("POST", f"{G}/{IG_ID}/media", params)
+    wait_container(c["id"], "IG")
+    m = call("POST", f"{G}/{IG_ID}/media_publish", {"creation_id": c["id"]})
+    mid = m["id"]
+    if a.first_comment:
+        call("POST", f"{G}/{mid}/comments", {"message": a.first_comment})
+    link = call("GET", f"{G}/{mid}", {"fields": "permalink"}).get("permalink")
+    return {"platform": "instagram", "trial": not a.ig_normal, "id": mid, "permalink": link}
+
+
+def post_fb(a):
+    s = call("POST", f"{G}/{PAGE_ID}/video_reels", {"upload_phase": "start"})
+    vid = s["video_id"]
+    call("POST", f"https://rupload.facebook.com/video-upload/{V}/{vid}",
+         headers={"file_url": a.video_url})
+    params = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+              "description": open(a.fb_caption_file, encoding="utf-8").read()}
+    if a.fb_title:
+        params["title"] = a.fb_title
+    call("POST", f"{G}/{PAGE_ID}/video_reels", params)
+    return {"platform": "facebook", "id": vid,
+            "permalink": f"https://www.facebook.com/reel/{vid}"}
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument("--video-url", required=True)
+    p.add_argument("--cover-url")
+    p.add_argument("--ig-caption-file")
+    p.add_argument("--first-comment")
+    p.add_argument("--fb-caption-file")
+    p.add_argument("--fb-title")
+    p.add_argument("--ig-normal", action="store_true", help="normal Reel instead of Trial Reel")
+    p.add_argument("--only", choices=["ig", "fb"])
+    p.add_argument("--dry-run", action="store_true", help="only check the token can see the Page and IG")
+    a = p.parse_args()
+    if a.dry_run:
+        print(json.dumps(call("GET", f"{G}/{PAGE_ID}",
+              {"fields": "name,instagram_business_account{username}"}), ensure_ascii=False))
+        return
+    for name, fn in (("ig", post_ig), ("fb", post_fb)):
+        if a.only and a.only != name:
+            continue
+        try:
+            print(json.dumps(fn(a), ensure_ascii=False), flush=True)
+        except Exception as e:
+            print(json.dumps({"platform": name, "error": str(e)}, ensure_ascii=False), flush=True)
+
+
+if __name__ == "__main__":
+    main()
