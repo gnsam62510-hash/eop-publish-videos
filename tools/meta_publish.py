@@ -33,7 +33,7 @@ def call(method, url, params=None, headers=None, data=None):
             return json.loads(r.read() or b"{}")
     except urllib.error.HTTPError as e:
         body = e.read().decode(errors="replace")
-        raise RuntimeError(f"HTTP {e.code} {method} {url.split('?')[0]}: {body[:500]}")
+        raise RuntimeError(f"HTTP {e.code} {method} {url.split('?')[0]}: {body[:500]}") from None
 
 
 def wait_container(cid, label, timeout=600):
@@ -67,12 +67,24 @@ def post_ig(a):
     return {"platform": "instagram", "trial": not a.ig_normal, "id": mid, "permalink": link}
 
 
+def page_token():
+    # Facebook Page endpoints (video_reels) refuse the system-user token and need a
+    # Page token. The proxy overwrites any Authorization header, so the Page token
+    # must travel as the access_token query parameter.
+    for pg in call("GET", f"{G}/me/accounts", {"fields": "id,access_token"}).get("data", []):
+        if pg["id"] == PAGE_ID:
+            return pg["access_token"]
+    raise RuntimeError("system user cannot see the Page token")
+
+
 def post_fb(a):
-    s = call("POST", f"{G}/{PAGE_ID}/video_reels", {"upload_phase": "start"})
+    pt = page_token()
+    s = call("POST", f"{G}/{PAGE_ID}/video_reels", {"upload_phase": "start", "access_token": pt})
     vid = s["video_id"]
     call("POST", f"https://rupload.facebook.com/video-upload/{V}/{vid}",
-         headers={"file_url": a.video_url})
+         {"access_token": pt}, headers={"file_url": a.video_url, "Authorization": f"OAuth {pt}"})
     params = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+              "access_token": pt,
               "description": open(a.fb_caption_file, encoding="utf-8").read()}
     if a.fb_title:
         params["title"] = a.fb_title
@@ -96,6 +108,9 @@ def main():
     if a.dry_run:
         print(json.dumps(call("GET", f"{G}/{PAGE_ID}",
               {"fields": "name,instagram_business_account{username}"}), ensure_ascii=False))
+        r = call("GET", f"{G}/{PAGE_ID}/video_reels", {"limit": 1, "fields": "id",
+                                                        "access_token": page_token()})
+        print(json.dumps({"page_token_ok": "data" in r}))
         return
     for name, fn in (("ig", post_ig), ("fb", post_fb)):
         if a.only and a.only != name:
