@@ -9,7 +9,7 @@ rupload.facebook.com. For local testing only, META_PAGE_TOKEN may be set instead
 Usage:
   python3 tools/meta_publish.py --video-url URL --cover-url URL \
       --ig-caption-file ig.txt [--first-comment "..."] \
-      --fb-caption-file fb.txt [--fb-title "..."] [--ig-normal] [--only ig|fb] [--dry-run]
+      --fb-caption-file fb.txt [--fb-title "..."] [--ig-normal] [--ai-generated] [--only ig|fb] [--dry-run]
 Prints one JSON line per platform: {"platform":..,"id":..,"permalink":..} or {"error":..}.
 """
 import argparse, json, os, sys, time, urllib.parse, urllib.request
@@ -57,6 +57,8 @@ def post_ig(a):
         params["cover_url"] = a.cover_url
     if not a.ig_normal:
         params["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
+    if a.ai_generated:
+        params["is_ai_generated"] = "true"
     c = call("POST", f"{G}/{IG_ID}/media", params)
     wait_container(c["id"], "IG")
     m = call("POST", f"{G}/{IG_ID}/media_publish", {"creation_id": c["id"]})
@@ -109,6 +111,7 @@ def main():
     p.add_argument("--fb-caption-file")
     p.add_argument("--fb-title")
     p.add_argument("--ig-normal", action="store_true", help="normal Reel instead of Trial Reel")
+    p.add_argument("--ai-generated", action="store_true", help="declare AI-made content on IG (use for AI drama)")
     p.add_argument("--only", choices=["ig", "fb"])
     p.add_argument("--dry-run", action="store_true", help="only check the token can see the Page and IG")
     a = p.parse_args()
