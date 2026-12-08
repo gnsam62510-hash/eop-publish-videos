@@ -120,12 +120,12 @@ def main():
         if a.ai_generated:
             post["is_ai_generated"] = True
         if a.draft:
-            post = {"upload_to_draft": True}
+            post["upload_to_draft"] = True  # keep caption and AI label on drafts too
         body = {"business_id": t["open_id"], "video_url": a.video_url, "post_info": post}
         if a.cover_url:
             body["custom_thumbnail_url"] = a.cover_url
         d = call("POST", "/business/video/publish/", body, token=t["access_token"])
-        print(json.dumps({"ok": True, "publish_id": d.get("share_id")}))
+        print(json.dumps({"ok": True, "publish_id": d.get("share_id") or d.get("publish_id"), "raw": d}, ensure_ascii=False))
     elif a.cmd == "status":
         t = load_token()
         print(json.dumps(call("GET", "/business/publish/status/", token=t["access_token"], query={"business_id": t["open_id"], "publish_id": a.publish_id}), ensure_ascii=False))
