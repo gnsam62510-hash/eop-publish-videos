@@ -88,7 +88,20 @@ def post_fb(a):
               "description": open(a.fb_caption_file, encoding="utf-8").read()}
     if a.fb_title:
         params["title"] = a.fb_title
-    vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
+    ai_label = None
+    if a.ai_generated:
+        # Not documented for Page videos (only IG media and Page video_stories),
+        # so try it and fall back to posting without it if Meta rejects the field.
+        try:
+            vid = call("POST", f"{G}/{PAGE_ID}/videos", dict(params, is_ai_generated="true"))["id"]
+            ai_label = "sent"
+        except RuntimeError as e:
+            if "is_ai_generated" not in str(e) and "(#100)" not in str(e):
+                raise
+            ai_label = "rejected: " + str(e)[:200]
+            vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
+    else:
+        vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
     t0 = time.time()
     while time.time() - t0 < 600:
         try:
@@ -100,7 +113,7 @@ def post_fb(a):
             continue
         ph = st.get("status", {}).get("publishing_phase", {})
         if ph.get("publish_status") == "published":
-            return {"platform": "facebook", "id": vid,
+            return {"platform": "facebook", "id": vid, "ai_label": ai_label,
                     "permalink": "https://www.facebook.com" + st.get("permalink_url", f"/reel/{vid}/")}
         if st.get("status", {}).get("video_status") == "error":
             raise RuntimeError(f"FB video error: {st.get('status')}")
