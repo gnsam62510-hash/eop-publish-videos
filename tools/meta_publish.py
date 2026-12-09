@@ -91,7 +91,13 @@ def post_fb(a):
     vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
     t0 = time.time()
     while time.time() - t0 < 600:
-        st = call("GET", f"{G}/{vid}", {"fields": "status,permalink_url", "access_token": pt})
+        try:
+            st = call("GET", f"{G}/{vid}", {"fields": "status,permalink_url", "access_token": pt})
+        except Exception:
+            # Right after the POST the new video can briefly read as "does not exist"
+            # (seen 2026-12-09): it was published anyway, so keep polling.
+            time.sleep(10)
+            continue
         ph = st.get("status", {}).get("publishing_phase", {})
         if ph.get("publish_status") == "published":
             return {"platform": "facebook", "id": vid,
@@ -122,6 +128,7 @@ def main():
                                                         "access_token": page_token()})
         print(json.dumps({"page_token_ok": "data" in r}))
         return
+    failed = False
     for name, fn in (("ig", post_ig), ("fb", post_fb)):
         if a.only and a.only != name:
             continue
@@ -129,6 +136,9 @@ def main():
             print(json.dumps(fn(a), ensure_ascii=False), flush=True)
         except Exception as e:
             print(json.dumps({"platform": name, "error": str(e)}, ensure_ascii=False), flush=True)
+            failed = True
+    if failed:
+        sys.exit(1)  # so publish_all.py records the platform as failed instead of ok
 
 
 if __name__ == "__main__":
