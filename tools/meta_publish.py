@@ -56,7 +56,9 @@ def post_ig(a):
     if a.cover_url:
         params["cover_url"] = a.cover_url
     if not a.ig_normal:
-        params["trial_params"] = json.dumps({"graduation_strategy": "MANUAL"})
+        # SS_PERFORMANCE = Instagram auto-shares the trial to followers if it does well in 72 h.
+        # MANUAL never reaches followers unless someone taps "share to everyone" in the app.
+        params["trial_params"] = json.dumps({"graduation_strategy": a.ig_graduation})
     if a.ai_generated:
         params["is_ai_generated"] = "true"
     c = call("POST", f"{G}/{IG_ID}/media", params)
@@ -130,6 +132,8 @@ def main():
     p.add_argument("--fb-caption-file")
     p.add_argument("--fb-title")
     p.add_argument("--ig-normal", action="store_true", help="normal Reel instead of Trial Reel")
+    p.add_argument("--ig-graduation", choices=["SS_PERFORMANCE", "MANUAL"], default="SS_PERFORMANCE",
+                   help="trial reel graduation: SS_PERFORMANCE (auto, default) or MANUAL")
     p.add_argument("--ai-generated", action="store_true", help="declare AI-made content on IG (use for AI drama)")
     p.add_argument("--only", choices=["ig", "fb"])
     p.add_argument("--dry-run", action="store_true", help="only check the token can see the Page and IG")
