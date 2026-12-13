@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """GitHub Actions only: unpack the single secret EOP_PUBLISH_SECRETS (a JSON object) into env vars.
 
-Keys: META_PAGE_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, TIKTOK_APP_ID, TIKTOK_APP_SECRET,
+Keys: META_TOKEN, YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN, TIKTOK_APP_ID, TIKTOK_APP_SECRET,
 TIKTOK_REFRESH_TOKEN, TIKTOK_OPEN_ID. Every value is masked in the logs; nothing is printed.
 """
 import json, os, sys, tempfile
@@ -13,7 +13,7 @@ try:
     s = json.loads(raw)
 except ValueError:
     sys.exit("secret EOP_PUBLISH_SECRETS is not valid JSON: paste the whole text again, including { and }")
-need = ["META_PAGE_TOKEN", "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
+need = ["META_TOKEN", "YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN",
         "TIKTOK_APP_ID", "TIKTOK_APP_SECRET", "TIKTOK_REFRESH_TOKEN", "TIKTOK_OPEN_ID"]
 miss = [k for k in need if not str(s.get(k, "")).strip()]
 if miss:

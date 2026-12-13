@@ -4,8 +4,8 @@ through Meta's official Graph API.
 
 Auth: the token is NOT stored here. In the Claude cloud environment the network secret adds
 "Authorization: Bearer <system-user token>" to requests for graph.facebook.com.
-On GitHub Actions (no proxy) set META_PAGE_TOKEN to the never-expiring Page token: it is sent
-as the access_token parameter and also works for the linked Instagram account.
+On GitHub Actions (no proxy) set META_TOKEN to a never-expiring token: either the system-user
+token (EOP Publisher) or the Page token. It is sent as the access_token parameter.
 
 Usage:
   python3 tools/meta_publish.py --video-url URL --cover-url URL \
@@ -21,9 +21,13 @@ IG_ID = "17841471492406521"          # eop_english
 G = f"https://graph.facebook.com/{V}"
 
 
+def env_token():
+    return (os.environ.get("META_TOKEN") or os.environ.get("META_PAGE_TOKEN") or "").strip()
+
+
 def call(method, url, params=None, headers=None, data=None):
     h = dict(headers or {})
-    tok = os.environ.get("META_PAGE_TOKEN", "").strip()
+    tok = env_token()
     if tok and "access_token" not in (params or {}):
         params = dict(params or {}, access_token=tok)
     if params:
