@@ -77,11 +77,17 @@ def post_ig(a):
 
 
 def page_token():
-    if os.environ.get("META_PAGE_TOKEN", "").strip():
-        return os.environ["META_PAGE_TOKEN"].strip()
     # Facebook Page endpoints (video_reels) refuse the system-user token and need a
     # Page token. The proxy overwrites any Authorization header, so the Page token
     # must travel as the access_token query parameter.
+    if env_token():
+        try:
+            for pg in call("GET", f"{G}/me/accounts", {"fields": "id,access_token"}).get("data", []):
+                if pg["id"] == PAGE_ID:
+                    return pg["access_token"]
+        except RuntimeError:
+            pass
+        return env_token()  # META_TOKEN is already the Page token (/me is the Page itself)
     for pg in call("GET", f"{G}/me/accounts", {"fields": "id,access_token"}).get("data", []):
         if pg["id"] == PAGE_ID:
             return pg["access_token"]
