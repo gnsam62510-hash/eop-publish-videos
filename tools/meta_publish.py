@@ -2,9 +2,10 @@
 """Post one finished EOP reel to Instagram (Trial Reel by default) and the Facebook Page
 through Meta's official Graph API.
 
-Auth: the token is NOT stored here. The cloud environment's network secret adds
-"Authorization: Bearer <page token>" to requests for graph.facebook.com /
-rupload.facebook.com. For local testing only, META_PAGE_TOKEN may be set instead.
+Auth: the token is NOT stored here. In the Claude cloud environment the network secret adds
+"Authorization: Bearer <system-user token>" to requests for graph.facebook.com.
+On GitHub Actions (no proxy) set META_PAGE_TOKEN to the never-expiring Page token: it is sent
+as the access_token parameter and also works for the linked Instagram account.
 
 Usage:
   python3 tools/meta_publish.py --video-url URL --cover-url URL \
@@ -22,9 +23,9 @@ G = f"https://graph.facebook.com/{V}"
 
 def call(method, url, params=None, headers=None, data=None):
     h = dict(headers or {})
-    tok = os.environ.get("META_PAGE_TOKEN")
-    if tok:
-        h["Authorization"] = f"Bearer {tok}"
+    tok = os.environ.get("META_PAGE_TOKEN", "").strip()
+    if tok and "access_token" not in (params or {}):
+        params = dict(params or {}, access_token=tok)
     if params:
         url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, method=method, headers=h, data=data)
@@ -72,6 +73,8 @@ def post_ig(a):
 
 
 def page_token():
+    if os.environ.get("META_PAGE_TOKEN", "").strip():
+        return os.environ["META_PAGE_TOKEN"].strip()
     # Facebook Page endpoints (video_reels) refuse the system-user token and need a
     # Page token. The proxy overwrites any Authorization header, so the Page token
     # must travel as the access_token query parameter.
