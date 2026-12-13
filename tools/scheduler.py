@@ -1,0 +1,241 @@
+#!/usr/bin/env python3
+"""Timed publisher that runs on GitHub Actions (no Claude involved).
+
+Every queued item is a folder at the repo root with a job.json that has "publish_at":
+  video:    <slug>/job.json  (same format as publish_all.py) + reel.mp4 + cover.png + caption files
+  carousel: <slug>/job.json  {"kind": "carousel", "images": ["carousel_01.jpg", ...],
+                              "ig_caption_file": "ig_caption.txt", "ai_images": true|false}
+  "publish_at": "2026-12-14 12:00"   (Taipei time)
+
+Commands:
+  run       post every item whose time has come (called every 10 minutes by the workflow)
+  validate  check every queued item (files present, brand rules) without posting
+  check     validate + connection dry-runs for Meta, YouTube and TikTok
+
+After a successful post: posted/<slug>.json gets the links, the item folder is deleted.
+After a failure: <slug>/FAILED.json is written (the item is never retried automatically, so nothing is
+posted twice), a GitHub issue is opened (GitHub e-mails the owner) and the run is marked failed.
+"""
+import datetime as dt, glob, json, os, re, subprocess, sys, time, urllib.request
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+TOOLS = os.path.join(ROOT, "tools")
+RAW = "https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main/"
+TPE = dt.timezone(dt.timedelta(hours=8))
+LATE_LIMIT_H = 3          # more than 3 h late (e.g. GitHub outage) -> don't post, ask a human
+VIDEO_PLATFORMS = {"ig", "fb", "youtube", "tiktok"}
+
+
+def now():
+    return dt.datetime.now(TPE)
+
+
+def parse_time(s):
+    return dt.datetime.strptime(s.strip(), "%Y-%m-%d %H:%M").replace(tzinfo=TPE)
+
+
+def queued():
+    for jp in sorted(glob.glob(os.path.join(ROOT, "*", "job.json"))):
+        d = os.path.dirname(jp)
+        yield os.path.basename(d), d, json.load(open(jp, encoding="utf-8"))
+
+
+def read(d, name):
+    return open(os.path.join(d, name), encoding="utf-8").read()
+
+
+def problems(slug, d, job):
+    """Brand rules Alex set. Any problem -> the item is not posted."""
+    p = []
+    try:
+        parse_time(job.get("publish_at", ""))
+    except ValueError:
+        p.append("publish_at 格式要是 'YYYY-MM-DD HH:MM'（台北時間）")
+    if job.get("kind") == "carousel":
+        imgs = job.get("images", [])
+        if not 2 <= len(imgs) <= 10:
+            p.append(f"圖文要 2–10 張，現在 {len(imgs)} 張")
+        for i in imgs:
+            if not i.lower().endswith((".jpg", ".jpeg")) or not os.path.exists(os.path.join(d, i)):
+                p.append(f"缺圖或不是 JPEG：{i}")
+        cap = read(d, job.get("ig_caption_file", "ig_caption.txt")) if os.path.exists(os.path.join(d, job.get("ig_caption_file", "ig_caption.txt"))) else ""
+        if not cap.strip():
+            p.append("缺 IG 說明文字")
+        if "ai_images" not in job:
+            p.append("job.json 要寫 ai_images: true/false")
+        elif job["ai_images"] and "圖片為 AI 生成" not in cap:
+            p.append("AI 畫的圖，說明欄要有「圖片為 AI 生成」")
+        for bad in ("母語人士", "保證"):
+            if bad in cap:
+                p.append(f"說明欄出現禁用字「{bad}」")
+        return p
+    plats = set(job.get("platforms", []))
+    if not plats or not plats <= VIDEO_PLATFORMS:
+        p.append(f"platforms 只能是 {sorted(VIDEO_PLATFORMS)}（影片不發 Threads）")
+    for k in [k for k in job if k.endswith("_file")]:
+        f = os.path.join(d, job[k])
+        if not os.path.exists(f) or not os.path.getsize(f):
+            p.append(f"缺檔或空檔：{job[k]}")
+    for k in ("video_url", "cover_url"):
+        if not job.get(k, "").startswith(RAW + slug + "/"):
+            p.append(f"{k} 要指向本倉庫的 {slug}/")
+        elif not os.path.exists(os.path.join(ROOT, job[k][len(RAW):])):
+            p.append(f"倉庫裡找不到 {job[k][len(RAW):]}")
+    if "ai_generated" not in job:
+        p.append("job.json 要寫 ai_generated: true/false")
+    elif job["ai_generated"]:
+        if "ig" in plats:
+            p.append("AI 短劇不發 IG（Alex 12/11 決定）")
+        if "fb" in plats and "AI 生成" not in read(d, job["fb_caption_file"]):
+            p.append("AI 短劇的 FB 文案要有「AI 生成」標示")
+    return p
+
+
+def run_py(args, timeout=1500):
+    r = subprocess.run([sys.executable] + args, capture_output=True, text=True, timeout=timeout)
+    return r.returncode, r.stdout.strip(), r.stderr.strip()
+
+
+def first_json(text, key):
+    for line in text.splitlines():
+        try:
+            j = json.loads(line)
+        except ValueError:
+            continue
+        if isinstance(j, dict) and j.get(key):
+            return j
+    return {}
+
+
+def tiktok_link(stdout):
+    pid = first_json(stdout, "publish_id").get("publish_id")
+    if not pid:
+        return None
+    for _ in range(12):  # TikTok needs a minute or two to finish processing
+        time.sleep(15)
+        code, out, _ = run_py([os.path.join(TOOLS, "tiktok_publish.py"), "status", "--publish-id", pid], 120)
+        ids = first_json(out, "post_ids").get("post_ids") if code == 0 else None
+        if ids:
+            return f"https://www.tiktok.com/@eop_english/video/{ids[0]}"
+    return "publish_id " + pid + "（TikTok 還在處理，連結稍後才有）"
+
+
+def post_video(slug, d, job):
+    jp = os.path.join(d, "job.json")
+    code, out, err = run_py([os.path.join(TOOLS, "publish_all.py"), "--job", jp])
+    res = json.load(open(jp + ".result.json")) if os.path.exists(jp + ".result.json") else {}
+    links, failed = {}, []
+    for plat in job["platforms"]:
+        r = res.get(plat, {})
+        if not r.get("ok"):
+            failed.append(f"{plat}: {(r.get('stdout', '') + ' ' + r.get('stderr', '')).strip()[-600:] or err[-600:]}")
+            continue
+        if plat in ("ig", "fb"):
+            links[plat] = first_json(r["stdout"], "permalink").get("permalink")
+        elif plat == "youtube":
+            links["yt"] = first_json(r["stdout"], "url").get("url")
+        else:
+            links["tiktok"] = tiktok_link(r["stdout"])
+    return links, failed, res
+
+
+def post_carousel(slug, d, job):
+    sys.path.insert(0, TOOLS)
+    import meta_publish as m
+    cap = read(d, job.get("ig_caption_file", "ig_caption.txt")).strip()
+    kids = [m.call("POST", f"{m.G}/{m.IG_ID}/media", {"image_url": RAW + f"{slug}/{i}", "is_carousel_item": "true"})["id"]
+            for i in job["images"]]
+    c = m.call("POST", f"{m.G}/{m.IG_ID}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": cap})["id"]
+    m.wait_container(c, "IG carousel", timeout=300)
+    mid = m.call("POST", f"{m.G}/{m.IG_ID}/media_publish", {"creation_id": c})["id"]
+    link = m.call("GET", f"{m.G}/{mid}", {"fields": "permalink"}).get("permalink")
+    return {"ig": link}, [], {"ig": {"ok": True, "id": mid}}
+
+
+def open_issue(title, body):
+    tok, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
+    if not (tok and repo):
+        print("ISSUE (not opened, no token):", title, body, file=sys.stderr)
+        return
+    req = urllib.request.Request(f"https://api.github.com/repos/{repo}/issues", method="POST",
+                                 data=json.dumps({"title": title, "body": body, "labels": ["發佈失敗"]}).encode(),
+                                 headers={"Authorization": f"Bearer {tok}", "Accept": "application/vnd.github+json"})
+    try:
+        urllib.request.urlopen(req, timeout=30)
+    except Exception as e:
+        print("could not open issue:", e, file=sys.stderr)
+
+
+def fail(slug, d, job, reasons, partial=None):
+    rec = {"slug": slug, "publish_at": job.get("publish_at"), "failed_at": now().isoformat(timespec="minutes"),
+           "reasons": reasons, "posted_so_far": partial or {}}
+    json.dump(rec, open(os.path.join(d, "FAILED.json"), "w"), ensure_ascii=False, indent=1)
+    done = {k: v for k, v in (partial or {}).items() if v}
+    body = (f"**{slug}**（原定 {job.get('publish_at')} 台北）沒有全部發成功，機器人已停下來、不會自己重發。\n\n"
+            + ("已經發出的平台：\n" + "\n".join(f"- {k}：{v}" for k, v in done.items()) + "\n\n" if done else "")
+            + "原因：\n" + "\n".join(f"- {r}" for r in reasons)
+            + "\n\n處理方式：請 Claude 看這個 issue。修好後刪掉 `" + slug + "/FAILED.json` 就會在下一輪（10 分鐘內）"
+              "只補發還沒成功的平台（已成功的會跳過，不會重複）。太晚而停下的，要補發就在 job.json 加 `\"allow_late\": true`"
+              "，或改 publish_at。")
+    open_issue(f"發佈失敗：{slug}", body)
+
+
+def cmd_run():
+    t, any_fail = now(), False
+    for slug, d, job in queued():
+        if os.path.exists(os.path.join(d, "FAILED.json")):
+            continue
+        try:
+            when = parse_time(job.get("publish_at", ""))
+        except ValueError:
+            when = None
+        if when and when > t:
+            continue
+        p = problems(slug, d, job)
+        if not p and t - when > dt.timedelta(hours=LATE_LIMIT_H) and not job.get("allow_late"):
+            p = [f"已經比原定時間晚了 {LATE_LIMIT_H} 小時以上（可能 GitHub 當時沒跑），要不要補發請 Alex 決定"]
+        if p:
+            fail(slug, d, job, p); any_fail = True; continue
+        print(f"posting {slug} ({job.get('kind', 'video')}, due {job['publish_at']})", flush=True)
+        try:
+            links, failed, res = (post_carousel if job.get("kind") == "carousel" else post_video)(slug, d, job)
+        except Exception as e:
+            links, failed, res = {}, [str(e)[:800]], {}
+        if failed:
+            fail(slug, d, job, failed, links); any_fail = True; continue
+        os.makedirs(os.path.join(ROOT, "posted"), exist_ok=True)
+        json.dump({"slug": slug, "kind": job.get("kind", "video"), "publish_at": job["publish_at"],
+                   "posted_at": now().isoformat(timespec="minutes"), "links": links, "results": res},
+                  open(os.path.join(ROOT, "posted", slug + ".json"), "w"), ensure_ascii=False, indent=1)
+        subprocess.run(["git", "rm", "-rq", "--", slug], cwd=ROOT, check=False)
+        subprocess.run(["rm", "-rf", "--", d], check=False)
+        print(json.dumps({"posted": slug, "links": links}, ensure_ascii=False), flush=True)
+    return 1 if any_fail else 0
+
+
+def cmd_validate():
+    bad = 0
+    for slug, d, job in queued():
+        p = problems(slug, d, job)
+        state = "FAILED（等人處理）" if os.path.exists(os.path.join(d, "FAILED.json")) else ("有問題" if p else "OK")
+        print(f"{job.get('publish_at', '?')}  {slug}  {state}" + "".join(f"\n   - {x}" for x in p))
+        bad += bool(p)
+    return 1 if bad else 0
+
+
+def cmd_check():
+    out = {"queue_ok": cmd_validate() == 0}
+    for name, args in (("meta", ["meta_publish.py", "--video-url", "x", "--dry-run"]),
+                       ("youtube", ["youtube_publish.py", "--dry-run"]),
+                       ("tiktok", ["tiktok_publish.py", "dry-run"])):
+        code, so, se = run_py([os.path.join(TOOLS, args[0])] + args[1:], 180)
+        out[name] = {"ok": code == 0, "out": (so + " " + se).strip()[-400:]}
+    out["checked_at"] = now().isoformat(timespec="minutes")
+    os.makedirs(os.path.join(ROOT, "status"), exist_ok=True)
+    json.dump(out, open(os.path.join(ROOT, "status", "last_check.json"), "w"), ensure_ascii=False, indent=1)
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+    return 0 if all(v["ok"] for k, v in out.items() if isinstance(v, dict)) else 1
+
+
+if __name__ == "__main__":
+    sys.exit({"run": cmd_run, "validate": cmd_validate, "check": cmd_check}[sys.argv[1]]())

@@ -2,9 +2,10 @@
 """Post one finished EOP reel to Instagram (Trial Reel by default) and the Facebook Page
 through Meta's official Graph API.
 
-Auth: the token is NOT stored here. The cloud environment's network secret adds
-"Authorization: Bearer <page token>" to requests for graph.facebook.com /
-rupload.facebook.com. For local testing only, META_PAGE_TOKEN may be set instead.
+Auth: the token is NOT stored here. In the Claude cloud environment the network secret adds
+"Authorization: Bearer <system-user token>" to requests for graph.facebook.com.
+On GitHub Actions (no proxy) set META_TOKEN to a never-expiring token: either the system-user
+token (EOP Publisher) or the Page token. It is sent as the access_token parameter.
 
 Usage:
   python3 tools/meta_publish.py --video-url URL --cover-url URL \
@@ -20,11 +21,15 @@ IG_ID = "17841471492406521"          # eop_english
 G = f"https://graph.facebook.com/{V}"
 
 
+def env_token():
+    return (os.environ.get("META_TOKEN") or os.environ.get("META_PAGE_TOKEN") or "").strip()
+
+
 def call(method, url, params=None, headers=None, data=None):
     h = dict(headers or {})
-    tok = os.environ.get("META_PAGE_TOKEN")
-    if tok:
-        h["Authorization"] = f"Bearer {tok}"
+    tok = env_token()
+    if tok and "access_token" not in (params or {}):
+        params = dict(params or {}, access_token=tok)
     if params:
         url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
     req = urllib.request.Request(url, method=method, headers=h, data=data)
@@ -72,6 +77,8 @@ def post_ig(a):
 
 
 def page_token():
+    if os.environ.get("META_PAGE_TOKEN", "").strip():
+        return os.environ["META_PAGE_TOKEN"].strip()
     # Facebook Page endpoints (video_reels) refuse the system-user token and need a
     # Page token. The proxy overwrites any Authorization header, so the Page token
     # must travel as the access_token query parameter.
@@ -90,13 +97,32 @@ def post_fb(a):
               "description": open(a.fb_caption_file, encoding="utf-8").read()}
     if a.fb_title:
         params["title"] = a.fb_title
-    vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
+    ai_label = None
+    if a.ai_generated:
+        # Not documented for Page videos (only IG media and Page video_stories),
+        # so try it and fall back to posting without it if Meta rejects the field.
+        try:
+            vid = call("POST", f"{G}/{PAGE_ID}/videos", dict(params, is_ai_generated="true"))["id"]
+            ai_label = "sent"
+        except RuntimeError as e:
+            if "is_ai_generated" not in str(e) and "(#100)" not in str(e):
+                raise
+            ai_label = "rejected: " + str(e)[:200]
+            vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
+    else:
+        vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
     t0 = time.time()
     while time.time() - t0 < 600:
-        st = call("GET", f"{G}/{vid}", {"fields": "status,permalink_url", "access_token": pt})
+        try:
+            st = call("GET", f"{G}/{vid}", {"fields": "status,permalink_url", "access_token": pt})
+        except Exception:
+            # Right after the POST the new video can briefly read as "does not exist"
+            # (seen 2026-12-09): it was published anyway, so keep polling.
+            time.sleep(10)
+            continue
         ph = st.get("status", {}).get("publishing_phase", {})
         if ph.get("publish_status") == "published":
-            return {"platform": "facebook", "id": vid,
+            return {"platform": "facebook", "id": vid, "ai_label": ai_label,
                     "permalink": "https://www.facebook.com" + st.get("permalink_url", f"/reel/{vid}/")}
         if st.get("status", {}).get("video_status") == "error":
             raise RuntimeError(f"FB video error: {st.get('status')}")
@@ -126,6 +152,7 @@ def main():
                                                         "access_token": page_token()})
         print(json.dumps({"page_token_ok": "data" in r}))
         return
+    failed = False
     for name, fn in (("ig", post_ig), ("fb", post_fb)):
         if a.only and a.only != name:
             continue
@@ -133,6 +160,9 @@ def main():
             print(json.dumps(fn(a), ensure_ascii=False), flush=True)
         except Exception as e:
             print(json.dumps({"platform": name, "error": str(e)}, ensure_ascii=False), flush=True)
+            failed = True
+    if failed:
+        sys.exit(1)  # so publish_all.py records the platform as failed instead of ok
 
 
 if __name__ == "__main__":
