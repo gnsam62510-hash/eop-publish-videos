@@ -1,8 +1,8 @@
 {
  "queue_ok": true,
  "meta": {
-  "ok": false,
-  "out": "work/eop-publish-videos/eop-publish-videos/tools/meta_publish.py\", line 41, in call\n    raise RuntimeError(f\"HTTP {e.code} {method} {url.split('?')[0]}: {body[:500]}\") from None\nRuntimeError: HTTP 400 GET https://graph.facebook.com/v26.0/me/accounts: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (accounts)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"AFxBJ5M2UK0UZsA23MgLII5\"}}"
+  "ok": true,
+  "out": "{\"name\": \"EOP 線上英文家教\", \"instagram_business_account\": {\"username\": \"eop_english\", \"id\": \"17841471492406521\"}, \"id\": \"536983366160288\"}\n{\"page_token_ok\": true}"
  },
  "youtube": {
   "ok": true,
@@ -12,5 +12,5 @@
   "ok": true,
   "out": "{\"ok\": true, \"scope\": \"comment.list,user.info.profile,user.info.stats,user.info.username,video.publish,video.upload,video.list,user.info.basic,biz.spark.auth,comment.list.manage,discovery.search.words,user.account.type,user.insights,video.insights\", \"refresh_valid_days\": 359}"
  },
- "checked_at": "2026-12-13T21:35+08:00"
+ "checked_at": "2026-12-13T21:38+08:00"
 }
