@@ -84,7 +84,9 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run publish.yml --ref main -R "${{ github.repository }}"
+        run: |
+          gh workflow run publish.yml --ref main -R "${{ github.repository }}"
+          gh workflow run stats.yml --ref main -R "${{ github.repository }}" || true   # daily stats; skips itself if already done today
       - name: 有錯就標成失敗（GitHub 會寄信）
         if: env.PUBLISH_FAILED == '1'
         run: exit 1
