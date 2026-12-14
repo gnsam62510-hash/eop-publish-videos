@@ -1,5 +1,5 @@
 {
- "collected_taipei": "2026-12-14 21:58",
+ "collected_taipei": "2026-12-14 22:14",
  "days": 60,
  "status": {
   "instagram": {
@@ -9,15 +9,15 @@
    "posts": 73
   },
   "facebook": {
-   "ok": false,
-   "level": "none",
-   "posts": 0,
-   "note": "ApiError: HTTP 400 https://graph.facebook.com/v21.0/me/accounts: {\"error\":{\"message\":\"(#100) Tried accessing nonexisting field (accounts)\",\"type\":\"OAuthException\",\"code\":100,\"fbtrace_id\":\"Aj0jw0NCyTR3Ld6mAi2Xo68\"}}"
+   "ok": true,
+   "level": "insights",
+   "note": "",
+   "posts": 70
   },
   "youtube": {
    "ok": true,
-   "level": "api",
-   "note": "YouTube 分析報表讀不到（平均觀看秒數會空白）：HTTP 403 https://youtubeanalytics.googleapis.com/v2/reports: {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"YouTube Analytics API has not been used in project ",
+   "level": "analytics",
+   "note": "",
    "posts": 68
   },
   "tiktok": {
@@ -38,9 +38,9 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
-   "views": 20,
-   "reach": 6,
+   "collected_taipei": "2026-12-14 22:14",
+   "views": 28,
+   "reach": 7,
    "saves": 0,
    "shares": 0
   },
@@ -52,11 +52,11 @@
    "link": "https://www.youtube.com/shorts/b3e5vT1hNgU",
    "media_type": "short",
    "duration_s": 40,
-   "views": 767,
+   "views": 826,
    "likes": 13,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -66,11 +66,11 @@
    "link": "https://www.youtube.com/shorts/quKPPH3Q3jc",
    "media_type": "short",
    "duration_s": 31,
-   "views": 637,
+   "views": 735,
    "likes": 9,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "tiktok",
@@ -80,17 +80,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7719098073326046465",
    "media_type": "video",
    "duration_s": 39.43,
-   "views": 45,
+   "views": 46,
    "reach": 0,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "avg_watch_s": 8.75,
-   "hold_3s_pct": 58,
-   "full_watch_pct": 3.77,
+   "avg_watch_s": 8.44,
+   "hold_3s_pct": 56,
+   "full_watch_pct": 3.51,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -99,16 +99,32 @@
    "title": "Hit it off 是打它？幫朋友牽線結果沒火花，就會聽到這句🤔 字面像「打它」😂 hit it off 的意思是「很",
    "link": "https://www.instagram.com/reel/Dg7MSJxg1Mu/",
    "media_type": "reel",
-   "likes": 1,
+   "likes": 2,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
-   "views": 99,
+   "collected_taipei": "2026-12-14 22:14",
+   "views": 109,
    "reach": 85,
    "saves": 2,
    "shares": 2,
    "avg_watch_s": 11.91,
-   "hold_3s_pct": 52.9
+   "hold_3s_pct": 57.7
+  },
+  {
+   "platform": "facebook",
+   "id": "1516976417026160",
+   "published_taipei": "2026-12-14 18:02",
+   "title": "Hit it off 是打它？幫朋友牽線結果沒火花，就會聽到這句🤔 字面像「打它」😂 hit it off 的意思是「很",
+   "link": "https://www.facebook.com/reel/1516976417026160/",
+   "media_type": "reel",
+   "duration_s": 39.43,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 0
   },
   {
    "platform": "tiktok",
@@ -118,17 +134,33 @@
    "link": "https://www.tiktok.com/@eop_english/video/7719097708115529012",
    "media_type": "video",
    "duration_s": 30.25,
-   "views": 43,
+   "views": 45,
    "reach": 0,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avg_watch_s": 3.85,
-   "hold_3s_pct": 31,
+   "avg_watch_s": 4.47,
+   "hold_3s_pct": 35,
    "full_watch_pct": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
+  },
+  {
+   "platform": "facebook",
+   "id": "1654111702284061",
+   "published_taipei": "2026-12-14 18:00",
+   "title": "他在辦公室講電話超大聲，主管說 Keep it down，他竟然整個人蹲到地上繼續講？📞 Keep it down 到底",
+   "link": "https://www.facebook.com/reel/1654111702284061/",
+   "media_type": "reel",
+   "duration_s": 30.25,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 0
   },
   {
    "platform": "instagram",
@@ -140,13 +172,29 @@
    "likes": 3,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 114,
    "reach": 105,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 8.29,
    "hold_3s_pct": 50
+  },
+  {
+   "platform": "facebook",
+   "id": "1982839909351235",
+   "published_taipei": "2026-12-14 14:47",
+   "title": "Third wheel 是第三個輪子？朋友約會硬拉你去，你就是這個🤔 不是第三個輪子😂 third wheel 的意思是",
+   "link": "https://www.facebook.com/reel/1982839909351235/",
+   "media_type": "reel",
+   "duration_s": 41.67,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 0
   },
   {
    "platform": "youtube",
@@ -160,7 +208,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "tiktok",
@@ -170,7 +218,7 @@
    "link": "https://www.tiktok.com/@eop_english/video/7719009099786030356",
    "media_type": "video",
    "duration_s": 41.69,
-   "views": 97,
+   "views": 98,
    "reach": 0,
    "likes": 3,
    "comments": 0,
@@ -180,7 +228,7 @@
    "hold_3s_pct": 37,
    "full_watch_pct": 4.46,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -194,7 +242,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "tiktok",
@@ -204,9 +252,9 @@
    "link": "https://www.tiktok.com/@eop_english/video/7719004851048418612",
    "media_type": "video",
    "duration_s": 31.8,
-   "views": 226,
+   "views": 231,
    "reach": 0,
-   "likes": 11,
+   "likes": 12,
    "comments": 1,
    "shares": 0,
    "saves": 4,
@@ -214,7 +262,23 @@
    "hold_3s_pct": 44,
    "full_watch_pct": 2.24,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
+  },
+  {
+   "platform": "facebook",
+   "id": "1147130374794429",
+   "published_taipei": "2026-12-14 12:00",
+   "title": "主管離開前說 Keep an eye on the soup，他竟然在鍋子上貼一顆眼睛？👀 Keep an eye on",
+   "link": "https://www.facebook.com/reel/1147130374794429/",
+   "media_type": "reel",
+   "duration_s": 31.8,
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 3.53
   },
   {
    "platform": "instagram",
@@ -226,7 +290,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 117,
    "reach": 47,
    "saves": 2,
@@ -242,7 +306,7 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 160,
    "reach": 54,
    "saves": 0,
@@ -260,7 +324,7 @@
    "likes": 8,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "tiktok",
@@ -280,7 +344,7 @@
    "hold_3s_pct": 62,
    "full_watch_pct": 0.89,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -292,13 +356,29 @@
    "likes": 21,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1250,
    "reach": 1140,
    "saves": 6,
    "shares": 4,
    "avg_watch_s": 10.89,
    "hold_3s_pct": 64.7
+  },
+  {
+   "platform": "facebook",
+   "id": "1190681229996324",
+   "published_taipei": "2026-12-13 18:01",
+   "title": "報價寄出去了，同事問進度，英文怎麼說「現在看他們了」？👇 英文可以說 The ball is in their cour",
+   "link": "https://www.facebook.com/reel/1190681229996324/",
+   "media_type": "reel",
+   "duration_s": 50.27,
+   "views": 15,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 3.64
   },
   {
    "platform": "instagram",
@@ -310,7 +390,7 @@
    "likes": 8,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 249,
    "reach": 98,
    "saves": 2,
@@ -328,7 +408,7 @@
    "likes": 23,
    "comments": 1,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "tiktok",
@@ -348,7 +428,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 1.5,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -360,13 +440,29 @@
    "likes": 6,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 135,
    "reach": 121,
    "saves": 2,
    "shares": 2,
    "avg_watch_s": 14.52,
    "hold_3s_pct": 52
+  },
+  {
+   "platform": "facebook",
+   "id": "1709321854104455",
+   "published_taipei": "2026-12-13 12:06",
+   "title": "Out of the blue 是藍色外面？朋友突然丟出一個消息，這時就能說這句🤔 字面是「藍色的外面」😂 out of",
+   "link": "https://www.facebook.com/reel/1709321854104455/",
+   "media_type": "reel",
+   "duration_s": 47.27,
+   "views": 21,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 3.26
   },
   {
    "platform": "youtube",
@@ -380,7 +476,7 @@
    "likes": 13,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "tiktok",
@@ -400,7 +496,23 @@
    "hold_3s_pct": 41,
    "full_watch_pct": 1,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
+  },
+  {
+   "platform": "facebook",
+   "id": "1844885453225324",
+   "published_taipei": "2026-12-13 12:00",
+   "title": "吃完飯她說 Let's split the bill，他竟然真的把帳單撕成兩半？🧾 Split the bill 到底什",
+   "link": "https://www.facebook.com/reel/1844885453225324/",
+   "media_type": "reel",
+   "duration_s": 31.6,
+   "views": 50,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.48
   },
   {
    "platform": "instagram",
@@ -412,7 +524,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 148,
    "reach": 55,
    "saves": 2,
@@ -429,8 +541,11 @@
    "views": 1345,
    "likes": 12,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 18,
+   "full_watch_pct": 41.42,
+   "shares": 1
   },
   {
    "platform": "tiktok",
@@ -450,7 +565,7 @@
    "hold_3s_pct": 50,
    "full_watch_pct": 1.66,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -462,13 +577,29 @@
    "likes": 35,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1188,
    "reach": 1086,
    "saves": 5,
    "shares": 6,
    "avg_watch_s": 9.94,
    "hold_3s_pct": 60.5
+  },
+  {
+   "platform": "facebook",
+   "id": "1644800073580895",
+   "published_taipei": "2026-12-12 12:06",
+   "title": "Sweet tooth 是甜甜的牙齒？電影《旺卡》的巧克力大亨們一開口就唱這句🤔 不是甜甜的牙齒😂 have a swe",
+   "link": "https://www.facebook.com/reel/1644800073580895/",
+   "media_type": "reel",
+   "duration_s": 43.1,
+   "views": 1,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 0.5
   },
   {
    "platform": "youtube",
@@ -481,8 +612,11 @@
    "views": 1150,
    "likes": 20,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 18,
+   "full_watch_pct": 58.4,
+   "shares": 0
   },
   {
    "platform": "tiktok",
@@ -502,7 +636,23 @@
    "hold_3s_pct": 43,
    "full_watch_pct": 1.33,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
+  },
+  {
+   "platform": "facebook",
+   "id": "1332047885720702",
+   "published_taipei": "2026-12-12 12:01",
+   "title": "主管開車來接他，搖下車窗說 Hop in，他竟然一路跳過來撲進車窗？🐰🚗 Hop in 到底什麼意思？ 不是「跳進來」😂",
+   "link": "https://www.facebook.com/reel/1332047885720702/",
+   "media_type": "reel",
+   "duration_s": 30.46,
+   "views": 46,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.12
   },
   {
    "platform": "instagram",
@@ -514,7 +664,7 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 266,
    "reach": 103,
    "saves": 4,
@@ -530,7 +680,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 194,
    "reach": 68,
    "saves": 0,
@@ -547,8 +697,11 @@
    "views": 1245,
    "likes": 22,
    "comments": 1,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 22,
+   "full_watch_pct": 47.37,
+   "shares": 5
   },
   {
    "platform": "tiktok",
@@ -568,7 +721,23 @@
    "hold_3s_pct": 57,
    "full_watch_pct": 1.9,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
+  },
+  {
+   "platform": "facebook",
+   "id": "29670574782554452",
+   "published_taipei": "2026-12-11 18:02",
+   "title": "Cold feet 是腳很冷？婚禮、換工作之前，突然說這句是什麼意思？🤔 字面是「腳很冷」😂 get cold feet",
+   "link": "https://www.facebook.com/reel/29670574782554452/",
+   "media_type": "reel",
+   "duration_s": 46.67,
+   "views": 14,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 11.28
   },
   {
    "platform": "instagram",
@@ -580,7 +749,7 @@
    "likes": 26,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1213,
    "reach": 1091,
    "saves": 9,
@@ -599,8 +768,11 @@
    "views": 1264,
    "likes": 26,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 20,
+   "full_watch_pct": 66.22,
+   "shares": 0
   },
   {
    "platform": "tiktok",
@@ -616,11 +788,27 @@
    "comments": 0,
    "shares": 0,
    "saves": 4,
-   "avg_watch_s": 7.18,
+   "avg_watch_s": 7.2,
    "hold_3s_pct": 40,
-   "full_watch_pct": 2.06,
+   "full_watch_pct": 2.05,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
+  },
+  {
+   "platform": "facebook",
+   "id": "1652443183588593",
+   "published_taipei": "2026-12-11 12:00",
+   "title": "室友說 Time to hit the books，他真的對書出拳？🥊 hit the books 到底是什麼意思？ 不",
+   "link": "https://www.facebook.com/reel/1652443183588593/",
+   "media_type": "reel",
+   "duration_s": 30.83,
+   "views": 36,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 5.13
   },
   {
    "platform": "instagram",
@@ -632,7 +820,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 231,
    "reach": 76,
    "saves": 1,
@@ -648,7 +836,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 205,
    "reach": 73,
    "saves": 1,
@@ -664,11 +852,27 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 205,
    "reach": 74,
    "saves": 0,
    "shares": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "30097064136566165",
+   "published_taipei": "2026-12-10 18:39",
+   "title": "📌 老闆誇你 You really went the extra mile，你會去買跑鞋嗎？😂 3 句存起來： ✔ Yo",
+   "link": "https://www.facebook.com/reel/30097064136566165/",
+   "media_type": "reel",
+   "duration_s": 43.2,
+   "views": 228,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 3.22
   },
   {
    "platform": "youtube",
@@ -681,8 +885,11 @@
    "views": 1298,
    "likes": 14,
    "comments": 1,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 21,
+   "full_watch_pct": 48.62,
+   "shares": 6
   },
   {
    "platform": "tiktok",
@@ -702,7 +909,7 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 6.78,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -714,13 +921,29 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 159,
    "reach": 137,
    "saves": 2,
    "shares": 0,
    "avg_watch_s": 8.68,
    "hold_3s_pct": 50.4
+  },
+  {
+   "platform": "facebook",
+   "id": "1690370212734996",
+   "published_taipei": "2026-12-10 18:02",
+   "title": "同事說老闆要請大家出國，你只想回一句英文：真的假的？👇 英文會說 You're pulling my leg，字面是「你",
+   "link": "https://www.facebook.com/reel/1690370212734996/",
+   "media_type": "reel",
+   "duration_s": 44.13,
+   "views": 18,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 14.11
   },
   {
    "platform": "youtube",
@@ -733,8 +956,11 @@
    "views": 528,
    "likes": 11,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 25,
+   "full_watch_pct": 82.58,
+   "shares": 3
   },
   {
    "platform": "tiktok",
@@ -754,7 +980,7 @@
    "hold_3s_pct": 47,
    "full_watch_pct": 1.59,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -766,13 +992,29 @@
    "likes": 5,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 310,
    "reach": 283,
    "saves": 4,
    "shares": 1,
-   "avg_watch_s": 6.57,
+   "avg_watch_s": 6.58,
    "hold_3s_pct": 48.1
+  },
+  {
+   "platform": "facebook",
+   "id": "29956511927286244",
+   "published_taipei": "2026-12-10 12:01",
+   "title": "加班到快崩潰，主管拍拍他說 Hang in there，他真的跑去吊單槓？😂 Hang in there 到底什麼意思？",
+   "link": "https://www.facebook.com/reel/29956511927286244/",
+   "media_type": "reel",
+   "duration_s": 30.67,
+   "views": 16,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 3.82
   },
   {
    "platform": "youtube",
@@ -785,8 +1027,11 @@
    "views": 1354,
    "likes": 14,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 22,
+   "full_watch_pct": 46.37,
+   "shares": 2
   },
   {
    "platform": "tiktok",
@@ -806,7 +1051,7 @@
    "hold_3s_pct": 53,
    "full_watch_pct": 3.16,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -818,13 +1063,29 @@
    "likes": 5,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 132,
    "reach": 124,
    "saves": 2,
    "shares": 0,
    "avg_watch_s": 6.86,
    "hold_3s_pct": 51.6
+  },
+  {
+   "platform": "facebook",
+   "id": "1141054062126651",
+   "published_taipei": "2026-12-09 18:01",
+   "title": "Keep me posted 是叫你把我貼到公布欄？🤔 上班常聽到的 Keep me posted，不是「把我貼出去」😂",
+   "link": "https://www.facebook.com/reel/1141054062126651/",
+   "media_type": "reel",
+   "duration_s": 47.2,
+   "views": 12,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 4.57
   },
   {
    "platform": "youtube",
@@ -837,8 +1098,11 @@
    "views": 1530,
    "likes": 17,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 21,
+   "full_watch_pct": 48.19,
+   "shares": 9
   },
   {
    "platform": "tiktok",
@@ -858,7 +1122,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 3.38,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -870,13 +1134,29 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 157,
    "reach": 136,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 7.34,
    "hold_3s_pct": 42.2
+  },
+  {
+   "platform": "facebook",
+   "id": "1153701050695977",
+   "published_taipei": "2026-12-09 13:02",
+   "title": "工作漏接了，英文怎麼主動認錯？外國人用一個運動梗👇 英文可以說 I dropped the ball，字面是「球沒接住」",
+   "link": "https://www.facebook.com/reel/1153701050695977/",
+   "media_type": "reel",
+   "duration_s": 44.03,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 0
   },
   {
    "platform": "youtube",
@@ -889,8 +1169,11 @@
    "views": 1331,
    "likes": 23,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 29,
+   "full_watch_pct": 51.87,
+   "shares": 7
   },
   {
    "platform": "tiktok",
@@ -900,7 +1183,7 @@
    "link": "https://www.tiktok.com/@eop_english/video/7717149747143789830",
    "media_type": "video",
    "duration_s": 55.33,
-   "views": 318,
+   "views": 319,
    "reach": 317,
    "likes": 16,
    "comments": 0,
@@ -910,7 +1193,7 @@
    "hold_3s_pct": 55,
    "full_watch_pct": 3.7,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -922,13 +1205,29 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 161,
    "reach": 135,
    "saves": 2,
    "shares": 0,
    "avg_watch_s": 9.03,
    "hold_3s_pct": 36.8
+  },
+  {
+   "platform": "facebook",
+   "id": "29629024813385514",
+   "published_taipei": "2026-12-09 12:01",
+   "title": "同事說主管年底「應該」會調薪，外國同事只回了一句英文，到底是什麼意思？👇 I wouldn't hold my brea",
+   "link": "https://www.facebook.com/reel/29629024813385514/",
+   "media_type": "reel",
+   "duration_s": 55.33,
+   "views": 13,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.73
   },
   {
    "platform": "youtube",
@@ -941,8 +1240,11 @@
    "views": 1450,
    "likes": 29,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 24,
+   "full_watch_pct": 49.63,
+   "shares": 13
   },
   {
    "platform": "tiktok",
@@ -962,7 +1264,7 @@
    "hold_3s_pct": 55,
    "full_watch_pct": 2.5,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -974,13 +1276,29 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 151,
    "reach": 122,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 6.2,
    "hold_3s_pct": 35.2
+  },
+  {
+   "platform": "facebook",
+   "id": "1814364926502918",
+   "published_taipei": "2026-12-09 09:01",
+   "title": "改了三版又被打槍，英文怎麼嘆「又要從頭來過」？😮‍💨 計畫泡湯、一切重來時，英文可以說 Back to square o",
+   "link": "https://www.facebook.com/reel/1814364926502918/",
+   "media_type": "reel",
+   "duration_s": 49.3,
+   "views": 45,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 5.05
   },
   {
    "platform": "tiktok",
@@ -1000,7 +1318,7 @@
    "hold_3s_pct": 63,
    "full_watch_pct": 1.69,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -1013,8 +1331,11 @@
    "views": 1357,
    "likes": 19,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 16,
+   "full_watch_pct": 40.26,
+   "shares": 0
   },
   {
    "platform": "instagram",
@@ -1026,13 +1347,29 @@
    "likes": 28,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1393,
    "reach": 1212,
    "saves": 8,
    "shares": 8,
    "avg_watch_s": 9.06,
    "hold_3s_pct": 58.1
+  },
+  {
+   "platform": "facebook",
+   "id": "1188285510426789",
+   "published_taipei": "2026-12-06 04:28",
+   "title": "聚餐完同事約續攤，外國同事只回 I'm beat，是說他被打敗了？👇 I'm beat 不是「我被打敗了」😂 是「我累壞",
+   "link": "https://www.facebook.com/reel/1188285510426789/",
+   "media_type": "reel",
+   "duration_s": 40.2,
+   "views": 45,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 7.78
   },
   {
    "platform": "youtube",
@@ -1045,8 +1382,11 @@
    "views": 1022,
    "likes": 12,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 15,
+   "full_watch_pct": 50.94,
+   "shares": 1
   },
   {
    "platform": "tiktok",
@@ -1066,7 +1406,7 @@
    "hold_3s_pct": 27,
    "full_watch_pct": 3.37,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -1079,8 +1419,11 @@
    "views": 1182,
    "likes": 16,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 26,
+   "full_watch_pct": 60.21,
+   "shares": 4
   },
   {
    "platform": "tiktok",
@@ -1100,7 +1443,7 @@
    "hold_3s_pct": 34,
    "full_watch_pct": 1.78,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1112,13 +1455,45 @@
    "likes": 9,
    "comments": 2,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 508,
    "reach": 453,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 14.04,
    "hold_3s_pct": 49.7
+  },
+  {
+   "platform": "facebook",
+   "id": "1162432862837819",
+   "published_taipei": "2026-12-05 19:47",
+   "title": "開會討論到一半卡住，老闆突然說 Let's take this offline，全場安靜——他到底要大家做什麼？🤔 不是",
+   "link": "https://www.facebook.com/reel/1162432862837819/",
+   "media_type": "reel",
+   "duration_s": 30.6,
+   "views": 0,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 0
+  },
+  {
+   "platform": "facebook",
+   "id": "1881395223286277",
+   "published_taipei": "2026-12-05 19:46",
+   "title": "📌 老闆誇你 You really went the extra mile，你會去買跑鞋嗎？😂 3 句存起來： ✔ Yo",
+   "link": "https://www.facebook.com/reel/1881395223286277/",
+   "media_type": "reel",
+   "duration_s": 43.2,
+   "views": 17,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 11.96
   },
   {
    "platform": "instagram",
@@ -1130,7 +1505,7 @@
    "likes": 3,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 161,
    "reach": 144,
    "saves": 0,
@@ -1149,8 +1524,11 @@
    "views": 1818,
    "likes": 44,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 25,
+   "full_watch_pct": 45.76,
+   "shares": 12
   },
   {
    "platform": "tiktok",
@@ -1170,7 +1548,7 @@
    "hold_3s_pct": 61,
    "full_watch_pct": 3.46,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1182,13 +1560,29 @@
    "likes": 1,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 171,
    "reach": 141,
    "saves": 2,
    "shares": 2,
    "avg_watch_s": 10.03,
    "hold_3s_pct": 52.9
+  },
+  {
+   "platform": "facebook",
+   "id": "1854436419139507",
+   "published_taipei": "2026-12-05 12:01",
+   "title": "派對上，她笑著對業界大亨說 I'd love to pick your brain，她要挑對方的腦？👇 Pick you",
+   "link": "https://www.facebook.com/reel/1854436419139507/",
+   "media_type": "reel",
+   "duration_s": 54.47,
+   "views": 848,
+   "likes": 5,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 10.77
   },
   {
    "platform": "instagram",
@@ -1200,13 +1594,29 @@
    "likes": 3,
    "comments": 2,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 236,
    "reach": 190,
    "saves": 3,
    "shares": 1,
    "avg_watch_s": 9.82,
    "hold_3s_pct": 54.5
+  },
+  {
+   "platform": "facebook",
+   "id": "4650035745277544",
+   "published_taipei": "2026-12-04 23:30",
+   "title": "你跟外國同事道謝，他只回一句 Don't mention it——是叫你別再提了嗎？👇 Don't mention it",
+   "link": "https://www.facebook.com/reel/4650035745277544/",
+   "media_type": "reel",
+   "duration_s": 50.43,
+   "views": 327,
+   "likes": 3,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 7.38
   },
   {
    "platform": "youtube",
@@ -1219,8 +1629,11 @@
    "views": 1327,
    "likes": 10,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 17,
+   "full_watch_pct": 33.43,
+   "shares": 0
   },
   {
    "platform": "tiktok",
@@ -1240,7 +1653,23 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 0.8,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
+  },
+  {
+   "platform": "facebook",
+   "id": "1138679902488511",
+   "published_taipei": "2026-12-04 23:25",
+   "title": "你跟外國同事道謝，他只回一句 Don't mention it——是叫你別再提了嗎？👇 Don't mention it",
+   "link": "https://www.facebook.com/reel/1138679902488511/",
+   "media_type": "reel",
+   "duration_s": 50.43,
+   "views": 377,
+   "likes": 5,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 6.5
   },
   {
    "platform": "youtube",
@@ -1253,8 +1682,11 @@
    "views": 1348,
    "likes": 29,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 26,
+   "full_watch_pct": 49.87,
+   "shares": 7
   },
   {
    "platform": "tiktok",
@@ -1274,7 +1706,7 @@
    "hold_3s_pct": 47,
    "full_watch_pct": 3,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1286,13 +1718,29 @@
    "likes": 42,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1587,
    "reach": 1424,
    "saves": 16,
    "shares": 3,
    "avg_watch_s": 12.23,
    "hold_3s_pct": 52
+  },
+  {
+   "platform": "facebook",
+   "id": "1430141185862737",
+   "published_taipei": "2026-11-30 17:44",
+   "title": "同事神秘兮兮說他知道一個大八卦，大家急著催他快講，外國同事會用哪句英文？👇 Spill the beans 不是「把豆子",
+   "link": "https://www.facebook.com/reel/1430141185862737/",
+   "media_type": "reel",
+   "duration_s": 53.94,
+   "views": 505,
+   "likes": 4,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.47
   },
   {
    "platform": "youtube",
@@ -1305,8 +1753,11 @@
    "views": 1167,
    "likes": 23,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 18,
+   "full_watch_pct": 43.67,
+   "shares": 0
   },
   {
    "platform": "tiktok",
@@ -1326,7 +1777,7 @@
    "hold_3s_pct": 32,
    "full_watch_pct": 3.44,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1338,13 +1789,29 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 190,
    "reach": 172,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 5.07,
    "hold_3s_pct": 37
+  },
+  {
+   "platform": "facebook",
+   "id": "2317690402193705",
+   "published_taipei": "2026-11-21 19:29",
+   "title": "📌 老闆問 Are we all on the same page? 你翻筆記本找頁數？😂 3 句存起來： ✔ Are ",
+   "link": "https://www.facebook.com/reel/2317690402193705/",
+   "media_type": "reel",
+   "duration_s": 42.58,
+   "views": 474,
+   "likes": 2,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 6.69
   },
   {
    "platform": "youtube",
@@ -1357,8 +1824,11 @@
    "views": 930,
    "likes": 22,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 43,
+   "full_watch_pct": 95.25,
+   "shares": 3
   },
   {
    "platform": "tiktok",
@@ -1378,7 +1848,7 @@
    "hold_3s_pct": 42,
    "full_watch_pct": 1.28,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1390,13 +1860,29 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 161,
    "reach": 147,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 8.91,
    "hold_3s_pct": 47.2
+  },
+  {
+   "platform": "facebook",
+   "id": "2708665352978915",
+   "published_taipei": "2026-11-20 18:39",
+   "title": "📌 老闆說 keep me in the loop，你會每五分鐘跑去報告一次嗎？😂 這 3 句職場英文存起來： ✔ Ke",
+   "link": "https://www.facebook.com/reel/2708665352978915/",
+   "media_type": "reel",
+   "duration_s": 44.96,
+   "views": 583,
+   "likes": 7,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 9.23
   },
   {
    "platform": "youtube",
@@ -1409,8 +1895,11 @@
    "views": 1160,
    "likes": 36,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 23,
+   "full_watch_pct": 47.55,
+   "shares": 7
   },
   {
    "platform": "tiktok",
@@ -1430,7 +1919,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 4.58,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1442,13 +1931,29 @@
    "likes": 50,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1776,
    "reach": 1594,
    "saves": 11,
    "shares": 2,
    "avg_watch_s": 12.76,
    "hold_3s_pct": 64.7
+  },
+  {
+   "platform": "facebook",
+   "id": "1891327765635828",
+   "published_taipei": "2026-11-19 21:15",
+   "title": "去外國朋友家吃飯，菜一上桌，主人笑著說了一句英文，大家就動起來了，你知道他說什麼嗎？👇 Dig in 不是叫你「開始挖」",
+   "link": "https://www.facebook.com/reel/1891327765635828/",
+   "media_type": "reel",
+   "duration_s": 48.63,
+   "views": 611,
+   "likes": 10,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 9.32
   },
   {
    "platform": "youtube",
@@ -1461,8 +1966,11 @@
    "views": 1233,
    "likes": 27,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 28,
+   "full_watch_pct": 59.29,
+   "shares": 1
   },
   {
    "platform": "tiktok",
@@ -1482,7 +1990,7 @@
    "hold_3s_pct": 55,
    "full_watch_pct": 3.04,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1494,13 +2002,29 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 235,
    "reach": 192,
    "saves": 2,
    "shares": 0,
    "avg_watch_s": 9.33,
    "hold_3s_pct": 50.3
+  },
+  {
+   "platform": "facebook",
+   "id": "3208360412693468",
+   "published_taipei": "2026-11-18 15:22",
+   "title": "📌 開會講到一半，突然想不起客戶的名字，卡在那邊好尷尬，這 3 句英文存起來： ✔ It‘s on the tip of",
+   "link": "https://www.facebook.com/reel/3208360412693468/",
+   "media_type": "reel",
+   "duration_s": 47.1,
+   "views": 1152,
+   "likes": 14,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.85
   },
   {
    "platform": "youtube",
@@ -1513,8 +2037,11 @@
    "views": 1106,
    "likes": 29,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 23,
+   "full_watch_pct": 51.96,
+   "shares": 3
   },
   {
    "platform": "tiktok",
@@ -1534,7 +2061,7 @@
    "hold_3s_pct": 55,
    "full_watch_pct": 3.51,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1546,13 +2073,29 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 349,
    "reach": 263,
    "saves": 2,
    "shares": 0,
    "avg_watch_s": 7.29,
    "hold_3s_pct": 53.5
+  },
+  {
+   "platform": "facebook",
+   "id": "2238419987556409",
+   "published_taipei": "2026-11-17 10:47",
+   "title": "同事被主管念完，整個人垂頭喪氣走回座位，你想用一句英文幫他打氣，可以怎麼說？👇 Keep your chin up＝「別",
+   "link": "https://www.facebook.com/reel/2238419987556409/",
+   "media_type": "reel",
+   "duration_s": 45.8,
+   "views": 602,
+   "likes": 5,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 9.37
   },
   {
    "platform": "tiktok",
@@ -1572,7 +2115,7 @@
    "hold_3s_pct": 58,
    "full_watch_pct": 3.93,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -1585,8 +2128,11 @@
    "views": 1284,
    "likes": 32,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 22,
+   "full_watch_pct": 48.39,
+   "shares": 1
   },
   {
    "platform": "instagram",
@@ -1598,13 +2144,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 218,
    "reach": 192,
    "saves": 3,
    "shares": 0,
    "avg_watch_s": 6.28,
    "hold_3s_pct": 41.9
+  },
+  {
+   "platform": "facebook",
+   "id": "1711621660334798",
+   "published_taipei": "2026-11-16 10:59",
+   "title": "📌 想約外國同事一起去吃個東西，又不想講得太正式？這 3 句英文存起來： Grab a bite＝「去吃點東西」，指輕鬆",
+   "link": "https://www.facebook.com/reel/1711621660334798/",
+   "media_type": "reel",
+   "duration_s": 45.3,
+   "views": 407,
+   "likes": 6,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 9.56
   },
   {
    "platform": "tiktok",
@@ -1624,7 +2186,7 @@
    "hold_3s_pct": 65,
    "full_watch_pct": 4.51,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -1637,8 +2199,11 @@
    "views": 1503,
    "likes": 45,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 28,
+   "full_watch_pct": 62.75,
+   "shares": 5
   },
   {
    "platform": "instagram",
@@ -1650,13 +2215,29 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 262,
    "reach": 216,
    "saves": 6,
    "shares": 1,
    "avg_watch_s": 9.3,
    "hold_3s_pct": 47.4
+  },
+  {
+   "platform": "facebook",
+   "id": "1166361282616940",
+   "published_taipei": "2026-11-15 17:09",
+   "title": "開會主管突然點你問數字，手邊沒資料，第一句可以先說哪句英文？👇 Off the top of my head＝沒查資料、",
+   "link": "https://www.facebook.com/reel/1166361282616940/",
+   "media_type": "reel",
+   "duration_s": 45.88,
+   "views": 71395,
+   "likes": 1063,
+   "comments": 4,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 16.51
   },
   {
    "platform": "youtube",
@@ -1669,8 +2250,11 @@
    "views": 298,
    "likes": 8,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 46,
+   "full_watch_pct": 108.7,
+   "shares": 0
   },
   {
    "platform": "tiktok",
@@ -1690,7 +2274,7 @@
    "hold_3s_pct": 35,
    "full_watch_pct": 1.69,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1702,7 +2286,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 174,
    "reach": 142,
    "saves": 1,
@@ -1720,13 +2304,45 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 59,
    "reach": 46,
    "saves": 0,
    "shares": 0,
    "avg_watch_s": 10.5,
    "hold_3s_pct": 27.7
+  },
+  {
+   "platform": "facebook",
+   "id": "935846186130606",
+   "published_taipei": "2026-11-14 15:04",
+   "title": "📌 老闆問 Got a ballpark figure for me?，你第一個想到棒球場嗎？⚾ 這 3 句存起來： ✔",
+   "link": "https://www.facebook.com/reel/935846186130606/",
+   "media_type": "reel",
+   "duration_s": 42.21,
+   "views": 307,
+   "likes": 1,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 6.09
+  },
+  {
+   "platform": "facebook",
+   "id": "1692553969249969",
+   "published_taipei": "2026-11-14 15:04",
+   "title": "📌 提案被打回票，老闆說 back to the drawing board，這 3 句職場英文存起來： ✔ Looks",
+   "link": "https://www.facebook.com/reel/1692553969249969/",
+   "media_type": "reel",
+   "duration_s": 42.84,
+   "views": 89,
+   "likes": 2,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 13.11
   },
   {
    "platform": "tiktok",
@@ -1746,7 +2362,7 @@
    "hold_3s_pct": 31,
    "full_watch_pct": 2.04,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -1759,8 +2375,11 @@
    "views": 185,
    "likes": 7,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 27,
+   "full_watch_pct": 63.95,
+   "shares": 0
   },
   {
    "platform": "youtube",
@@ -1773,8 +2392,11 @@
    "views": 1078,
    "likes": 26,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 26,
+   "full_watch_pct": 55.6,
+   "shares": 1
   },
   {
    "platform": "tiktok",
@@ -1794,7 +2416,7 @@
    "hold_3s_pct": 56,
    "full_watch_pct": 5.79,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1806,13 +2428,29 @@
    "likes": 40,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1482,
    "reach": 1290,
    "saves": 4,
    "shares": 4,
    "avg_watch_s": 12.24,
    "hold_3s_pct": 55
+  },
+  {
+   "platform": "facebook",
+   "id": "1635188571681260",
+   "published_taipei": "2026-11-12 18:23",
+   "title": "📌 早上要叫人起床，這 3 句英文存起來： 室友大喊 Rise and shine 是什麼意思？＝起床囉！（不是叫你升起",
+   "link": "https://www.facebook.com/reel/1635188571681260/",
+   "media_type": "reel",
+   "duration_s": 47.27,
+   "views": 314,
+   "likes": 2,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 13.4
   },
   {
    "platform": "youtube",
@@ -1825,8 +2463,11 @@
    "views": 1218,
    "likes": 35,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 29,
+   "full_watch_pct": 61.88,
+   "shares": 6
   },
   {
    "platform": "tiktok",
@@ -1846,7 +2487,7 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 9.04,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1858,13 +2499,29 @@
    "likes": 44,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1613,
    "reach": 1451,
    "saves": 20,
    "shares": 6,
    "avg_watch_s": 11.05,
    "hold_3s_pct": 56.5
+  },
+  {
+   "platform": "facebook",
+   "id": "1663606085219374",
+   "published_taipei": "2026-11-11 14:05",
+   "title": "📌 在外面巧遇同事，第一句不知道要說什麼？這 3 句英文存起來： ✔ Fancy seeing you here.（真巧",
+   "link": "https://www.facebook.com/reel/1663606085219374/",
+   "media_type": "reel",
+   "duration_s": 47.48,
+   "views": 321,
+   "likes": 1,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 11.35
   },
   {
    "platform": "youtube",
@@ -1877,8 +2534,11 @@
    "views": 577,
    "likes": 22,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 25,
+   "full_watch_pct": 71.65,
+   "shares": 5
   },
   {
    "platform": "tiktok",
@@ -1898,7 +2558,7 @@
    "hold_3s_pct": 44,
    "full_watch_pct": 2.51,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -1910,13 +2570,29 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 213,
    "reach": 193,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 5.53,
    "hold_3s_pct": 25.3
+  },
+  {
+   "platform": "facebook",
+   "id": "1700216238478806",
+   "published_taipei": "2026-11-10 21:39",
+   "title": "Please contact with me 哪裡錯？這 3 句職場英文，寄出前先檢查 📌 ✗ Please conta",
+   "link": "https://www.facebook.com/reel/1700216238478806/",
+   "media_type": "reel",
+   "duration_s": 35.8,
+   "views": 254,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 6.47
   },
   {
    "platform": "tiktok",
@@ -1936,7 +2612,7 @@
    "hold_3s_pct": 58,
    "full_watch_pct": 3.41,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -1949,8 +2625,11 @@
    "views": 1311,
    "likes": 42,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 29,
+   "full_watch_pct": 53.02,
+   "shares": 5
   },
   {
    "platform": "instagram",
@@ -1962,13 +2641,29 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 290,
    "reach": 209,
    "saves": 3,
    "shares": 0,
    "avg_watch_s": 9.99,
    "hold_3s_pct": 38.8
+  },
+  {
+   "platform": "facebook",
+   "id": "1487531623263972",
+   "published_taipei": "2026-11-10 10:56",
+   "title": "📌 朋友講出你的心聲，這 3 句英文存起來： 外國朋友回我 You can say that again 是什麼意思？＝",
+   "link": "https://www.facebook.com/reel/1487531623263972/",
+   "media_type": "reel",
+   "duration_s": 55.5,
+   "views": 311,
+   "likes": 2,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 12.01
   },
   {
    "platform": "tiktok",
@@ -1988,7 +2683,7 @@
    "hold_3s_pct": 49,
    "full_watch_pct": 5.68,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2001,8 +2696,11 @@
    "views": 399,
    "likes": 11,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 20,
+   "full_watch_pct": 78.79,
+   "shares": 0
   },
   {
    "platform": "instagram",
@@ -2014,13 +2712,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 225,
    "reach": 182,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 7.28,
    "hold_3s_pct": 38.6
+  },
+  {
+   "platform": "facebook",
+   "id": "1139038315644209",
+   "published_taipei": "2026-11-09 16:32",
+   "title": "海關問 Anything to declare? 是要我宣布什麼？😅 先猜 A 還是 B，答案在下面 👇 答案是 B：d",
+   "link": "https://www.facebook.com/reel/1139038315644209/",
+   "media_type": "reel",
+   "duration_s": 25.27,
+   "views": 68,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 19.41
   },
   {
    "platform": "tiktok",
@@ -2040,7 +2754,7 @@
    "hold_3s_pct": 50,
    "full_watch_pct": 5.3,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2053,8 +2767,11 @@
    "views": 1106,
    "likes": 16,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 26,
+   "full_watch_pct": 56.12,
+   "shares": 2
   },
   {
    "platform": "instagram",
@@ -2066,13 +2783,29 @@
    "likes": 49,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1825,
    "reach": 1641,
    "saves": 12,
    "shares": 11,
    "avg_watch_s": 9.8,
    "hold_3s_pct": 56.6
+  },
+  {
+   "platform": "facebook",
+   "id": "2263102534253018",
+   "published_taipei": "2026-11-08 16:49",
+   "title": "📌 答應別人的事一忙就忘了，這 3 句英文存起來： 朋友說 It slipped my mind 是什麼意思？＝一時忘了",
+   "link": "https://www.facebook.com/reel/2263102534253018/",
+   "media_type": "reel",
+   "duration_s": 47.25,
+   "views": 75,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 10.79
   },
   {
    "platform": "tiktok",
@@ -2092,7 +2825,7 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 4.55,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2105,8 +2838,11 @@
    "views": 1572,
    "likes": 47,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 27,
+   "full_watch_pct": 63.33,
+   "shares": 7
   },
   {
    "platform": "tiktok",
@@ -2126,7 +2862,7 @@
    "hold_3s_pct": 60,
    "full_watch_pct": 3.64,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2139,8 +2875,11 @@
    "views": 1337,
    "likes": 27,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 27,
+   "full_watch_pct": 53.16,
+   "shares": 2
   },
   {
    "platform": "instagram",
@@ -2152,13 +2891,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 277,
    "reach": 222,
    "saves": 1,
    "shares": 1,
    "avg_watch_s": 9.09,
    "hold_3s_pct": 52.4
+  },
+  {
+   "platform": "facebook",
+   "id": "1635559757920403",
+   "published_taipei": "2026-11-07 21:12",
+   "title": "📌 開會一直被繞圈子，這 3 句英文存起來： Let’s cut to the chase 是什麼意思？＝別繞圈子了，直",
+   "link": "https://www.facebook.com/reel/1635559757920403/",
+   "media_type": "reel",
+   "duration_s": 50.23,
+   "views": 612,
+   "likes": 4,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 11.67
   },
   {
    "platform": "instagram",
@@ -2170,13 +2925,29 @@
    "likes": 6,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 274,
    "reach": 201,
    "saves": 2,
    "shares": 4,
    "avg_watch_s": 9.41,
    "hold_3s_pct": 49.3
+  },
+  {
+   "platform": "facebook",
+   "id": "1593237105438014",
+   "published_taipei": "2026-11-05 22:32",
+   "title": "📌 出國吃飯被店家招待，這 3 句英文存起來： 老闆說 It‘s on the house 是什麼意思？＝店家請客，這份",
+   "link": "https://www.facebook.com/reel/1593237105438014/",
+   "media_type": "reel",
+   "duration_s": 42.54,
+   "views": 252,
+   "likes": 5,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.72
   },
   {
    "platform": "tiktok",
@@ -2196,7 +2967,7 @@
    "hold_3s_pct": 40,
    "full_watch_pct": 4.08,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2209,8 +2980,11 @@
    "views": 348,
    "likes": 12,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 25,
+   "full_watch_pct": 59.48,
+   "shares": 2
   },
   {
    "platform": "instagram",
@@ -2222,13 +2996,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 166,
    "reach": 131,
    "saves": 0,
    "shares": 0,
    "avg_watch_s": 4.87,
    "hold_3s_pct": 26.6
+  },
+  {
+   "platform": "facebook",
+   "id": "2029579054396915",
+   "published_taipei": "2026-11-05 14:25",
+   "title": "📌 同事急著做決定的時候，這 3 句英文存起來： ✔ Hold your horses.（先別急、緩一緩） ✔ Slow",
+   "link": "https://www.facebook.com/reel/2029579054396915/",
+   "media_type": "reel",
+   "duration_s": 42.54,
+   "views": 78,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 11.15
   },
   {
    "platform": "youtube",
@@ -2241,8 +3031,11 @@
    "views": 207,
    "likes": 15,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 35,
+   "full_watch_pct": 67.66,
+   "shares": 1
   },
   {
    "platform": "tiktok",
@@ -2262,7 +3055,7 @@
    "hold_3s_pct": 48,
    "full_watch_pct": 7.04,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2274,13 +3067,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 202,
    "reach": 163,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 5.49,
    "hold_3s_pct": 29.3
+  },
+  {
+   "platform": "facebook",
+   "id": "3556507817842373",
+   "published_taipei": "2026-11-04 11:01",
+   "title": "朋友問「等一下要幹嘛？」你還不想決定，英文一句就能帶過👇 Let’s play it by ear.＝先不把計畫定死，到",
+   "link": "https://www.facebook.com/reel/3556507817842373/",
+   "media_type": "reel",
+   "duration_s": 52.48,
+   "views": 66,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 13.29
   },
   {
    "platform": "youtube",
@@ -2293,8 +3102,11 @@
    "views": 905,
    "likes": 16,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 32,
+   "full_watch_pct": 81.26,
+   "shares": 5
   },
   {
    "platform": "tiktok",
@@ -2314,7 +3126,7 @@
    "hold_3s_pct": 45,
    "full_watch_pct": 8.46,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2326,13 +3138,29 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 201,
    "reach": 179,
    "saves": 0,
    "shares": 0,
    "avg_watch_s": 6.96,
    "hold_3s_pct": 40.2
+  },
+  {
+   "platform": "facebook",
+   "id": "4399339010357019",
+   "published_taipei": "2026-11-03 21:53",
+   "title": "想請假被外國主管拒絕，她只回了一句英文，到底什麼意思？👇 My hands are tied＝「我也沒辦法、做不了主」，",
+   "link": "https://www.facebook.com/reel/4399339010357019/",
+   "media_type": "reel",
+   "duration_s": 39.33,
+   "views": 165,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 7.85
   },
   {
    "platform": "youtube",
@@ -2345,8 +3173,11 @@
    "views": 1337,
    "likes": 23,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 23,
+   "full_watch_pct": 42.04,
+   "shares": 2
   },
   {
    "platform": "tiktok",
@@ -2366,7 +3197,7 @@
    "hold_3s_pct": 52,
    "full_watch_pct": 4.82,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2378,13 +3209,29 @@
    "likes": 13,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 437,
    "reach": 385,
    "saves": 2,
    "shares": 3,
    "avg_watch_s": 24.09,
    "hold_3s_pct": 58.8
+  },
+  {
+   "platform": "facebook",
+   "id": "2251963102039413",
+   "published_taipei": "2026-11-03 21:50",
+   "title": "朋友傳來新外套截圖，說 That‘s a steal，你是不是以為要你去偷？😳 That’s a steal.＝這價錢太",
+   "link": "https://www.facebook.com/reel/2251963102039413/",
+   "media_type": "reel",
+   "duration_s": 54.27,
+   "views": 78,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 9.02
   },
   {
    "platform": "tiktok",
@@ -2404,7 +3251,7 @@
    "hold_3s_pct": 29,
    "full_watch_pct": 3.42,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2417,8 +3264,11 @@
    "views": 52,
    "likes": 0,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 5,
+   "full_watch_pct": 169.58,
+   "shares": 0
   },
   {
    "platform": "instagram",
@@ -2430,7 +3280,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 249,
    "reach": 157,
    "saves": 2,
@@ -2448,13 +3298,45 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 196,
    "reach": 169,
    "saves": 2,
    "shares": 0,
    "avg_watch_s": 5.37,
    "hold_3s_pct": 24.7
+  },
+  {
+   "platform": "facebook",
+   "id": "2625067854624392",
+   "published_taipei": "2026-11-02 12:26",
+   "title": "When pigs fly 是豬會飛的時候？🐷 外國同事回我這句，其實是在酸：「那根本不會發生啦」，就像中文說「除非太陽",
+   "link": "https://www.facebook.com/reel/2625067854624392/",
+   "media_type": "reel",
+   "duration_s": 4,
+   "views": 33,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 2.82
+  },
+  {
+   "platform": "facebook",
+   "id": "2251113399005343",
+   "published_taipei": "2026-11-02 12:26",
+   "title": "I’m all set 是「我都設定好了」？🤔 其實是「我好了／不用了，這樣就夠了」（AI 主持人示範）。 ✔ I’m ",
+   "link": "https://www.facebook.com/reel/2251113399005343/",
+   "media_type": "reel",
+   "duration_s": 55.62,
+   "views": 154,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 7.75
   },
   {
    "platform": "youtube",
@@ -2467,8 +3349,11 @@
    "views": 625,
    "likes": 20,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 33,
+   "full_watch_pct": 59.78,
+   "shares": 4
   },
   {
    "platform": "tiktok",
@@ -2488,7 +3373,7 @@
    "hold_3s_pct": 40,
    "full_watch_pct": 6.53,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2501,8 +3386,11 @@
    "views": 1261,
    "likes": 26,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 21,
+   "full_watch_pct": 44.59,
+   "shares": 1
   },
   {
    "platform": "tiktok",
@@ -2522,7 +3410,7 @@
    "hold_3s_pct": 61,
    "full_watch_pct": 5.01,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2534,13 +3422,29 @@
    "likes": 45,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1674,
    "reach": 1535,
    "saves": 21,
    "shares": 10,
    "avg_watch_s": 9.74,
    "hold_3s_pct": 50.5
+  },
+  {
+   "platform": "facebook",
+   "id": "1951368406222395",
+   "published_taipei": "2026-11-01 17:59",
+   "title": "📌 聚餐散場想先走，這 3 句英文存起來： Let’s hit the road.＝我們該走了、該出發了（不是「打馬路」",
+   "link": "https://www.facebook.com/reel/1951368406222395/",
+   "media_type": "reel",
+   "duration_s": 48.32,
+   "views": 106,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 10.08
   },
   {
    "platform": "youtube",
@@ -2553,8 +3457,11 @@
    "views": 1282,
    "likes": 15,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 15,
+   "full_watch_pct": 35.99,
+   "shares": 5
   },
   {
    "platform": "tiktok",
@@ -2574,7 +3481,7 @@
    "hold_3s_pct": 49,
    "full_watch_pct": 2.02,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2586,13 +3493,29 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 202,
    "reach": 175,
    "saves": 1,
    "shares": 3,
    "avg_watch_s": 5.22,
    "hold_3s_pct": 37.9
+  },
+  {
+   "platform": "facebook",
+   "id": "1816908916299933",
+   "published_taipei": "2026-11-01 17:48",
+   "title": "Give me a hand 是要你把手給他？😅 give me a hand＝幫我一下（不是「把手給我」）。請別人出點",
+   "link": "https://www.facebook.com/reel/1816908916299933/",
+   "media_type": "reel",
+   "duration_s": 42.52,
+   "views": 53,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.15
   },
   {
    "platform": "youtube",
@@ -2605,8 +3528,11 @@
    "views": 1527,
    "likes": 44,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 23,
+   "full_watch_pct": 42.54,
+   "shares": 6
   },
   {
    "platform": "tiktok",
@@ -2626,7 +3552,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 4.87,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2638,13 +3564,29 @@
    "likes": 65,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1371,
    "reach": 1238,
    "saves": 16,
    "shares": 11,
    "avg_watch_s": 9.56,
    "hold_3s_pct": 56.6
+  },
+  {
+   "platform": "facebook",
+   "id": "1668799491552299",
+   "published_taipei": "2026-10-31 11:32",
+   "title": "早上 8 點，你傳訊息跟主管請病假，只會說 I’m sick 嗎？😅 under the weather＝身體有點不舒服",
+   "link": "https://www.facebook.com/reel/1668799491552299/",
+   "media_type": "reel",
+   "duration_s": 54.08,
+   "views": 149,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.44
   },
   {
    "platform": "youtube",
@@ -2657,8 +3599,11 @@
    "views": 1320,
    "likes": 28,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 21,
+   "full_watch_pct": 42.8,
+   "shares": 3
   },
   {
    "platform": "tiktok",
@@ -2678,7 +3623,7 @@
    "hold_3s_pct": 58,
    "full_watch_pct": 3.95,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2690,13 +3635,29 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 205,
    "reach": 172,
    "saves": 2,
    "shares": 2,
    "avg_watch_s": 9.53,
    "hold_3s_pct": 42.2
+  },
+  {
+   "platform": "facebook",
+   "id": "1019027927881344",
+   "published_taipei": "2026-10-31 11:27",
+   "title": "業務講了一小時，要你今天就簽約，你只會說 I‘ll think about it 嗎？😅 Let me sleep on",
+   "link": "https://www.facebook.com/reel/1019027927881344/",
+   "media_type": "reel",
+   "duration_s": 50.23,
+   "views": 155,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 8.8
   },
   {
    "platform": "tiktok",
@@ -2716,7 +3677,7 @@
    "hold_3s_pct": 61,
    "full_watch_pct": 5.97,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2729,8 +3690,11 @@
    "views": 1217,
    "likes": 20,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 18,
+   "full_watch_pct": 39.96,
+   "shares": 3
   },
   {
    "platform": "instagram",
@@ -2742,13 +3706,29 @@
    "likes": 47,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1568,
    "reach": 1430,
    "saves": 15,
    "shares": 4,
    "avg_watch_s": 9.03,
    "hold_3s_pct": 54.2
+  },
+  {
+   "platform": "facebook",
+   "id": "2359337018147249",
+   "published_taipei": "2026-10-30 21:21",
+   "title": "尾牙吃到第三輪，主管還在幫你夾菜，你只會說 I’m full 嗎？🍽️ I‘m stuffed.＝我吃超飽了（不是「我是",
+   "link": "https://www.facebook.com/reel/2359337018147249/",
+   "media_type": "reel",
+   "duration_s": 46.6,
+   "views": 31,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 14.59
   },
   {
    "platform": "youtube",
@@ -2761,8 +3741,11 @@
    "views": 1454,
    "likes": 32,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 35,
+   "full_watch_pct": 69.45,
+   "shares": 7
   },
   {
    "platform": "tiktok",
@@ -2782,7 +3765,7 @@
    "hold_3s_pct": 57,
    "full_watch_pct": 4.05,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2794,13 +3777,29 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 190,
    "reach": 159,
    "saves": 1,
    "shares": 1,
    "avg_watch_s": 7.37,
    "hold_3s_pct": 37.5
+  },
+  {
+   "platform": "facebook",
+   "id": "1686110563206642",
+   "published_taipei": "2026-10-30 21:14",
+   "title": "No hard feelings 是什麼意思？不是「沒有硬的感覺」，是「別放在心上、沒有不愉快」🤝 吵完架、拒絕別人、搶",
+   "link": "https://www.facebook.com/reel/1686110563206642/",
+   "media_type": "reel",
+   "duration_s": 50.39,
+   "views": 65,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 11.04
   },
   {
    "platform": "tiktok",
@@ -2820,7 +3819,7 @@
    "hold_3s_pct": 57,
    "full_watch_pct": 2.24,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2833,8 +3832,11 @@
    "views": 1376,
    "likes": 29,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 31,
+   "full_watch_pct": 56.54,
+   "shares": 3
   },
   {
    "platform": "instagram",
@@ -2846,13 +3848,29 @@
    "likes": 38,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1983,
    "reach": 1735,
    "saves": 18,
    "shares": 10,
    "avg_watch_s": 14.37,
    "hold_3s_pct": 62
+  },
+  {
+   "platform": "facebook",
+   "id": "1556633446220289",
+   "published_taipei": "2026-10-29 12:26",
+   "title": "「不用找了」英文怎麼說？不是 No need to find 🚕 外國人真正說的只有三個字：Keep the chang",
+   "link": "https://www.facebook.com/reel/1556633446220289/",
+   "media_type": "reel",
+   "duration_s": 54.29,
+   "views": 690,
+   "likes": 2,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 10.54
   },
   {
    "platform": "youtube",
@@ -2865,8 +3883,11 @@
    "views": 1294,
    "likes": 43,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 25,
+   "full_watch_pct": 53.13,
+   "shares": 3
   },
   {
    "platform": "tiktok",
@@ -2886,7 +3907,7 @@
    "hold_3s_pct": 54,
    "full_watch_pct": 6.24,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2898,13 +3919,29 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 212,
    "reach": 163,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 5.64,
    "hold_3s_pct": 34.6
+  },
+  {
+   "platform": "facebook",
+   "id": "1667551924810771",
+   "published_taipei": "2026-10-29 10:25",
+   "title": "揪團英文怎麼說？同事揪聚餐，想參加別再說 I also want to join，外國人更常說 Count me in ",
+   "link": "https://www.facebook.com/reel/1667551924810771/",
+   "media_type": "reel",
+   "duration_s": 47.67,
+   "views": 43,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 6.31
   },
   {
    "platform": "youtube",
@@ -2917,8 +3954,11 @@
    "views": 420,
    "likes": 12,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 38,
+   "full_watch_pct": 67.97,
+   "shares": 2
   },
   {
    "platform": "tiktok",
@@ -2938,7 +3978,7 @@
    "hold_3s_pct": 43,
    "full_watch_pct": 3.57,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -2950,13 +3990,29 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 152,
    "reach": 138,
    "saves": 1,
    "shares": 0,
    "avg_watch_s": 8.13,
    "hold_3s_pct": 31.3
+  },
+  {
+   "platform": "facebook",
+   "id": "1642166367692849",
+   "published_taipei": "2026-10-28 19:32",
+   "title": "下班老闆說 let’s call it a day，不是叫你打電話 ☎️ 「今天就到這裡、收工」英文就是 call it",
+   "link": "https://www.facebook.com/reel/1642166367692849/",
+   "media_type": "reel",
+   "duration_s": 55.68,
+   "views": 77,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 7.68
   },
   {
    "platform": "tiktok",
@@ -2976,7 +4032,7 @@
    "hold_3s_pct": 57,
    "full_watch_pct": 4.7,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -2989,8 +4045,11 @@
    "views": 1985,
    "likes": 45,
    "comments": 1,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 28,
+   "full_watch_pct": 62.83,
+   "shares": 6
   },
   {
    "platform": "instagram",
@@ -3002,13 +4061,29 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 261,
    "reach": 203,
    "saves": 1,
    "shares": 6,
    "avg_watch_s": 9.17,
    "hold_3s_pct": 38.4
+  },
+  {
+   "platform": "facebook",
+   "id": "1524682616358035",
+   "published_taipei": "2026-10-28 14:08",
+   "title": "not my cup of tea 是什麼意思？不是在講茶，是「不是我的菜」☕ It’s not my cup of t",
+   "link": "https://www.facebook.com/reel/1524682616358035/",
+   "media_type": "reel",
+   "duration_s": 45.14,
+   "views": 25,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 28.95
   },
   {
    "platform": "tiktok",
@@ -3028,7 +4103,7 @@
    "hold_3s_pct": 52,
    "full_watch_pct": 4.55,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3041,8 +4116,11 @@
    "views": 1466,
    "likes": 34,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 22,
+   "full_watch_pct": 48.54,
+   "shares": 1
   },
   {
    "platform": "instagram",
@@ -3054,13 +4132,29 @@
    "likes": 109,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 3281,
    "reach": 2819,
    "saves": 55,
    "shares": 38,
    "avg_watch_s": 12.5,
    "hold_3s_pct": 56.5
+  },
+  {
+   "platform": "facebook",
+   "id": "1869902890848436",
+   "published_taipei": "2026-10-28 14:01",
+   "title": "「說曹操，曹操到」英文怎麼說？Speak of the devil! 😈 剛聊到的人就出現，外國人會把曹操換成「魔鬼」。",
+   "link": "https://www.facebook.com/reel/1869902890848436/",
+   "media_type": "reel",
+   "duration_s": 46.88,
+   "views": 485,
+   "likes": 1,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 7.63
   },
   {
    "platform": "tiktok",
@@ -3080,7 +4174,7 @@
    "hold_3s_pct": 57,
    "full_watch_pct": 3.1,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3093,8 +4187,11 @@
    "views": 1473,
    "likes": 27,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 24,
+   "full_watch_pct": 49.61,
+   "shares": 1
   },
   {
    "platform": "instagram",
@@ -3106,13 +4203,29 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 166,
    "reach": 151,
    "saves": 0,
    "shares": 3,
    "avg_watch_s": 6.03,
    "hold_3s_pct": 33.8
+  },
+  {
+   "platform": "facebook",
+   "id": "1128181396578996",
+   "published_taipei": "2026-10-27 22:30",
+   "title": "My bad 不是「我的壞」，是「我的錯、歹勢」🙏 撞到人、記錯時間、傳錯訊息，這種小失誤說 Sorry, my bad",
+   "link": "https://www.facebook.com/reel/1128181396578996/",
+   "media_type": "reel",
+   "duration_s": 49.74,
+   "views": 67,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 3.89
   },
   {
    "platform": "tiktok",
@@ -3132,7 +4245,7 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 9.38,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3145,8 +4258,11 @@
    "views": 1333,
    "likes": 26,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 24,
+   "full_watch_pct": 51.72,
+   "shares": 5
   },
   {
    "platform": "instagram",
@@ -3158,13 +4274,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 167,
    "reach": 143,
    "saves": 1,
    "shares": 3,
    "avg_watch_s": 7.9,
    "hold_3s_pct": 38.2
+  },
+  {
+   "platform": "facebook",
+   "id": "2152810205624903",
+   "published_taipei": "2026-10-27 12:32",
+   "title": "忙翻了英文怎麼說？I‘m swamped，不是掉進沼澤🌊 swamped＝被事情淹沒，意思是「忙翻了」，職場超常用！ ✔",
+   "link": "https://www.facebook.com/reel/2152810205624903/",
+   "media_type": "reel",
+   "duration_s": 47.37,
+   "views": 40,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 10.72
   },
   {
    "platform": "tiktok",
@@ -3184,7 +4316,7 @@
    "hold_3s_pct": 58,
    "full_watch_pct": 4.71,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3197,8 +4329,11 @@
    "views": 1305,
    "likes": 17,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 24,
+   "full_watch_pct": 44.2,
+   "shares": 2
   },
   {
    "platform": "instagram",
@@ -3210,13 +4345,29 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 163,
    "reach": 133,
    "saves": 1,
    "shares": 1,
    "avg_watch_s": 6.61,
    "hold_3s_pct": 37.8
+  },
+  {
+   "platform": "facebook",
+   "id": "1145074688042402",
+   "published_taipei": "2026-10-25 22:50",
+   "title": "老闆交代事情，英文怎麼回？I’m on it. 一句就夠💼 I’m on it＝我馬上處理，表示你已經動手了，老闆聽了最",
+   "link": "https://www.facebook.com/reel/1145074688042402/",
+   "media_type": "reel",
+   "duration_s": 54.94,
+   "views": 36,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 12.62
   },
   {
    "platform": "youtube",
@@ -3229,8 +4380,11 @@
    "views": 1437,
    "likes": 23,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 27,
+   "full_watch_pct": 58.89,
+   "shares": 6
   },
   {
    "platform": "tiktok",
@@ -3250,7 +4404,7 @@
    "hold_3s_pct": 57,
    "full_watch_pct": 7.18,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -3262,13 +4416,29 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 205,
    "reach": 161,
    "saves": 0,
    "shares": 0,
    "avg_watch_s": 8.44,
    "hold_3s_pct": 42.6
+  },
+  {
+   "platform": "facebook",
+   "id": "1063612550026047",
+   "published_taipei": "2026-10-25 18:42",
+   "title": "I’m good 不一定是「我很好」！朋友問你要不要再來一杯，它是「不用了，謝謝」🍺 ✔ No, I’m good, t",
+   "link": "https://www.facebook.com/reel/1063612550026047/",
+   "media_type": "reel",
+   "duration_s": 45.95,
+   "views": 38,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 7.1
   },
   {
    "platform": "youtube",
@@ -3281,8 +4451,11 @@
    "views": 726,
    "likes": 15,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 47,
+   "full_watch_pct": 100.23,
+   "shares": 7
   },
   {
    "platform": "tiktok",
@@ -3302,7 +4475,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 7.96,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "instagram",
@@ -3314,13 +4487,29 @@
    "likes": 44,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1176,
    "reach": 1073,
    "saves": 10,
    "shares": 1,
    "avg_watch_s": 12.05,
    "hold_3s_pct": 46
+  },
+  {
+   "platform": "facebook",
+   "id": "1453555999739936",
+   "published_taipei": "2026-10-24 14:22",
+   "title": "the elephant in the room 不是房間裡真的有大象🐘 是「大家都心知肚明、卻沒人敢提的問題」！ 開會",
+   "link": "https://www.facebook.com/reel/1453555999739936/",
+   "media_type": "reel",
+   "duration_s": 46.44,
+   "views": 36,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 27.36
   },
   {
    "platform": "tiktok",
@@ -3340,7 +4529,7 @@
    "hold_3s_pct": 56,
    "full_watch_pct": 4.67,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3353,8 +4542,11 @@
    "views": 1581,
    "likes": 27,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 20,
+   "full_watch_pct": 47.49,
+   "shares": 4
   },
   {
    "platform": "instagram",
@@ -3366,13 +4558,29 @@
    "likes": 21,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 1370,
    "reach": 1241,
    "saves": 11,
    "shares": 1,
    "avg_watch_s": 10.84,
    "hold_3s_pct": 55.4
+  },
+  {
+   "platform": "facebook",
+   "id": "1130857296547243",
+   "published_taipei": "2026-10-24 14:01",
+   "title": "「我請客」英文怎麼說？外國同事說 It‘s on me，不是「在我身上」🍽️ on me＝算我的，It’s on me ",
+   "link": "https://www.facebook.com/reel/1130857296547243/",
+   "media_type": "reel",
+   "duration_s": 43.74,
+   "views": 56,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 9.49
   },
   {
    "platform": "tiktok",
@@ -3392,7 +4600,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 3.83,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3405,8 +4613,11 @@
    "views": 1318,
    "likes": 15,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 30,
+   "full_watch_pct": 57.36,
+   "shares": 5
   },
   {
    "platform": "instagram",
@@ -3418,13 +4629,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 333,
    "reach": 280,
    "saves": 1,
    "shares": 1,
    "avg_watch_s": 4.78,
    "hold_3s_pct": 23.4
+  },
+  {
+   "platform": "facebook",
+   "id": "1911709543136754",
+   "published_taipei": "2026-10-23 21:01",
+   "title": "「改天吧」英文怎麼說？Can I take a rain check? ☔ 被約了但今天真的沒空，又很想去，就說這句！ ",
+   "link": "https://www.facebook.com/reel/1911709543136754/",
+   "media_type": "reel",
+   "duration_s": 52.43,
+   "views": 36,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 9.2
   },
   {
    "platform": "tiktok",
@@ -3444,7 +4671,7 @@
    "hold_3s_pct": 54,
    "full_watch_pct": 3.93,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3457,8 +4684,11 @@
    "views": 1333,
    "likes": 13,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 23,
+   "full_watch_pct": 41.12,
+   "shares": 2
   },
   {
    "platform": "instagram",
@@ -3470,13 +4700,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 312,
    "reach": 256,
    "saves": 2,
    "shares": 0,
    "avg_watch_s": 4.48,
    "hold_3s_pct": 18.4
+  },
+  {
+   "platform": "facebook",
+   "id": "1934776514565572",
+   "published_taipei": "2026-10-23 15:24",
+   "title": "Help yourself 不是「幫你自己」，是「請自便、別客氣」🍪 去外國朋友家，主人說 Help yourself，",
+   "link": "https://www.facebook.com/reel/1934776514565572/",
+   "media_type": "reel",
+   "duration_s": 56.38,
+   "views": 20,
+   "likes": 1,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 10.05
   },
   {
    "platform": "tiktok",
@@ -3496,7 +4742,7 @@
    "hold_3s_pct": 43,
    "full_watch_pct": 5.18,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3509,8 +4755,11 @@
    "views": 1223,
    "likes": 24,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 18,
+   "full_watch_pct": 55.73,
+   "shares": 2
   },
   {
    "platform": "instagram",
@@ -3522,13 +4771,29 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 260,
    "reach": 231,
    "saves": 0,
    "shares": 0,
    "avg_watch_s": 3.03,
    "hold_3s_pct": 17.2
+  },
+  {
+   "platform": "facebook",
+   "id": "2177964973097093",
+   "published_taipei": "2026-10-23 13:26",
+   "title": "I’m all ears 不是「全身都是耳朵」👂 是「我洗耳恭聽，你說吧！」 下次同事說有想法、朋友要講八卦，就回這句～",
+   "link": "https://www.facebook.com/reel/2177964973097093/",
+   "media_type": "reel",
+   "duration_s": 32.41,
+   "views": 52,
+   "likes": 1,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 3.97
   },
   {
    "platform": "tiktok",
@@ -3548,7 +4813,7 @@
    "hold_3s_pct": "",
    "full_watch_pct": 30.24,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "tiktok",
@@ -3568,7 +4833,7 @@
    "hold_3s_pct": "",
    "full_watch_pct": 22.84,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "tiktok",
@@ -3588,7 +4853,7 @@
    "hold_3s_pct": 40,
    "full_watch_pct": 9.59,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3601,8 +4866,27 @@
    "views": 1287,
    "likes": 16,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 49,
+   "full_watch_pct": 140.42,
+   "shares": 5
+  },
+  {
+   "platform": "facebook",
+   "id": "1666079308249050",
+   "published_taipei": "2026-10-22 12:29",
+   "title": "同事或客戶問你問題，你一時答不出來，想說「我晚點回覆你」？ 很多人會講 I will reply you later，但",
+   "link": "https://www.facebook.com/reel/1666079308249050/",
+   "media_type": "reel",
+   "duration_s": 34.12,
+   "views": 267,
+   "likes": 1,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 5.24
   },
   {
    "platform": "instagram",
@@ -3614,7 +4898,7 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 246,
    "reach": 191,
    "saves": 0,
@@ -3640,7 +4924,7 @@
    "hold_3s_pct": 22,
    "full_watch_pct": 4.04,
    "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "collected_taipei": "2026-12-14 22:14"
   },
   {
    "platform": "youtube",
@@ -3653,8 +4937,11 @@
    "views": 407,
    "likes": 6,
    "comments": 1,
-   "data_level": "api",
-   "collected_taipei": "2026-12-14 21:58"
+   "data_level": "analytics",
+   "collected_taipei": "2026-12-14 22:14",
+   "avg_watch_s": 34,
+   "full_watch_pct": 87.35,
+   "shares": 2
   },
   {
    "platform": "instagram",
@@ -3666,13 +4953,29 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-14 21:58",
+   "collected_taipei": "2026-12-14 22:14",
    "views": 221,
    "reach": 158,
    "saves": 0,
    "shares": 0,
    "avg_watch_s": 5.01,
    "hold_3s_pct": 14.5
+  },
+  {
+   "platform": "facebook",
+   "id": "1583151343023827",
+   "published_taipei": "2026-10-21 15:25",
+   "title": "印表機又卡紙了，跟外國同事要怎麼說？ 大部分人會直接說 The printer is broken，意思對，但對方不知道",
+   "link": "https://www.facebook.com/reel/1583151343023827/",
+   "media_type": "reel",
+   "duration_s": 39.7,
+   "views": 219,
+   "likes": 1,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2026-12-14 22:14",
+   "reach": "",
+   "avg_watch_s": 4.07
   }
  ]
 }
