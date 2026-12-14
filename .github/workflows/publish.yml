@@ -4,7 +4,7 @@ name: 定時發佈
 
 on:
   schedule:
-    - cron: "3-59/10 * * * *"   # every 10 minutes (off the :00 mark, when GitHub is busiest)
+    - cron: "*/10 * * * *"   # every 10 minutes (GitHub may start a run a few minutes late)
   workflow_dispatch:
   push:
     branches: [main]
