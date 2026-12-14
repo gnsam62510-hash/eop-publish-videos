@@ -12,5 +12,5 @@
   "ok": true,
   "out": "{\"ok\": true, \"scope\": \"comment.list,user.info.profile,user.info.stats,user.info.username,video.publish,video.upload,video.list,user.info.basic,biz.spark.auth,comment.list.manage,discovery.search.words,user.account.type,user.insights,video.insights\", \"refresh_valid_days\": 359}"
  },
- "checked_at": "2026-12-13T21:38+08:00"
+ "checked_at": "2026-12-14T11:26+08:00"
 }
