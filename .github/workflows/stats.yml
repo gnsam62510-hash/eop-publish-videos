@@ -1,0 +1,64 @@
+# Daily performance numbers without Claude: pulls per-post stats from IG, FB, YouTube and TikTok official APIs
+# into stats/ (latest.csv, latest.json, history/<date>.csv). Never posts anything.
+# GitHub's cron has not been firing for this repo, so the publish chain (publish.yml) also starts this
+# workflow every time it hands over (~every 5.5 h); the job does nothing if today's snapshot already exists.
+name: 每日成效數字
+
+on:
+  schedule:
+    - cron: "17 1 * * *"   # 09:17 Taipei, if GitHub's scheduler works
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "今天已經抓過也再抓一次"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: ["tools/stats.py", ".github/workflows/stats.yml"]
+
+permissions:
+  contents: write
+
+concurrency: { group: stats, cancel-in-progress: false }
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: 今天抓過了嗎
+        id: due
+        run: |
+          if [ "${{ github.event_name }}" = "push" ] || [ "${{ inputs.force }}" = "true" ] || python3 tools/stats.py due; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "今天的成效已經抓過，略過"
+          fi
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.run == 'true'
+        with: { python-version: "3.12" }
+      - name: 載入金鑰
+        if: steps.due.outputs.run == 'true'
+        env:
+          EOP_PUBLISH_SECRETS: ${{ secrets.EOP_PUBLISH_SECRETS }}
+        run: python3 tools/ci_env.py
+      - name: 抓成效（不發文）
+        if: steps.due.outputs.run == 'true'
+        env:
+          STATS_META_TOKEN: ${{ secrets.STATS_META_TOKEN }}
+          STATS_YT_REFRESH_TOKEN: ${{ secrets.STATS_YT_REFRESH_TOKEN }}
+        run: python3 tools/stats.py collect || echo "STATS_PARTIAL=1" >> "$GITHUB_ENV"
+      - name: 存回倉庫
+        if: steps.due.outputs.run == 'true'
+        run: |
+          git config user.name "eop-publisher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A stats
+          git diff --cached --quiet && exit 0
+          git commit -qm "每日成效：$(date -u -d '+8 hours' '+%m/%d %H:%M') 台北"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
+      - name: 有平台抓失敗就標紅（其他平台的數字照樣存好）
+        if: env.STATS_PARTIAL == '1'
+        run: exit 1
