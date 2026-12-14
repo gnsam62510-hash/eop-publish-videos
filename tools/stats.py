@@ -114,7 +114,11 @@ def graph_pages(path, params, token, stop):
 
 
 def page_token(token):
-    for pg in graph("me/accounts", {"fields": "id,access_token"}, token).get("data", []):
+    try:
+        pages = graph("me/accounts", {"fields": "id,access_token"}, token).get("data", [])
+    except ApiError:
+        return token  # token is already the Page token (/me is the Page itself)
+    for pg in pages:
         if pg.get("id") == PAGE_ID:
             return pg["access_token"]
     return token  # token may already be the Page token
