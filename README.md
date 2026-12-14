@@ -2,9 +2,9 @@
 Approved EOP videos and IG carousels waiting to be posted (deleted after posting).
 
 ## 定時發佈（不經過 Claude）
-GitHub Actions（`.github/workflows/publish.yml`）每 10 分鐘看一次排隊區，時間到了就直接呼叫各平台官方介面發文，不用 Claude、不耗額度。
+GitHub Actions（`.github/workflows/publish.yml`）每 5 分鐘看一次排隊區（機器人自己接力醒著，不靠 GitHub 內建排程），時間到了就直接呼叫各平台官方介面發文，不用 Claude、不耗額度。
 
-- **排隊區**：倉庫根目錄每個有 `job.json` 的資料夾就是一則待發，`publish_at` 是台北時間（例 `"2026-12-14 12:00"`）。到點後約 10–20 分鐘內發出。
+- **排隊區**：倉庫根目錄每個有 `job.json` 的資料夾就是一則待發，`publish_at` 是台北時間（例 `"2026-12-14 12:00"`）。到點後約 5 分鐘內發出。
   - 影片：`<slug>/reel.mp4`、`cover.png`、各平台文案 txt、`job.json`（格式同 `tools/publish_all.py`）。
   - IG 圖文：`<slug>/carousel_XX.jpg`、`ig_caption.txt`、`job.json`（`"kind": "carousel"`, `"ai_images"`）。
   - 排進去：`python3 tools/stage.py video|carousel|move|cancel ...`，再 push 到 main。

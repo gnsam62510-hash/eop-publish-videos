@@ -8,7 +8,8 @@ Every queued item is a folder at the repo root with a job.json that has "publish
   "publish_at": "2026-12-14 12:00"   (Taipei time)
 
 Commands:
-  run       post every item whose time has come (called every 10 minutes by the workflow)
+  run       post every item whose time has come (the workflow calls it every 5 minutes)
+  due       exit 0 if anything is due (cheap check before run)
   validate  check every queued item (files present, brand rules) without posting
   check     validate + connection dry-runs for Meta, YouTube and TikTok
 
@@ -213,6 +214,20 @@ def cmd_run():
     return 1 if any_fail else 0
 
 
+def cmd_due():
+    """exit 0 if at least one queued item (not FAILED) has reached its time or has a broken time."""
+    t = now()
+    for slug, d, job in queued():
+        if os.path.exists(os.path.join(d, "FAILED.json")):
+            continue
+        try:
+            if parse_time(job.get("publish_at", "")) <= t:
+                return 0
+        except ValueError:
+            return 0
+    return 1
+
+
 def cmd_validate():
     bad = 0
     for slug, d, job in queued():
@@ -238,4 +253,4 @@ def cmd_check():
 
 
 if __name__ == "__main__":
-    sys.exit({"run": cmd_run, "validate": cmd_validate, "check": cmd_check}[sys.argv[1]]())
+    sys.exit({"run": cmd_run, "due": cmd_due, "validate": cmd_validate, "check": cmd_check}[sys.argv[1]]())

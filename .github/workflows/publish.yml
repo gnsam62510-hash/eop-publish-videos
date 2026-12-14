@@ -1,75 +1,90 @@
-# Timed publishing without Claude: every 10 minutes, post whatever in the queue is due.
+# Timed publishing without Claude.
+# GitHub's own cron never started for this repo, so the robot keeps itself awake: one run stays up for
+# ~5.5 hours, checks the queue every 5 minutes, then starts the next run (workflow_dispatch is allowed
+# from GITHUB_TOKEN). Any push of a queue item or of this file also (re)starts it if the chain broke.
 # Queue = folders with job.json at the repo root (see tools/scheduler.py). Failures open an issue.
 name: 定時發佈
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # every 10 minutes (GitHub may start a run a few minutes late)
+    - cron: "*/10 * * * *"      # kept in case GitHub's scheduler starts working; harmless if it does
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["requests/**"]      # push a file under requests/ to get a connection check written to status/
+    paths: ["*/job.json", "requests/**", ".github/workflows/publish.yml"]
 
 permissions:
   contents: write
   issues: write
-
-concurrency:
-  group: publish
-  cancel-in-progress: false
+  actions: write
 
 jobs:
-  publish:
+  check:
+    # push a file under requests/ to get a connection check written to status/last_check.json
+    if: github.event_name == 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 10
+    concurrency: { group: check, cancel-in-progress: false }
     steps:
       - uses: actions/checkout@v4
-      - name: 檢查有沒有到時間的項目
-        id: due
-        run: |
-          python3 - <<'PY' >> "$GITHUB_OUTPUT"
-          import glob, json, os, datetime as dt
-          tpe = dt.timezone(dt.timedelta(hours=8)); now = dt.datetime.now(tpe)
-          due = False
-          for jp in glob.glob("*/job.json"):
-              if os.path.exists(os.path.join(os.path.dirname(jp), "FAILED.json")):
-                  continue
-              try:
-                  t = dt.datetime.strptime(json.load(open(jp))["publish_at"], "%Y-%m-%d %H:%M").replace(tzinfo=tpe)
-              except Exception:
-                  due = True; break   # broken job -> let the scheduler report it
-              due = due or t <= now
-          req = bool(glob.glob("requests/*"))
-          print(f"due={'true' if due else 'false'}"); print(f"check={'true' if req else 'false'}")
-          PY
+      - name: 有沒有檢查要求
+        id: req
+        run: echo "check=$([ -n "$(ls requests 2>/dev/null)" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
-        if: steps.due.outputs.due == 'true' || steps.due.outputs.check == 'true'
-        with:
-          python-version: "3.12"
+        if: steps.req.outputs.check == 'true'
+        with: { python-version: "3.12" }
+      - name: 連線檢查（不發文）
+        if: steps.req.outputs.check == 'true'
+        env:
+          EOP_PUBLISH_SECRETS: ${{ secrets.EOP_PUBLISH_SECRETS }}
+        run: |
+          python3 tools/ci_env.py
+          python3 tools/scheduler.py check || echo "CHECK_FAILED=1" >> "$GITHUB_ENV"
+          git config user.name "eop-publisher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm -rq requests && git add -A status
+          git commit -qm "連線檢查：$(date -u -d '+8 hours' '+%m/%d %H:%M') 台北"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
+          [ "${CHECK_FAILED:-0}" = "0" ]
+
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    concurrency: { group: publish, cancel-in-progress: false }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
       - name: 載入金鑰
-        if: steps.due.outputs.due == 'true' || steps.due.outputs.check == 'true'
         env:
           EOP_PUBLISH_SECRETS: ${{ secrets.EOP_PUBLISH_SECRETS }}
         run: python3 tools/ci_env.py
-      - name: 連線檢查（不發文）
-        if: steps.due.outputs.check == 'true'
-        run: |
-          python3 tools/scheduler.py check || echo "CHECK_FAILED=1" >> "$GITHUB_ENV"
-          git rm -rq requests
-      - name: 發佈到時間的項目
-        if: steps.due.outputs.due == 'true'
+      - name: 每 5 分鐘看一次，時間到就發（約 5.5 小時）
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 tools/scheduler.py run || echo "PUBLISH_FAILED=1" >> "$GITHUB_ENV"
-      - name: 把結果存回倉庫
-        if: always() && (steps.due.outputs.due == 'true' || steps.due.outputs.check == 'true')
         run: |
           git config user.name "eop-publisher-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then exit 0; fi
-          git commit -qm "定時發佈：$(date -u -d '+8 hours' '+%m/%d %H:%M') 台北 結果"
-          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
+          end=$((SECONDS + 330*60))
+          while :; do
+            git pull -q --rebase origin main || { git rebase --abort 2>/dev/null; git reset -q --hard origin/main; }
+            if python3 tools/scheduler.py due; then
+              python3 tools/scheduler.py run || echo "PUBLISH_FAILED=1" >> "$GITHUB_ENV"
+              git add -A
+              if ! git diff --cached --quiet; then
+                git commit -qm "定時發佈：$(date -u -d '+8 hours' '+%m/%d %H:%M') 台北 結果"
+                for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep $((i*5)); done
+              fi
+            fi
+            [ $SECONDS -ge $end ] && break
+            sleep 300
+          done
+      - name: 叫醒下一輪
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run publish.yml --ref main -R "${{ github.repository }}"
       - name: 有錯就標成失敗（GitHub 會寄信）
-        if: env.PUBLISH_FAILED == '1' || env.CHECK_FAILED == '1'
+        if: env.PUBLISH_FAILED == '1'
         run: exit 1
