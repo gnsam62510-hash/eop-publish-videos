@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-11_pig-out",
+ "kind": "video",
+ "publish_at": "2026-12-15 12:00",
+ "posted_at": "2026-12-15T12:08+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/reel/Dg9IY4pMorj/",
+  "fb": "https://www.facebook.com/reel/1540977371426976/",
+  "yt": "https://www.youtube.com/shorts/k-kzXJ3tXmI",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7719377599994072340"
+ },
+ "results": {
+  "ig": {
+   "ok": true,
+   "stdout": "{\"platform\": \"instagram\", \"trial\": true, \"id\": \"18129993745686895\", \"permalink\": \"https://www.instagram.com/reel/Dg9IY4pMorj/\"}",
+   "stderr": "",
+   "at": 1797307619
+  },
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"1540977371426976\", \"ai_label\": null, \"permalink\": \"https://www.facebook.com/reel/1540977371426976/\"}",
+   "stderr": "",
+   "at": 1797307656
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"k-kzXJ3tXmI\", \"url\": \"https://www.youtube.com/shorts/k-kzXJ3tXmI\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1797307658
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7719377356917393414\", \"raw\": {\"share_id\": \"v_pub_url~v2.7719377356917393414\"}}",
+   "stderr": "",
+   "at": 1797307659
+  }
+ }
+}

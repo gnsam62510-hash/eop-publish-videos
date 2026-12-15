@@ -1,0 +1,31 @@
+{
+ "slug": "2026-12-08_break-the-ice",
+ "kind": "video",
+ "publish_at": "2026-12-15 12:00",
+ "posted_at": "2026-12-15T12:06+08:00",
+ "links": {
+  "fb": "https://www.facebook.com/reel/2260025374862757/",
+  "yt": "https://www.youtube.com/shorts/hEM8-6uNGOs",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7719377017157799174"
+ },
+ "results": {
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"2260025374862757\", \"ai_label\": \"sent\", \"permalink\": \"https://www.facebook.com/reel/2260025374862757/\"}",
+   "stderr": "",
+   "at": 1797307520
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"hEM8-6uNGOs\", \"url\": \"https://www.youtube.com/shorts/hEM8-6uNGOs\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1797307523
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7719376737193396244\", \"raw\": {\"share_id\": \"v_pub_url~v2.7719376737193396244\"}}",
+   "stderr": "",
+   "at": 1797307524
+  }
+ }
+}
