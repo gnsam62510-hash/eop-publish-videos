@@ -94,29 +94,73 @@ def page_token():
     raise RuntimeError("system user cannot see the Page token")
 
 
+def fb_reels_upload(a, pt, extra):
+    """Meta's official Reels publishing flow (start -> hosted-file upload -> finish).
+    Posts made by our app through the plain /{page}/videos endpoint (12/5-12/15) all stayed
+    at 0-50 plays while the same Page's Reels posted by hand or by Metricool got 150-1,100,
+    so Reels go through this flow. rupload needs the Page token in the Authorization
+    header: works on GitHub Actions, but not behind the Claude proxy (see post_fb fallback)."""
+    vid = call("POST", f"{G}/{PAGE_ID}/video_reels",
+               {"upload_phase": "start", "access_token": pt})["video_id"]
+    req = urllib.request.Request(f"https://rupload.facebook.com/video-upload/{V}/{vid}", method="POST",
+                                 headers={"Authorization": f"OAuth {pt}", "file_url": a.video_url})
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            up = json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"rupload HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+    if not up.get("success"):
+        raise RuntimeError(f"rupload failed: {up}")
+    params = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
+              "description": open(a.fb_caption_file, encoding="utf-8").read(), "access_token": pt}
+    params.update(extra)
+    r = call("POST", f"{G}/{PAGE_ID}/video_reels", params)
+    if not r.get("success", True):
+        raise RuntimeError(f"reels finish failed: {r}")
+    return vid
+
+
 def post_fb(a):
-    # rupload.facebook.com cannot be used here: the proxy forces the system-user
-    # token onto it ("Supplied user is not the owner of this video"). Posting the
-    # vertical video to /{page}/videos with file_url publishes it as a Reel.
     pt = page_token()
-    params = {"file_url": a.video_url, "access_token": pt,
-              "description": open(a.fb_caption_file, encoding="utf-8").read()}
-    if a.fb_title:
-        params["title"] = a.fb_title
     ai_label = None
-    if a.ai_generated:
-        # Not documented for Page videos (only IG media and Page video_stories),
-        # so try it and fall back to posting without it if Meta rejects the field.
+    method = "reels"
+    vid = None
+    if os.environ.get("FB_METHOD", "reels") == "reels":
         try:
-            vid = call("POST", f"{G}/{PAGE_ID}/videos", dict(params, is_ai_generated="true"))["id"]
-            ai_label = "sent"
-        except RuntimeError as e:
-            if "is_ai_generated" not in str(e) and "(#100)" not in str(e):
-                raise
-            ai_label = "rejected: " + str(e)[:200]
+            if a.ai_generated:
+                try:
+                    vid = fb_reels_upload(a, pt, {"is_ai_generated": "true"})
+                    ai_label = "sent"
+                except RuntimeError as e:
+                    if "is_ai_generated" not in str(e) and "(#100)" not in str(e):
+                        raise
+                    ai_label = "rejected: " + str(e)[:200]
+                    vid = fb_reels_upload(a, pt, {})
+            else:
+                vid = fb_reels_upload(a, pt, {})
+        except Exception as e:
+            print(json.dumps({"platform": "facebook", "warning": "reels flow failed, using /videos",
+                              "error": str(e)[:300]}, ensure_ascii=False), file=sys.stderr, flush=True)
+            vid = None
+    if vid is None:
+        # Old way (kept as fallback): a vertical video posted to /{page}/videos with
+        # file_url also shows up as a Reel, but got almost no reach (see fb_reels_upload).
+        method = "videos"
+        params = {"file_url": a.video_url, "access_token": pt,
+                  "description": open(a.fb_caption_file, encoding="utf-8").read()}
+        if a.fb_title:
+            params["title"] = a.fb_title
+        if a.ai_generated:
+            try:
+                vid = call("POST", f"{G}/{PAGE_ID}/videos", dict(params, is_ai_generated="true"))["id"]
+                ai_label = "sent"
+            except RuntimeError as e:
+                if "is_ai_generated" not in str(e) and "(#100)" not in str(e):
+                    raise
+                ai_label = "rejected: " + str(e)[:200]
+                vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
+        else:
             vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
-    else:
-        vid = call("POST", f"{G}/{PAGE_ID}/videos", params)["id"]
     t0 = time.time()
     while time.time() - t0 < 600:
         try:
@@ -128,7 +172,7 @@ def post_fb(a):
             continue
         ph = st.get("status", {}).get("publishing_phase", {})
         if ph.get("publish_status") == "published":
-            return {"platform": "facebook", "id": vid, "ai_label": ai_label,
+            return {"platform": "facebook", "id": vid, "ai_label": ai_label, "method": method,
                     "permalink": "https://www.facebook.com" + st.get("permalink_url", f"/reel/{vid}/")}
         if st.get("status", {}).get("video_status") == "error":
             raise RuntimeError(f"FB video error: {st.get('status')}")
