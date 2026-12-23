@@ -6,6 +6,7 @@ GitHub Actions（`.github/workflows/publish.yml`）每 5 分鐘看一次排隊�
 
 - **排隊區**：倉庫根目錄每個有 `job.json` 的資料夾就是一則待發，`publish_at` 是台北時間（例 `"2026-12-14 12:00"`）。到點後約 5 分鐘內發出。
   - 影片：`<slug>/reel.mp4`、`cover.png`、各平台文案 txt、`job.json`（格式同 `tools/publish_all.py`）。
+  - IG 限時動態：`<slug>/story_N.jpg`、`job.json`（`"kind": "story"`，只發 IG，不能帶連結貼紙）。
   - IG 圖文：`<slug>/carousel_XX.jpg`、`ig_caption.txt`、`job.json`（`"kind": "carousel"`, `"ai_images"`）。
   - 排進去：`python3 tools/stage.py video|carousel|move|cancel ...`，再 push 到 main。
 - **發完**：`posted/<slug>.json` 記下各平台連結，素材資料夾自動刪掉。

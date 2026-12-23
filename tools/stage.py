@@ -7,6 +7,8 @@
       --ai-images yes|no [--slug 2026-12-14_ig-xxx] [--platforms ig,fb,tiktok]
       converts the PNG slides to JPEG (the IG API only takes JPEG) into <repo>/<slug>/
       default platforms: ig, plus fb / tiktok when the pack has fb_caption.txt / tiktok_caption.txt + tiktok_title.txt
+  python3 tools/stage.py story <slug> --at "2026-12-24 20:00" --images question.png answer.png
+      IG stories (posted in the given order, IG only); PNG is converted to JPEG into <repo>/<slug>/
   python3 tools/stage.py move <slug> --at "2026-12-15 18:00"      change the time of a queued item
   python3 tools/stage.py cancel <slug>                            take an item out of the queue (deletes the folder)
 Then validate (python3 tools/scheduler.py validate), git add, commit and push to main.
@@ -21,12 +23,13 @@ from scheduler import parse_time  # noqa: E402
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("kind", choices=["video", "carousel", "move", "cancel"])
+    ap.add_argument("kind", choices=["video", "carousel", "story", "move", "cancel"])
     ap.add_argument("src")
     ap.add_argument("--at")
     ap.add_argument("--ai-images", choices=["yes", "no"])
     ap.add_argument("--slug")
     ap.add_argument("--platforms", help="carousel only, e.g. ig,fb,tiktok")
+    ap.add_argument("--images", nargs="+", help="story only: image files in posting order")
     a = ap.parse_args()
     if a.kind != "cancel":
         parse_time(a.at or "")
@@ -36,6 +39,18 @@ def main():
         jp = os.path.join(ROOT, a.src, "job.json"); job = json.load(open(jp, encoding="utf-8"))
         job["publish_at"] = a.at
         json.dump(job, open(jp, "w"), ensure_ascii=False, indent=1); print(a.src, "->", a.at); return
+    if a.kind == "story":
+        from PIL import Image
+        slug = a.src; dst = os.path.join(ROOT, slug); os.makedirs(dst, exist_ok=True)
+        imgs = []
+        for n, p in enumerate(a.images, 1):
+            im = Image.open(p).convert("RGB")
+            if im.size != (1080, 1920):
+                sys.exit(f"{p}: story images must be 1080x1920, got {im.size}")
+            im.save(os.path.join(dst, f"story_{n}.jpg"), quality=92); imgs.append(f"story_{n}.jpg")
+        json.dump({"slug": slug, "kind": "story", "images": imgs, "platforms": ["ig"], "publish_at": a.at},
+                  open(os.path.join(dst, "job.json"), "w"), ensure_ascii=False, indent=1)
+        print("staged", slug, "at", a.at); return
     src = os.path.abspath(a.src)
     if a.kind == "video":
         job = json.load(open(os.path.join(src, "job.json"), encoding="utf-8"))
