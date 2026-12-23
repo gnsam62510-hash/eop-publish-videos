@@ -5,6 +5,7 @@ Every queued item is a folder at the repo root with a job.json that has "publish
   video:    <slug>/job.json  (same format as publish_all.py) + reel.mp4 + cover.png + caption files
   carousel: <slug>/job.json  {"kind": "carousel", "images": ["carousel_01.jpg", ...],
                               "ig_caption_file": "ig_caption.txt", "ai_images": true|false,
+                              "alt_texts": ["one sentence per image", ...],  (optional; IG only)
                               "platforms": ["ig", "fb", "tiktok"],          (default ["ig"])
                               "fb_caption_file": "fb_caption.txt",
                               "tiktok_caption_file": "tiktok_caption.txt", "tiktok_title_file": "tiktok_title.txt"}
@@ -80,6 +81,17 @@ def problems(slug, d, job):
             p.append(f"圖文的 platforms 只能是 {sorted(CAROUSEL_PLATFORMS)}")
         if "ai_images" not in job:
             p.append("job.json 要寫 ai_images: true/false")
+        alts = job.get("alt_texts")
+        if alts is not None:
+            if not isinstance(alts, list) or len(alts) != len(imgs):
+                p.append(f"alt_texts（替代文字）要跟圖片一樣多：圖 {len(imgs)} 張，替代文字 {len(alts) if isinstance(alts, list) else 0} 句")
+            else:
+                for n, a in enumerate(alts, 1):
+                    if not str(a).strip() or len(str(a)) > 1000:
+                        p.append(f"第 {n} 張的替代文字是空的或超過 1000 字")
+                    for bad in ("母語人士", "保證"):
+                        if bad in str(a):
+                            p.append(f"第 {n} 張的替代文字出現禁用字「{bad}」")
         names = {"ig": "IG", "fb": "FB", "tiktok": "TikTok"}
         for plat in plats:
             fn = job.get(f"{plat}_caption_file", f"{plat}_caption.txt")
@@ -185,7 +197,20 @@ def post_carousel(slug, d, job):
     links, failed = {}, []
 
     def ig():
-        kids = [m.call("POST", f"{m.G}/{m.IG_ID}/media", {"image_url": u, "is_carousel_item": "true"})["id"] for u in urls]
+        # alt_texts (optional, one per image): read by IG search / Google and by screen readers.
+        # Making a container posts nothing, so if IG refuses the alt text we make it again without it.
+        alts = [str(a).strip() for a in job.get("alt_texts") or []]
+        kids = []
+        for i, u in enumerate(urls):
+            base = {"image_url": u, "is_carousel_item": "true"}
+            alt = alts[i] if i < len(alts) else ""
+            try:
+                kids.append(m.call("POST", f"{m.G}/{m.IG_ID}/media", dict(base, alt_text=alt) if alt else base)["id"])
+            except RuntimeError as e:
+                if not alt:
+                    raise
+                print(f"{slug}: IG 不收第 {i + 1} 張的替代文字，改成不帶替代文字（{str(e)[:200]}）")
+                kids.append(m.call("POST", f"{m.G}/{m.IG_ID}/media", base)["id"])
         c = m.call("POST", f"{m.G}/{m.IG_ID}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": cap("ig")})["id"]
         m.wait_container(c, "IG carousel", timeout=300)
         mid = m.call("POST", f"{m.G}/{m.IG_ID}/media_publish", {"creation_id": c})["id"]

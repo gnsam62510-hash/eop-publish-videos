@@ -81,6 +81,12 @@ def main():
                 job[f"{plat}_caption_file"] = files[0]
         if "tiktok" in plats:
             job["tiktok_title_file"] = "tiktok_title.txt"
+        # 替代文字（選填）：素材包裡有 alt_texts.txt 就帶上，一行一張圖，行數要跟圖片一樣多
+        if has("alt_texts.txt"):
+            alts = [l.strip() for l in open(os.path.join(src, "alt_texts.txt"), encoding="utf-8").read().splitlines() if l.strip()]
+            if len(alts) != len(imgs):
+                sys.exit(f"alt_texts.txt 有 {len(alts)} 行，圖片有 {len(imgs)} 張，要一樣多")
+            job["alt_texts"] = alts
     json.dump(job, open(os.path.join(dst, "job.json"), "w"), ensure_ascii=False, indent=1)
     print("staged", slug, "at", a.at)
 
