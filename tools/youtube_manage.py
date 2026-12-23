@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Edit titles, descriptions and playlists of videos already on the EOP YouTube channel.
 
-Auth: env vars YT_CLIENT_ID, YT_CLIENT_SECRET and YT_MANAGE_REFRESH_TOKEN (falls back to
-YT_REFRESH_TOKEN). The refresh token needs scope youtube.force-ssl (youtube.upload alone
+Auth: env vars YT_CLIENT_ID, YT_CLIENT_SECRET and YT_MANAGE_REFRESH_TOKEN (falls back to the
+token file named by YT_MANAGE_TOKEN_FILE, then to YT_REFRESH_TOKEN). The refresh token needs scope youtube.force-ssl (youtube.upload alone
 cannot read or edit videos).
 
   python3 tools/youtube_manage.py check
@@ -28,7 +28,11 @@ class Quota(Exception):
 
 
 def token():
-    rt = os.environ.get("YT_MANAGE_REFRESH_TOKEN") or os.environ.get("YT_REFRESH_TOKEN")
+    rt = os.environ.get("YT_MANAGE_REFRESH_TOKEN")
+    tf = os.environ.get("YT_MANAGE_TOKEN_FILE", "/mnt/project-files/發佈/.youtube_manage_token.json")
+    if not rt and os.path.exists(tf):
+        rt = json.load(open(tf)).get("refresh_token")
+    rt = rt or os.environ.get("YT_REFRESH_TOKEN")
     missing = [k for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET") if not os.environ.get(k)]
     if missing or not rt:
         sys.exit("missing env vars: " + ", ".join(missing + ([] if rt else ["YT_MANAGE_REFRESH_TOKEN"])))
@@ -109,7 +113,11 @@ def apply_videos(yt, plan, dry, logf):
         if v["id"] not in cur:
             r = "not-found"
         else:
-            r = set_snippet(yt, cur[v["id"]], v["new_title"], v["new_description"], dry, logf)
+            try:
+                r = set_snippet(yt, cur[v["id"]], v["new_title"], v["new_description"], dry, logf)
+            except RuntimeError as e:  # e.g. a title locked by a running Test & Compare
+                r = "failed"
+                print("failed", v["id"], str(e)[:300].replace("\n", " "))
         count[r] = count.get(r, 0) + 1
         if r in ("not-found",):
             print(r, v["id"])
