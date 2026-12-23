@@ -180,6 +180,22 @@ def post_fb(a):
     raise RuntimeError(f"FB video {vid} not published after 600s")
 
 
+def post_fb_photos(image_urls, caption):
+    """One Facebook Page post with several photos (used for the IG carousels, 2026-12-23).
+    Each photo is first uploaded unpublished from its public URL, then one feed post attaches them all."""
+    pt = page_token()
+    ids = [call("POST", f"{G}/{PAGE_ID}/photos", {"url": u, "published": "false", "access_token": pt})["id"]
+           for u in image_urls]
+    r = call("POST", f"{G}/{PAGE_ID}/feed",
+             {"message": caption, "attached_media": json.dumps([{"media_fbid": i} for i in ids]), "access_token": pt})
+    link = None
+    try:
+        link = call("GET", f"{G}/{r['id']}", {"fields": "permalink_url", "access_token": pt}).get("permalink_url")
+    except RuntimeError:
+        pass
+    return {"platform": "facebook", "id": r["id"], "permalink": link or f"https://www.facebook.com/{r['id']}"}
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--video-url", required=True)
