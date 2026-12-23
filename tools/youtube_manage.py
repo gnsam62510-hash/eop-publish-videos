@@ -150,8 +150,13 @@ def apply_playlists(yt, plan, dry, logf):
                             {"id": pid, "snippet": {"title": spec["title"], "description": desc}})
                     log(logf, action="playlist-update", id=pid, old_title=sn["title"],
                         old_description=sn.get("description", ""), new_title=spec["title"])
-        have = {it["snippet"]["resourceId"]["videoId"] for it in
-                yt.pages("playlistItems", {"part": "snippet", "playlistId": pid})}
+        try:
+            have = {it["snippet"]["resourceId"]["videoId"] for it in
+                    yt.pages("playlistItems", {"part": "snippet", "playlistId": pid})}
+        except RuntimeError as e:  # a playlist created seconds ago is not readable yet
+            if "playlistNotFound" not in str(e):
+                raise
+            have = set()
         want = [v["id"] for v in plan["videos"] if key in v.get("playlists", [])]
         if comp in want:  # the long compilation leads every playlist it belongs to
             want = [comp] + [x for x in want if x != comp]
@@ -160,8 +165,15 @@ def apply_playlists(yt, plan, dry, logf):
         if dry:
             continue
         for vid in todo:
-            yt.call("POST", "playlistItems", {"part": "snippet"}, {"snippet": {
-                "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+            for attempt in range(5):  # a new playlist answers 404/409 for a short while
+                try:
+                    yt.call("POST", "playlistItems", {"part": "snippet"}, {"snippet": {
+                        "playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+                    break
+                except RuntimeError as e:
+                    if attempt == 4 or not ("HTTP 409" in str(e) or "HTTP 404" in str(e)):
+                        raise
+                    time.sleep(10)
             log(logf, action="playlist-add", playlist=pid, id=vid)
 
 
