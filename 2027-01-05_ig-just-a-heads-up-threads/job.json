@@ -1,0 +1,33 @@
+{
+ "slug": "2027-01-05_ig-just-a-heads-up-threads",
+ "kind": "carousel",
+ "images": [
+  "carousel_01.jpg",
+  "carousel_02.jpg",
+  "carousel_03.jpg",
+  "carousel_04.jpg",
+  "carousel_05.jpg",
+  "carousel_06.jpg",
+  "carousel_07.jpg"
+ ],
+ "ig_caption_file": "ig_caption.txt",
+ "ai_images": false,
+ "platforms": [
+  "ig",
+  "fb",
+  "tiktok"
+ ],
+ "publish_at": "2027-01-05 21:00",
+ "fb_caption_file": "fb_caption.txt",
+ "tiktok_caption_file": "tiktok_caption.txt",
+ "tiktok_title_file": "tiktok_title.txt",
+ "alt_texts": [
+  "Just a heads-up 是什麼意思：職場英文情境題，同事叫我「抬頭」？",
+  "猜猜看 Just a heads-up 的意思，三個選項：叫你抬頭看、先提醒你一聲、叫你不要告訴別人",
+  "答案：Just a heads-up 的中文意思是「先跟你說一聲、提醒你一下」",
+  "英文對話範例：提醒同事，Just a heads-up, the meeting got moved to 2. ／ Got it. Thanks for letting me know.",
+  "英文對話範例：謝謝別人的提醒，The client might call you today. ／ Okay. Thanks for the heads-up.",
+  "「提醒一下」還能這樣說：Just so you know, I'll be out tomorrow. ／ Just letting you know, I'll be a little late. ／ I wanted to let you know the plan changed. ／ FYI, the office is closed on Friday.",
+  "EOP 外師一對一英文課：點 @eop_english 主頁連結，加入 LINE 官方帳號，預約免費試上課"
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "slug": "2027-01-06_ig-break-a-twenty-threads",
+ "kind": "carousel",
+ "images": [
+  "carousel_01.jpg",
+  "carousel_02.jpg",
+  "carousel_03.jpg",
+  "carousel_04.jpg",
+  "carousel_05.jpg",
+  "carousel_06.jpg",
+  "carousel_07.jpg"
+ ],
+ "ig_caption_file": "ig_caption.txt",
+ "ai_images": false,
+ "platforms": [
+  "ig",
+  "fb",
+  "tiktok"
+ ],
+ "publish_at": "2027-01-06 11:00",
+ "fb_caption_file": "fb_caption.txt",
+ "tiktok_caption_file": "tiktok_caption.txt",
+ "tiktok_title_file": "tiktok_title.txt",
+ "alt_texts": [
+  "Break a twenty 是什麼意思：旅遊英文情境題，要我把鈔票「弄破」？",
+  "猜猜看 Break a twenty 的意思，三個選項：你可以幫我把二十塊換開嗎、你可以借我二十塊嗎、你有看到我掉的二十塊嗎",
+  "答案：Break a twenty 的中文意思是「把二十塊換開」",
+  "英文對話範例：想換零錢，Excuse me, can you break a twenty? ／ Sure. Are two tens okay?",
+  "英文對話範例：對方沒有零錢，Do you have change for a ten? ／ Sorry, I only have big bills.",
+  "跟「零錢」有關的 4 句：Can I get change for a fifty? ／ Do you have anything smaller? ／ Can I get some quarters? ／ Can you make change for a twenty?",
+  "EOP 外師一對一英文課：點 @eop_english 主頁連結，加入 LINE 官方帳號，預約免費試上課"
+ ]
+}

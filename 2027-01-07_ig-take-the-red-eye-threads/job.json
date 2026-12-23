@@ -1,0 +1,33 @@
+{
+ "slug": "2027-01-07_ig-take-the-red-eye-threads",
+ "kind": "carousel",
+ "images": [
+  "carousel_01.jpg",
+  "carousel_02.jpg",
+  "carousel_03.jpg",
+  "carousel_04.jpg",
+  "carousel_05.jpg",
+  "carousel_06.jpg",
+  "carousel_07.jpg"
+ ],
+ "ig_caption_file": "ig_caption.txt",
+ "ai_images": false,
+ "platforms": [
+  "ig",
+  "fb",
+  "tiktok"
+ ],
+ "publish_at": "2027-01-07 11:00",
+ "fb_caption_file": "fb_caption.txt",
+ "tiktok_caption_file": "tiktok_caption.txt",
+ "tiktok_title_file": "tiktok_title.txt",
+ "alt_texts": [
+  "Take the red-eye 是什麼意思：旅遊英文情境題，同事說他要帶著「紅眼睛」來？",
+  "猜猜看 Take the red-eye 的意思，三個選項：我眼睛發炎了、我搭半夜出發的夜班飛機、我搭最便宜的航班",
+  "答案：Take the red-eye 的中文意思是「搭深夜出發的紅眼班機」",
+  "英文對話範例：聊航班，When do you get in? ／ Early morning. I'm taking the red-eye.",
+  "英文對話範例：訂機票的時候，Are there any flights tonight? ／ Just a red-eye that leaves at midnight.",
+  "「聊航班」常用的 4 句：It's a nonstop flight. ／ I have a layover in Tokyo. ／ My flight got delayed. ／ I'm so jet-lagged.",
+  "EOP 外師一對一英文課：點 @eop_english 主頁連結，加入 LINE 官方帳號，預約免費試上課"
+ ]
+}

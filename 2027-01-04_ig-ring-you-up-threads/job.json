@@ -1,0 +1,33 @@
+{
+ "slug": "2027-01-04_ig-ring-you-up-threads",
+ "kind": "carousel",
+ "images": [
+  "carousel_01.jpg",
+  "carousel_02.jpg",
+  "carousel_03.jpg",
+  "carousel_04.jpg",
+  "carousel_05.jpg",
+  "carousel_06.jpg",
+  "carousel_07.jpg"
+ ],
+ "ig_caption_file": "ig_caption.txt",
+ "ai_images": false,
+ "platforms": [
+  "ig",
+  "fb",
+  "tiktok"
+ ],
+ "publish_at": "2027-01-04 11:00",
+ "fb_caption_file": "fb_caption.txt",
+ "tiktok_caption_file": "tiktok_caption.txt",
+ "tiktok_title_file": "tiktok_title.txt",
+ "alt_texts": [
+  "Ring you up 是什麼意思：購物英文情境題，店員說要「打電話給我」？",
+  "猜猜看 Ring you up 的意思，三個選項：我等一下打電話給你、這邊可以幫你結帳、這邊可以幫你包裝",
+  "答案：Ring you up 的中文意思是「幫你結帳」",
+  "英文對話範例：店員招呼你結帳，I can ring you up over here. ／ Oh, great. Thank you!",
+  "英文對話範例：自己想結帳，Could you ring these up for me? ／ Sure. Is that everything?",
+  "「結帳」時常聽到的 4 句：Is that everything for you today? ／ Cash or card? ／ Would you like a bag? ／ Do you want your receipt?",
+  "EOP 外師一對一英文課：點 @eop_english 主頁連結，加入 LINE 官方帳號，預約免費試上課"
+ ]
+}
