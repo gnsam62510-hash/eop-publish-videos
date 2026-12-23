@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-25_ig-bear-with-me-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-23 21:45",
+ "posted_at": "2026-12-23T21:52+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhSxmCZj733/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122197489724660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7722496616917110017"
+ },
+ "results": {
+  "ig": {
+   "id": "18042551837894336",
+   "link": "https://www.instagram.com/p/DhSxmCZj733/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122197489724660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122197489724660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7722496440999856148",
+   "link": "https://www.tiktok.com/@eop_english/photo/7722496616917110017",
+   "ok": true
+  }
+ }
+}
