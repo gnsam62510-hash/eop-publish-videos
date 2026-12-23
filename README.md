@@ -8,6 +8,7 @@ GitHub Actions（`.github/workflows/publish.yml`）每 5 分鐘看一次排隊�
   - 影片：`<slug>/reel.mp4`、`cover.png`、各平台文案 txt、`job.json`（格式同 `tools/publish_all.py`）。
   - IG 限時動態：`<slug>/story_N.jpg`、`job.json`（`"kind": "story"`，只發 IG，不能帶連結貼紙）。
   - IG 圖文：`<slug>/carousel_XX.jpg`、`ig_caption.txt`、`job.json`（`"kind": "carousel"`, `"ai_images"`）。
+    素材包裡有 `alt_texts.txt`（一行一張圖）時，`stage.py` 會寫進 `job.json` 的 `alt_texts`，機器人發 IG 時每張圖帶上替代文字；沒有就照舊。
   - 排進去：`python3 tools/stage.py video|carousel|move|cancel ...`，再 push 到 main。
 - **發完**：`posted/<slug>.json` 記下各平台連結，素材資料夾自動刪掉。
 - **出錯**：寫 `<slug>/FAILED.json`、開一個 GitHub issue（會寄信）、這輪標紅。不會自己重發，避免重複發文。修好後刪掉 FAILED.json，下一輪只補發失敗的平台。
