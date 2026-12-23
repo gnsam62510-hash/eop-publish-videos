@@ -8,6 +8,8 @@ Every queued item is a folder at the repo root with a job.json that has "publish
                               "platforms": ["ig", "fb", "tiktok"],          (default ["ig"])
                               "fb_caption_file": "fb_caption.txt",
                               "tiktok_caption_file": "tiktok_caption.txt", "tiktok_title_file": "tiktok_title.txt"}
+  story:    <slug>/job.json  {"kind": "story", "images": ["story_1.jpg", "story_2.jpg"]}
+                             IG stories, posted in this order (IG only; the API cannot add link stickers)
   "publish_at": "2026-12-14 12:00"   (Taipei time)
 
 Commands:
@@ -56,6 +58,16 @@ def problems(slug, d, job):
         parse_time(job.get("publish_at", ""))
     except ValueError:
         p.append("publish_at 格式要是 'YYYY-MM-DD HH:MM'（台北時間）")
+    if job.get("kind") == "story":
+        imgs = job.get("images", [])
+        if not 1 <= len(imgs) <= 5:
+            p.append(f"限時動態一次 1–5 張，現在 {len(imgs)} 張")
+        for i in imgs:
+            if not i.lower().endswith((".jpg", ".jpeg")) or not os.path.exists(os.path.join(d, i)):
+                p.append(f"缺圖或不是 JPEG：{i}")
+        if job.get("platforms", ["ig"]) != ["ig"]:
+            p.append("限時動態只發 IG")
+        return p
     if job.get("kind") == "carousel":
         imgs = job.get("images", [])
         if not 2 <= len(imgs) <= 10:
@@ -210,6 +222,32 @@ def post_carousel(slug, d, job):
     return links, failed, res
 
 
+def post_story(slug, d, job):
+    """IG stories, one per image, in order. Each published image is saved in job.json.result.json right away
+    and skipped on a retry, so nothing is posted twice."""
+    sys.path.insert(0, TOOLS)
+    import meta_publish as m
+    rp = os.path.join(d, "job.json.result.json")
+    res = json.load(open(rp)) if os.path.exists(rp) else {}
+    links, failed = {}, []
+    for n, img in enumerate(job["images"], 1):
+        if not res.get(img, {}).get("ok"):
+            try:
+                c = m.call("POST", f"{m.G}/{m.IG_ID}/media", {"image_url": RAW + f"{slug}/{img}", "media_type": "STORIES"})["id"]
+                m.wait_container(c, "IG story", timeout=300)
+                mid = m.call("POST", f"{m.G}/{m.IG_ID}/media_publish", {"creation_id": c})["id"]
+                res[img] = {"ok": True, "id": mid, "link": m.call("GET", f"{m.G}/{mid}", {"fields": "permalink"}).get("permalink")}
+            except Exception as e:
+                res[img] = {"ok": False, "error": str(e)[:800]}
+            json.dump(res, open(rp, "w"), ensure_ascii=False, indent=1)
+        if res[img].get("ok"):
+            links[f"ig_story_{n}"] = res[img].get("link") or res[img].get("id")
+        else:
+            failed.append(f"第 {n} 則限時動態：{res[img].get('error')}")
+            break  # keep the order: never post the answer without the question
+    return links, failed, res
+
+
 def open_issue(title, body):
     tok, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
     if not (tok and repo):
@@ -256,7 +294,7 @@ def cmd_run():
             fail(slug, d, job, p); any_fail = True; continue
         print(f"posting {slug} ({job.get('kind', 'video')}, due {job['publish_at']})", flush=True)
         try:
-            links, failed, res = (post_carousel if job.get("kind") == "carousel" else post_video)(slug, d, job)
+            links, failed, res = {"carousel": post_carousel, "story": post_story}.get(job.get("kind"), post_video)(slug, d, job)
         except Exception as e:
             links, failed, res = {}, [str(e)[:800]], {}
         if failed:
