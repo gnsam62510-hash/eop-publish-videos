@@ -4,7 +4,10 @@
 Every queued item is a folder at the repo root with a job.json that has "publish_at":
   video:    <slug>/job.json  (same format as publish_all.py) + reel.mp4 + cover.png + caption files
   carousel: <slug>/job.json  {"kind": "carousel", "images": ["carousel_01.jpg", ...],
-                              "ig_caption_file": "ig_caption.txt", "ai_images": true|false}
+                              "ig_caption_file": "ig_caption.txt", "ai_images": true|false,
+                              "platforms": ["ig", "fb", "tiktok"],          (default ["ig"])
+                              "fb_caption_file": "fb_caption.txt",
+                              "tiktok_caption_file": "tiktok_caption.txt", "tiktok_title_file": "tiktok_title.txt"}
   "publish_at": "2026-12-14 12:00"   (Taipei time)
 
 Commands:
@@ -25,6 +28,7 @@ RAW = "https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main
 TPE = dt.timezone(dt.timedelta(hours=8))
 LATE_LIMIT_H = 3          # more than 3 h late (e.g. GitHub outage) -> don't post, ask a human
 VIDEO_PLATFORMS = {"ig", "fb", "youtube", "tiktok"}
+CAROUSEL_PLATFORMS = {"ig", "fb", "tiktok"}
 
 
 def now():
@@ -59,16 +63,27 @@ def problems(slug, d, job):
         for i in imgs:
             if not i.lower().endswith((".jpg", ".jpeg")) or not os.path.exists(os.path.join(d, i)):
                 p.append(f"缺圖或不是 JPEG：{i}")
-        cap = read(d, job.get("ig_caption_file", "ig_caption.txt")) if os.path.exists(os.path.join(d, job.get("ig_caption_file", "ig_caption.txt"))) else ""
-        if not cap.strip():
-            p.append("缺 IG 說明文字")
+        plats = job.get("platforms", ["ig"])
+        if not plats or not set(plats) <= CAROUSEL_PLATFORMS:
+            p.append(f"圖文的 platforms 只能是 {sorted(CAROUSEL_PLATFORMS)}")
         if "ai_images" not in job:
             p.append("job.json 要寫 ai_images: true/false")
-        elif job["ai_images"] and "圖片為 AI 生成" not in cap:
-            p.append("AI 畫的圖，說明欄要有「圖片為 AI 生成」")
-        for bad in ("母語人士", "保證"):
-            if bad in cap:
-                p.append(f"說明欄出現禁用字「{bad}」")
+        names = {"ig": "IG", "fb": "FB", "tiktok": "TikTok"}
+        for plat in plats:
+            fn = job.get(f"{plat}_caption_file", f"{plat}_caption.txt")
+            cap = read(d, fn) if os.path.exists(os.path.join(d, fn)) else ""
+            if not cap.strip():
+                p.append(f"缺 {names.get(plat, plat)} 說明文字（{fn}）")
+            if job.get("ai_images") and "圖片為 AI 生成" not in cap:
+                p.append(f"AI 畫的圖，{names.get(plat, plat)} 說明欄要有「圖片為 AI 生成」")
+            for bad in ("母語人士", "保證"):
+                if bad in cap:
+                    p.append(f"{names.get(plat, plat)} 說明欄出現禁用字「{bad}」")
+        if "tiktok" in plats:
+            tf = job.get("tiktok_title_file", "tiktok_title.txt")
+            title = read(d, tf).strip() if os.path.exists(os.path.join(d, tf)) else ""
+            if not title or len(title) > 90:
+                p.append("TikTok 相片貼文要有標題（tiktok_title.txt，最多 90 字）")
         return p
     plats = set(job.get("platforms", []))
     if not plats or not plats <= VIDEO_PLATFORMS:
@@ -140,17 +155,59 @@ def post_video(slug, d, job):
     return links, failed, res
 
 
+def tiktok_photo_link(stdout):
+    link = tiktok_link(stdout)
+    return link.replace("/video/", "/photo/") if link and link.startswith("https://") else link
+
+
 def post_carousel(slug, d, job):
+    """IG carousel + (optional) FB multi-photo post + TikTok photo post from the same slides.
+    Like videos: the result of every platform is saved in job.json.result.json right away, and a platform
+    already marked ok there is skipped, so retrying after a failure never posts anything twice."""
     sys.path.insert(0, TOOLS)
     import meta_publish as m
-    cap = read(d, job.get("ig_caption_file", "ig_caption.txt")).strip()
-    kids = [m.call("POST", f"{m.G}/{m.IG_ID}/media", {"image_url": RAW + f"{slug}/{i}", "is_carousel_item": "true"})["id"]
-            for i in job["images"]]
-    c = m.call("POST", f"{m.G}/{m.IG_ID}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": cap})["id"]
-    m.wait_container(c, "IG carousel", timeout=300)
-    mid = m.call("POST", f"{m.G}/{m.IG_ID}/media_publish", {"creation_id": c})["id"]
-    link = m.call("GET", f"{m.G}/{mid}", {"fields": "permalink"}).get("permalink")
-    return {"ig": link}, [], {"ig": {"ok": True, "id": mid}}
+    rp = os.path.join(d, "job.json.result.json")
+    res = json.load(open(rp)) if os.path.exists(rp) else {}
+    urls = [RAW + f"{slug}/{i}" for i in job["images"]]
+    cap = lambda plat: read(d, job.get(f"{plat}_caption_file", f"{plat}_caption.txt")).strip()
+    links, failed = {}, []
+
+    def ig():
+        kids = [m.call("POST", f"{m.G}/{m.IG_ID}/media", {"image_url": u, "is_carousel_item": "true"})["id"] for u in urls]
+        c = m.call("POST", f"{m.G}/{m.IG_ID}/media", {"media_type": "CAROUSEL", "children": ",".join(kids), "caption": cap("ig")})["id"]
+        m.wait_container(c, "IG carousel", timeout=300)
+        mid = m.call("POST", f"{m.G}/{m.IG_ID}/media_publish", {"creation_id": c})["id"]
+        return {"id": mid, "link": m.call("GET", f"{m.G}/{mid}", {"fields": "permalink"}).get("permalink")}
+
+    def fb():
+        r = m.post_fb_photos(urls, cap("fb"))
+        return {"id": r["id"], "link": r["permalink"]}
+
+    def tiktok():
+        args = [os.path.join(TOOLS, "tiktok_publish.py"), "publish-photo", "--caption-file",
+                os.path.join(d, job.get("tiktok_caption_file", "tiktok_caption.txt")),
+                "--title-file", os.path.join(d, job.get("tiktok_title_file", "tiktok_title.txt"))]
+        for u in urls:
+            args += ["--image-url", u]
+        if job.get("ai_images"):
+            args.append("--ai-generated")
+        code, out, err = run_py(args, 300)
+        if code != 0:
+            raise RuntimeError((out + " " + err).strip()[-600:])
+        return {"id": first_json(out, "publish_id").get("publish_id"), "link": tiktok_photo_link(out)}
+
+    for plat in job.get("platforms", ["ig"]):
+        if not res.get(plat, {}).get("ok"):
+            try:
+                res[plat] = dict({"ig": ig, "fb": fb, "tiktok": tiktok}[plat](), ok=True)
+            except Exception as e:
+                res[plat] = {"ok": False, "error": str(e)[:800]}
+            json.dump(res, open(rp, "w"), ensure_ascii=False, indent=1)  # save after every platform
+        if res[plat].get("ok"):
+            links[plat] = res[plat].get("link")
+        else:
+            failed.append(f"{plat}: {res[plat].get('error')}")
+    return links, failed, res
 
 
 def open_issue(title, body):

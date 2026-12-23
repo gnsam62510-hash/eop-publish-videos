@@ -4,8 +4,9 @@
   python3 tools/stage.py video /mnt/project-files/發佈/jobs/<slug> --at "2026-12-14 12:00"
       copies job.json + caption files into <repo>/<slug>/ (reel.mp4 and cover.png must already be there)
   python3 tools/stage.py carousel <pack folder with carousel_XX.png + ig_caption.txt> --at "2026-12-14 21:00" \
-      --ai-images yes|no [--slug 2026-12-14_ig-xxx]
+      --ai-images yes|no [--slug 2026-12-14_ig-xxx] [--platforms ig,fb,tiktok]
       converts the PNG slides to JPEG (the IG API only takes JPEG) into <repo>/<slug>/
+      default platforms: ig, plus fb / tiktok when the pack has fb_caption.txt / tiktok_caption.txt + tiktok_title.txt
   python3 tools/stage.py move <slug> --at "2026-12-15 18:00"      change the time of a queued item
   python3 tools/stage.py cancel <slug>                            take an item out of the queue (deletes the folder)
 Then validate (python3 tools/scheduler.py validate), git add, commit and push to main.
@@ -25,6 +26,7 @@ def main():
     ap.add_argument("--at")
     ap.add_argument("--ai-images", choices=["yes", "no"])
     ap.add_argument("--slug")
+    ap.add_argument("--platforms", help="carousel only, e.g. ig,fb,tiktok")
     a = ap.parse_args()
     if a.kind != "cancel":
         parse_time(a.at or "")
@@ -52,8 +54,18 @@ def main():
             name = os.path.basename(p)[:-4] + ".jpg"
             Image.open(p).convert("RGB").save(os.path.join(dst, name), quality=92); imgs.append(name)
         shutil.copy(os.path.join(src, "ig_caption.txt"), os.path.join(dst, "ig_caption.txt"))
+        has = lambda n: os.path.exists(os.path.join(src, n))
+        plats = a.platforms.split(",") if a.platforms else (
+            ["ig"] + (["fb"] if has("fb_caption.txt") else []) + (["tiktok"] if has("tiktok_caption.txt") and has("tiktok_title.txt") else []))
         job = {"slug": slug, "kind": "carousel", "images": imgs, "ig_caption_file": "ig_caption.txt",
-               "ai_images": a.ai_images == "yes", "publish_at": a.at}
+               "ai_images": a.ai_images == "yes", "platforms": plats, "publish_at": a.at}
+        for plat, files in (("fb", ["fb_caption.txt"]), ("tiktok", ["tiktok_caption.txt", "tiktok_title.txt"])):
+            if plat in plats:
+                for n in files:
+                    shutil.copy(os.path.join(src, n), os.path.join(dst, n))
+                job[f"{plat}_caption_file"] = files[0]
+        if "tiktok" in plats:
+            job["tiktok_title_file"] = "tiktok_title.txt"
     json.dump(job, open(os.path.join(dst, "job.json"), "w"), ensure_ascii=False, indent=1)
     print("staged", slug, "at", a.at)
 

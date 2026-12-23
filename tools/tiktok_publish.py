@@ -13,6 +13,8 @@ Commands:
   property-verify --url U [--domain]
   property-list
   publish --video-url U --caption-file F [--cover-url U] [--ai-generated] [--draft]
+  publish-photo --image-url U [--image-url U ...] --caption-file F [--title-file F] [--ai-generated]
+                [--privacy PUBLIC_TO_EVERYONE|SELF_ONLY]     photo post (2-35 JPEG/WebP; SELF_ONLY = only the account sees it)
   status --publish-id ID
 """
 import argparse, json, os, sys, time, urllib.parse, urllib.request
@@ -89,6 +91,10 @@ def main():
         q = s.add_parser(n); q.add_argument("--url", required=True); q.add_argument("--domain", action="store_true")
     b = s.add_parser("publish"); b.add_argument("--video-url", required=True); b.add_argument("--caption-file", required=True)
     b.add_argument("--cover-url"); b.add_argument("--ai-generated", action="store_true"); b.add_argument("--draft", action="store_true")
+    ph = s.add_parser("publish-photo"); ph.add_argument("--image-url", action="append", required=True)
+    ph.add_argument("--caption-file", required=True); ph.add_argument("--title-file"); ph.add_argument("--ai-generated", action="store_true")
+    ph.add_argument("--privacy", default="PUBLIC_TO_EVERYONE", choices=["PUBLIC_TO_EVERYONE", "MUTUAL_FOLLOW_FRIENDS", "FOLLOWER_OF_CREATOR", "SELF_ONLY"])
+    ph.add_argument("--cover-index", type=int, default=0)
     st = s.add_parser("status"); st.add_argument("--publish-id", required=True)
     a = p.parse_args()
 
@@ -125,6 +131,22 @@ def main():
         if a.cover_url:
             body["custom_thumbnail_url"] = a.cover_url
         d = call("POST", "/business/video/publish/", body, token=t["access_token"])
+        print(json.dumps({"ok": True, "publish_id": d.get("share_id") or d.get("publish_id"), "raw": d}, ensure_ascii=False))
+    elif a.cmd == "publish-photo":
+        # Photo post ("相片模式"). Field names checked against the live API on 2026-12-23: photo_images (public
+        # URLs under the verified URL prefix), photo_cover_index, post_info.{title<=90,caption,privacy_level,
+        # auto_add_music,is_ai_generated}. There is no draft option for photos.
+        t = load_token()
+        if not 1 <= len(a.image_url) <= 35:
+            sys.exit("a photo post takes 1-35 images")
+        post = {"caption": open(a.caption_file, encoding="utf-8").read().strip(), "privacy_level": a.privacy,
+                "is_brand_organic": False, "is_branded_content": False, "disable_comment": False, "auto_add_music": True}
+        if a.title_file:
+            post["title"] = open(a.title_file, encoding="utf-8").read().strip()[:90]
+        if a.ai_generated:
+            post["is_ai_generated"] = True
+        d = call("POST", "/business/photo/publish/", {"business_id": t["open_id"], "photo_images": a.image_url,
+                                                     "photo_cover_index": a.cover_index, "post_info": post}, token=t["access_token"])
         print(json.dumps({"ok": True, "publish_id": d.get("share_id") or d.get("publish_id"), "raw": d}, ensure_ascii=False))
     elif a.cmd == "status":
         t = load_token()
