@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-26_ig-bottle-or-draft-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-24 21:00",
+ "posted_at": "2026-12-24T21:07+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhVRFNYEUTH/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122197608554660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7722856160394611988"
+ },
+ "results": {
+  "ig": {
+   "id": "18005276796047709",
+   "link": "https://www.instagram.com/p/DhVRFNYEUTH/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122197608554660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122197608554660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7722855634886035476",
+   "link": "https://www.tiktok.com/@eop_english/photo/7722856160394611988",
+   "ok": true
+  }
+ }
+}
