@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-25_ig-your-fly-is-down-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-24 11:00",
+ "posted_at": "2026-12-24T11:06+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhUMfoLDk09/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122197556918660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7722701242895486229"
+ },
+ "results": {
+  "ig": {
+   "id": "18041848235858200",
+   "link": "https://www.instagram.com/p/DhUMfoLDk09/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122197556918660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122197556918660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7722700190071736326",
+   "link": "https://www.tiktok.com/@eop_english/photo/7722701242895486229",
+   "ok": true
+  }
+ }
+}
