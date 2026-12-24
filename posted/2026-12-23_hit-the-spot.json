@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-23_hit-the-spot",
+ "kind": "video",
+ "publish_at": "2026-12-24 12:00",
+ "posted_at": "2026-12-24T12:04+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/reel/DhUS_bsht7M/",
+  "fb": "https://www.facebook.com/reel/30143550208562423/",
+  "yt": "https://www.youtube.com/shorts/lZV2YKt5jKQ",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7722716192565153030"
+ },
+ "results": {
+  "ig": {
+   "ok": true,
+   "stdout": "{\"platform\": \"instagram\", \"trial\": true, \"id\": \"18146652034759553\", \"permalink\": \"https://www.instagram.com/reel/DhUS_bsht7M/\"}",
+   "stderr": "",
+   "at": 1798084947
+  },
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"30143550208562423\", \"ai_label\": null, \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/30143550208562423/\"}",
+   "stderr": "",
+   "at": 1798084988
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"lZV2YKt5jKQ\", \"url\": \"https://www.youtube.com/shorts/lZV2YKt5jKQ\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798084990
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7722716102127814664\", \"raw\": {\"share_id\": \"v_pub_url~v2.7722716102127814664\"}}",
+   "stderr": "",
+   "at": 1798084991
+  }
+ }
+}
