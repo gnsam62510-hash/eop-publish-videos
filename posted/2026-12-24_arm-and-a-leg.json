@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-24_arm-and-a-leg",
+ "kind": "video",
+ "publish_at": "2026-12-24 18:00",
+ "posted_at": "2026-12-24T18:02+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/reel/DhU8DH7AUjJ/",
+  "fb": "https://www.facebook.com/reel/3520967771406238/",
+  "yt": "https://www.youtube.com/shorts/2TW7tYlVVNM",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7722808671465409813"
+ },
+ "results": {
+  "ig": {
+   "ok": true,
+   "stdout": "{\"platform\": \"instagram\", \"trial\": true, \"id\": \"18445295953199415\", \"permalink\": \"https://www.instagram.com/reel/DhU8DH7AUjJ/\"}",
+   "stderr": "",
+   "at": 1798106463
+  },
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"3520967771406238\", \"ai_label\": null, \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/3520967771406238/\"}",
+   "stderr": "",
+   "at": 1798106510
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"2TW7tYlVVNM\", \"url\": \"https://www.youtube.com/shorts/2TW7tYlVVNM\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798106512
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7722808602540656646\", \"raw\": {\"share_id\": \"v_pub_url~v2.7722808602540656646\"}}",
+   "stderr": "",
+   "at": 1798106513
+  }
+ }
+}
