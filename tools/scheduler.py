@@ -31,6 +31,7 @@ RAW = "https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main
 TPE = dt.timezone(dt.timedelta(hours=8))
 LATE_LIMIT_H = 3          # more than 3 h late (e.g. GitHub outage) -> don't post, ask a human
 VIDEO_PLATFORMS = {"ig", "fb", "youtube", "tiktok"}
+IG_AI_SERIES = {"pov-listening"}  # AI 產生畫面但 Alex 同意上 IG 的系列
 CAROUSEL_PLATFORMS = {"ig", "fb", "tiktok"}
 
 
@@ -125,7 +126,12 @@ def problems(slug, d, job):
         p.append("job.json 要寫 ai_generated: true/false")
     elif job["ai_generated"]:
         if "ig" in plats:
-            p.append("AI 短劇不發 IG（Alex 12/11 決定）")
+            # Alex 12/24：「3 秒聽懂挑戰」系列（series = pov-listening）也發 IG，先試一週。
+            # AI 短劇仍然不發 IG（Alex 12/11 決定）。
+            if job.get("series") not in IG_AI_SERIES:
+                p.append("AI 短劇不發 IG（Alex 12/11 決定）；只有「3 秒聽懂挑戰」系列可以")
+            elif "AI 生成" not in read(d, job["ig_caption_file"]):
+                p.append("AI 產生的影片，IG 文案要有「AI 生成」標示")
         if "fb" in plats and "AI 生成" not in read(d, job["fb_caption_file"]):
             p.append("AI 短劇的 FB 文案要有「AI 生成」標示")
     return p
