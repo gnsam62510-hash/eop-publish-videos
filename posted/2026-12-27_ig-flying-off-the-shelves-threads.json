@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-27_ig-flying-off-the-shelves-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-25 21:00",
+ "posted_at": "2026-12-25T21:06+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhX1tsJmhgz/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122197721960660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7723226960540765492"
+ },
+ "results": {
+  "ig": {
+   "id": "18139517828502543",
+   "link": "https://www.instagram.com/p/DhX1tsJmhgz/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122197721960660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122197721960660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7723226409674573876",
+   "link": "https://www.tiktok.com/@eop_english/photo/7723226960540765492",
+   "ok": true
+  }
+ }
+}
