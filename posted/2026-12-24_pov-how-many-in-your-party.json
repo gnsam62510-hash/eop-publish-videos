@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-24_pov-how-many-in-your-party",
+ "kind": "video",
+ "publish_at": "2026-12-25 18:00",
+ "posted_at": "2026-12-25T18:05+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/reel/DhXhMk1ASEW/",
+  "fb": "https://www.facebook.com/reel/1483455200613382/",
+  "yt": "https://www.youtube.com/shorts/hQ93-4X6V8I",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7723180470330002709"
+ },
+ "results": {
+  "ig": {
+   "ok": true,
+   "stdout": "{\"platform\": \"instagram\", \"trial\": true, \"id\": \"18144989410680598\", \"permalink\": \"https://www.instagram.com/reel/DhXhMk1ASEW/\"}",
+   "stderr": "",
+   "at": 1798193039
+  },
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"1483455200613382\", \"ai_label\": \"sent\", \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/1483455200613382/\"}",
+   "stderr": "",
+   "at": 1798193081
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"hQ93-4X6V8I\", \"url\": \"https://www.youtube.com/shorts/hQ93-4X6V8I\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798193084
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7723180312951556117\", \"raw\": {\"share_id\": \"v_pub_url~v2.7723180312951556117\"}}",
+   "stderr": "",
+   "at": 1798193085
+  }
+ }
+}
