@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-26_ig-start-a-room-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-25 11:00",
+ "posted_at": "2026-12-25T11:07+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhWxXpBoJf8/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122197676384660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7723072556349017396"
+ },
+ "results": {
+  "ig": {
+   "id": "18359812087267012",
+   "link": "https://www.instagram.com/p/DhWxXpBoJf8/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122197676384660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122197676384660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7723072348698249222",
+   "link": "https://www.tiktok.com/@eop_english/photo/7723072556349017396",
+   "ok": true
+  }
+ }
+}
