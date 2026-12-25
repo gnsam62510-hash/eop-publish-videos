@@ -1,0 +1,14 @@
+{
+ "slug": "2027-01-18_family-walking-feet_yt",
+ "video_url": "https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main/2027-01-18_family-walking-feet_yt/reel.mp4",
+ "cover_url": "https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main/2027-01-18_family-walking-feet_yt/cover.png",
+ "ai_generated": true,
+ "series": "family-english",
+ "platforms": [
+  "youtube"
+ ],
+ "yt_title_file": "yt_title.txt",
+ "yt_desc_file": "yt_desc.txt",
+ "yt_tags_file": "yt_tags.txt",
+ "publish_at": "2027-01-05 18:00"
+}
