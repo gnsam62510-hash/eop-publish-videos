@@ -7,10 +7,19 @@ Until the Google project passes the API audit, uploads are forced to private by 
   python3 tools/youtube_publish.py --video-url URL --title "..." --description-file yt.txt \
       [--tags a,b,c] [--privacy private|unlisted|public] [--ai-generated] [--dry-run]
 """
-import argparse, json, os, sys, urllib.error, urllib.parse, urllib.request
+import argparse, json, os, sys, time, urllib.error, urllib.parse, urllib.request
 
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW = "https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main/"
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
+RETRY_WAITS = (5, 15, 45, 90)  # seconds between download attempts
+
+
+class HttpError(RuntimeError):
+    def __init__(self, code, text):
+        super().__init__(text)
+        self.code = code
 
 
 def http(method, url, data=None, headers=None):
@@ -20,7 +29,25 @@ def http(method, url, data=None, headers=None):
             return r.status, dict(r.headers), r.read()
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", "replace")
-        raise RuntimeError(f"HTTP {e.code} {method} {url.split('?')[0]}: {body[:500]}") from None
+        raise HttpError(e.code, f"HTTP {e.code} {method} {url.split('?')[0]}: {body[:500]}") from None
+
+
+def read_video(url):
+    """The bytes of the video. A queued video lies in this repo's own checkout, so it is read from disk: on
+    2026-12-26 GitHub's file host answered 503 to the robot at 12:00, 18:02 and 22:57 and no Short went out.
+    Anything else is downloaded, with a few more tries while the server is busy or unreachable."""
+    if url.startswith(RAW):
+        local = os.path.join(ROOT, urllib.parse.unquote(url[len(RAW):]))
+        if os.path.isfile(local):
+            with open(local, "rb") as f:
+                return f.read()
+    for wait in RETRY_WAITS + (None,):
+        try:
+            return http("GET", url)[2]
+        except (HttpError, urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if wait is None or (isinstance(e, HttpError) and e.code != 429 and e.code < 500):
+                raise
+            time.sleep(wait)
 
 
 def access_token():
@@ -64,7 +91,7 @@ def main():
                         "defaultLanguage": "zh-TW"},
             "status": status}
 
-    _, _, video = http("GET", a.video_url)
+    video = read_video(a.video_url)
     auth = {"Authorization": f"Bearer {tok}"}
     _, h, _ = http("POST", UPLOAD_URL + "?uploadType=resumable&part=snippet,status",
                    json.dumps(meta).encode(),
