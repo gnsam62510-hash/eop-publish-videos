@@ -1,0 +1,33 @@
+{
+ "slug": "2027-01-16_ig-between-jobs-threads",
+ "kind": "carousel",
+ "images": [
+  "carousel_01.jpg",
+  "carousel_02.jpg",
+  "carousel_03.jpg",
+  "carousel_04.jpg",
+  "carousel_05.jpg",
+  "carousel_06.jpg",
+  "carousel_07.jpg"
+ ],
+ "ig_caption_file": "ig_caption.txt",
+ "ai_images": false,
+ "platforms": [
+  "ig",
+  "fb",
+  "tiktok"
+ ],
+ "publish_at": "2027-01-16 11:00",
+ "fb_caption_file": "fb_caption.txt",
+ "tiktok_caption_file": "tiktok_caption.txt",
+ "tiktok_title_file": "tiktok_title.txt",
+ "alt_texts": [
+  "Between jobs 是什麼意思：職場英文，他同時做兩份工作？💼",
+  "先猜猜看，他是什麼意思？三個選項：我現在待業中、我同時做兩份工作、我在上班的路上",
+  "答案：Between jobs 的中文意思是「待業中、正在找下一份工作」",
+  "英文對話範例：被問到做什麼工作，So, what do you do? ／ I'm between jobs right now.",
+  "英文對話範例：聊到別人的時候，Is Kevin still at that company? ／ No, he's between jobs right now.",
+  "聊「工作近況」的 4 句：I'm looking for a new job. ／ I just left my last job. ／ I'm taking some time off. ／ I start my new job on Monday.",
+  "EOP 外師一對一英文課：點主頁連結或在 LINE 搜尋 @yve5201a，預約免費試上"
+ ]
+}

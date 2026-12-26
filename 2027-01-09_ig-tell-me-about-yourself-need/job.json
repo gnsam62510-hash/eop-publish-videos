@@ -1,0 +1,33 @@
+{
+ "slug": "2027-01-09_ig-tell-me-about-yourself-need",
+ "kind": "carousel",
+ "images": [
+  "carousel_01.jpg",
+  "carousel_02.jpg",
+  "carousel_03.jpg",
+  "carousel_04.jpg",
+  "carousel_05.jpg",
+  "carousel_06.jpg",
+  "carousel_07.jpg"
+ ],
+ "ig_caption_file": "ig_caption.txt",
+ "ai_images": false,
+ "platforms": [
+  "ig",
+  "fb",
+  "tiktok"
+ ],
+ "publish_at": "2027-01-09 21:00",
+ "fb_caption_file": "fb_caption.txt",
+ "tiktok_caption_file": "tiktok_caption.txt",
+ "tiktok_title_file": "tiktok_title.txt",
+ "alt_texts": [
+  "Tell me about yourself 是什麼意思：面試英文，英文面試的自我介紹怎麼開頭？",
+  "這一題，面試官最想聽什麼？三個選項：你的家人和興趣、你的經驗跟這份工作的關係、把履歷從頭唸一遍",
+  "答案：Tell me about yourself 的中文意思是「請簡單介紹一下你自己」",
+  "英文對話範例：先講現在做什麼，Tell me about yourself. ／ Sure. I'm currently a project manager at a software company.",
+  "英文對話範例：再講以前做過什麼，What did you do before that? ／ I spent three years in customer service, so I'm used to working with clients.",
+  "換成你的經歷就能用的 4 句：I'm currently working as a nurse. ／ I have five years of experience in marketing. ／ Before that, I worked in sales. ／ I'm looking for a role where I can use my English more.",
+  "EOP 外師一對一英文課：點主頁連結或在 LINE 搜尋 @yve5201a，預約免費試上"
+ ]
+}

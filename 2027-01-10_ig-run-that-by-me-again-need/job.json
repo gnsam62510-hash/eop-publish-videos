@@ -1,0 +1,33 @@
+{
+ "slug": "2027-01-10_ig-run-that-by-me-again-need",
+ "kind": "carousel",
+ "images": [
+  "carousel_01.jpg",
+  "carousel_02.jpg",
+  "carousel_03.jpg",
+  "carousel_04.jpg",
+  "carousel_05.jpg",
+  "carousel_06.jpg",
+  "carousel_07.jpg"
+ ],
+ "ig_caption_file": "ig_caption.txt",
+ "ai_images": false,
+ "platforms": [
+  "ig",
+  "fb",
+  "tiktok"
+ ],
+ "publish_at": "2027-01-10 21:00",
+ "fb_caption_file": "fb_caption.txt",
+ "tiktok_caption_file": "tiktok_caption.txt",
+ "tiktok_title_file": "tiktok_title.txt",
+ "alt_texts": [
+  "Run that by me again 是什麼意思：開會英文，開會沒聽懂，英文怎麼說才不尷尬？",
+  "整段沒聽懂時，哪一句最適合？三個選項：What?、Repeat, please.、Could you run that by me again?",
+  "答案：Run that by me again 的中文意思是「可以再跟我說一次嗎」",
+  "英文對話範例：整段沒聽懂，We're moving the launch to the 15th. Does that work for you? ／ Sorry, could you run that by me again?",
+  "英文對話範例：只有一個地方沒聽清楚，We need the final numbers by Thursday. ／ Sorry, did you say Tuesday or Thursday?",
+  "沒聽懂、想確認，還能這樣說：Could you say that again, please? ／ Could you speak a little more slowly? ／ What do you mean by \"soft launch\"? ／ So we're moving it to the 15th, right?",
+  "EOP 外師一對一英文課：點主頁連結或在 LINE 搜尋 @yve5201a，預約免費試上"
+ ]
+}

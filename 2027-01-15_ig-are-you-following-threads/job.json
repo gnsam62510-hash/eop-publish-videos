@@ -1,0 +1,33 @@
+{
+ "slug": "2027-01-15_ig-are-you-following-threads",
+ "kind": "carousel",
+ "images": [
+  "carousel_01.jpg",
+  "carousel_02.jpg",
+  "carousel_03.jpg",
+  "carousel_04.jpg",
+  "carousel_05.jpg",
+  "carousel_06.jpg",
+  "carousel_07.jpg"
+ ],
+ "ig_caption_file": "ig_caption.txt",
+ "ai_images": false,
+ "platforms": [
+  "ig",
+  "fb",
+  "tiktok"
+ ],
+ "publish_at": "2027-01-15 11:00",
+ "fb_caption_file": "fb_caption.txt",
+ "tiktok_caption_file": "tiktok_caption.txt",
+ "tiktok_title_file": "tiktok_title.txt",
+ "alt_texts": [
+  "Are you following 是什麼意思：生活英文，朋友問我有沒有「追蹤」他？📱",
+  "先猜猜看，朋友是什麼意思？三個選項：你有追蹤我嗎、你有跟上我講的嗎、你要排在我後面嗎",
+  "答案：Are you following 的中文意思是「你有跟上我講的嗎」",
+  "英文對話範例：聽得懂，Are you following so far? ／ Yes, that makes sense.",
+  "英文對話範例：沒跟上，Sorry, I'm not following. Could you go over the last part again? ／ Sure, no problem.",
+  "問「有沒有聽懂」和回答的 4 句：Is that clear so far? ／ Are you with me? ／ I'm with you so far. ／ You lost me at the second rule.",
+  "EOP 外師一對一英文課：點主頁連結或在 LINE 搜尋 @yve5201a，預約免費試上"
+ ]
+}
