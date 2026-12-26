@@ -1,0 +1,20 @@
+{
+ "fb": {
+  "ok": true,
+  "stdout": "{\"platform\": \"facebook\", \"id\": \"1538809601484356\", \"ai_label\": \"sent\", \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/1538809601484356/\"}",
+  "stderr": "",
+  "at": 1798279331
+ },
+ "youtube": {
+  "ok": false,
+  "stdout": "",
+  "stderr": "e/runner/work/eop-publish-videos/eop-publish-videos/tools/youtube_publish.py\", line 23, in http\n    raise RuntimeError(f\"HTTP {e.code} {method} {url.split('?')[0]}: {body[:500]}\") from None\nRuntimeError: HTTP 503 GET https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main/2026-12-29_levels-i-dont-know/reel.mp4: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </head>\n  <body>\n    <h1>Error 503 Backend.max_conn reached</h1>\n    <p>Backend.max_conn reached</p>\n    <h3>Error 54113</h3>\n    <p>Details: cache-bur-kbur8200070-BUR 1798279332 2568308296</p>\n    <hr>\n    <p>Varnish cache server</p>\n  </body>\n</html>",
+  "at": 1798279331
+ },
+ "tiktok": {
+  "ok": true,
+  "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7723550830280804373\", \"raw\": {\"share_id\": \"v_pub_url~v2.7723550830280804373\"}}",
+  "stderr": "",
+  "at": 1798279332
+ }
+}
