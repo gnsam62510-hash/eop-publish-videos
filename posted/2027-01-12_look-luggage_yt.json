@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-12_look-luggage_yt",
+ "kind": "video",
+ "publish_at": "2026-12-26 21:00",
+ "posted_at": "2026-12-26T23:02+08:00",
+ "links": {
+  "yt": "https://www.youtube.com/shorts/mEw_cOZjkuk"
+ },
+ "results": {
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"mEw_cOZjkuk\", \"url\": \"https://www.youtube.com/shorts/mEw_cOZjkuk\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798297126
+  }
+ }
+}

@@ -1,8 +1,0 @@
-{
- "youtube": {
-  "ok": true,
-  "stdout": "{\"platform\": \"youtube\", \"id\": \"mEw_cOZjkuk\", \"url\": \"https://www.youtube.com/shorts/mEw_cOZjkuk\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
-  "stderr": "",
-  "at": 1798297126
- }
-}
