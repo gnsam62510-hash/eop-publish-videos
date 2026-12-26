@@ -1,0 +1,9 @@
+{
+ "slug": "2027-01-12_look-luggage_yt",
+ "publish_at": "2026-12-26 12:00",
+ "failed_at": "2026-12-26T12:00+08:00",
+ "reasons": [
+  "youtube: Error: HTTP 503 GET https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main/2027-01-12_look-luggage_yt/reel.mp4: \n<?xml version=\"1.0\" encoding=\"utf-8\"?>\n<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\"\n \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\">\n<html>\n  <head>\n    <title>503 Backend.max_conn reached</title>\n  </head>\n  <body>\n    <h1>Error 503 Backend.max_conn reached</h1>\n    <p>Backend.max_conn reached</p>\n    <h3>Error 54113</h3>\n    <p>Details: cache-bur-kbur8200070-BUR 1798257622 2279861467</p>\n    <hr>\n    <p>Varnish cache server</p>\n  </body>\n</html>"
+ ],
+ "posted_so_far": {}
+}
