@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-27_ig-how-are-you-making-out-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-26 11:00",
+ "posted_at": "2026-12-26T11:05+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhZV9--n2Sk/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122197786388660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7723443157110639873"
+ },
+ "results": {
+  "ig": {
+   "id": "18125082467098303",
+   "link": "https://www.instagram.com/p/DhZV9--n2Sk/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122197786388660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122197786388660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7723443064262182964",
+   "link": "https://www.tiktok.com/@eop_english/photo/7723443157110639873",
+   "ok": true
+  }
+ }
+}
