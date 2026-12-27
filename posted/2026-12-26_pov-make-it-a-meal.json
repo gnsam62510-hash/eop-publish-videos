@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-26_pov-make-it-a-meal",
+ "kind": "video",
+ "publish_at": "2026-12-27 18:00",
+ "posted_at": "2026-12-27T18:06+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/reel/Dhcq5AJBrFR/",
+  "fb": "https://www.facebook.com/reel/2880258782370587/",
+  "yt": "https://www.youtube.com/shorts/qQHWVv_BKPY",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7723922840273161480"
+ },
+ "results": {
+  "ig": {
+   "ok": true,
+   "stdout": "{\"platform\": \"instagram\", \"trial\": true, \"id\": \"17918316840484001\", \"permalink\": \"https://www.instagram.com/reel/Dhcq5AJBrFR/\"}",
+   "stderr": "",
+   "at": 1798365894
+  },
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"2880258782370587\", \"ai_label\": \"sent\", \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/2880258782370587/\"}",
+   "stderr": "",
+   "at": 1798365940
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"qQHWVv_BKPY\", \"url\": \"https://www.youtube.com/shorts/qQHWVv_BKPY\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798365942
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7723922773642594312\", \"raw\": {\"share_id\": \"v_pub_url~v2.7723922773642594312\"}}",
+   "stderr": "",
+   "at": 1798365943
+  }
+ }
+}
