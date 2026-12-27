@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-27_ig-shotgun-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-27 11:00",
+ "posted_at": "2026-12-27T11:02+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/Dhb6b1rDk3N/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122197879952660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7723813482818325781"
+ },
+ "results": {
+  "ig": {
+   "id": "18122697295813712",
+   "link": "https://www.instagram.com/p/Dhb6b1rDk3N/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122197879952660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122197879952660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7723813470131341333",
+   "link": "https://www.tiktok.com/@eop_english/photo/7723813482818325781",
+   "ok": true
+  }
+ }
+}
