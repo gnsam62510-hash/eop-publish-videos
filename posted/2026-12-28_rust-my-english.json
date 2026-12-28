@@ -1,0 +1,31 @@
+{
+ "slug": "2026-12-28_rust-my-english",
+ "kind": "video",
+ "publish_at": "2026-12-28 18:00",
+ "posted_at": "2026-12-28T18:02+08:00",
+ "links": {
+  "fb": "https://www.facebook.com/reel/1239928491690327/",
+  "yt": "https://www.youtube.com/shorts/RfBtIwqn91A",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7724292993116540181"
+ },
+ "results": {
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"1239928491690327\", \"ai_label\": \"sent\", \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/1239928491690327/\"}",
+   "stderr": "",
+   "at": 1798452103
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"RfBtIwqn91A\", \"url\": \"https://www.youtube.com/shorts/RfBtIwqn91A\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798452105
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7724292952280811572\", \"raw\": {\"share_id\": \"v_pub_url~v2.7724292952280811572\"}}",
+   "stderr": "",
+   "at": 1798452106
+  }
+ }
+}
