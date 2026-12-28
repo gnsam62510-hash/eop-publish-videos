@@ -5,8 +5,9 @@
   "ok": true
  },
  "fb": {
-  "ok": false,
-  "error": "HTTP 400 POST https://graph.facebook.com/v26.0/536983366160288/photos: {\"error\":{\"message\":\"Missing or invalid image file\",\"type\":\"OAuthException\",\"code\":324,\"error_subcode\":2069019,\"is_transient\":true,\"error_user_title\":\"\\u5fc5\\u9808\\u63d0\\u4f9b\\u5716\\u50cf\",\"error_user_msg\":\"\\u78ba\\u8a8d\\u4f60\\u7684\\u7c89\\u7d72\\u5c08\\u9801\\u8cbc\\u6587\\u5305\\u542b\\u53ef\\u7528\\u65bc\\u5ee3\\u544a\\u7684\\u5716\\u50cf\\u3002\",\"fbtrace_id\":\"A7QmODGMEEoijTS8kqAr3Y-\"}}"
+  "id": "536983366160288_122197978202660299",
+  "link": "https://www.facebook.com/122197489880660299/posts/122197978202660299",
+  "ok": true
  },
  "tiktok": {
   "id": "p_pub_url~v2.7724184895907678214",
