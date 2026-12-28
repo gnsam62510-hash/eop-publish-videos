@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-11_look-desk_yt",
+ "kind": "video",
+ "publish_at": "2026-12-28 12:00",
+ "posted_at": "2026-12-28T12:04+08:00",
+ "links": {
+  "yt": "https://www.youtube.com/shorts/uoYN8hepvus"
+ },
+ "results": {
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"uoYN8hepvus\", \"url\": \"https://www.youtube.com/shorts/uoYN8hepvus\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798430694
+  }
+ }
+}
