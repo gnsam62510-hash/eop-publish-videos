@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-28_ig-think-on-your-feet-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-28 21:00",
+ "posted_at": "2026-12-28T21:07+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhfkRyNJFwZ/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122198011112660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7724340490723708167"
+ },
+ "results": {
+  "ig": {
+   "id": "18476357068137011",
+   "link": "https://www.instagram.com/p/DhfkRyNJFwZ/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122198011112660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122198011112660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7724339825997973511",
+   "link": "https://www.tiktok.com/@eop_english/photo/7724340490723708167",
+   "ok": true
+  }
+ }
+}
