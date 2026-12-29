@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-29_ig-break-them-in-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-29 11:00",
+ "posted_at": "2026-12-29T11:02+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhhEDZsjZGN/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122198061392660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7724555721454456084"
+ },
+ "results": {
+  "ig": {
+   "id": "18039206348888166",
+   "link": "https://www.instagram.com/p/DhhEDZsjZGN/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122198061392660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122198061392660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7724555677271984148",
+   "link": "https://www.tiktok.com/@eop_english/photo/7724555721454456084",
+   "ok": true
+  }
+ }
+}
