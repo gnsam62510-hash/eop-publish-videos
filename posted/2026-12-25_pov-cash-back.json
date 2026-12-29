@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-25_pov-cash-back",
+ "kind": "video",
+ "publish_at": "2026-12-29 18:00",
+ "posted_at": "2026-12-29T18:06+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/reel/Dhh0edxplnL/",
+  "fb": "https://www.facebook.com/reel/2424061241715308/",
+  "yt": "https://www.youtube.com/shorts/NB7pVdoFlAE",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7724664993152601352"
+ },
+ "results": {
+  "ig": {
+   "ok": true,
+   "stdout": "{\"platform\": \"instagram\", \"trial\": true, \"id\": \"18130840636995198\", \"permalink\": \"https://www.instagram.com/reel/Dhh0edxplnL/\"}",
+   "stderr": "",
+   "at": 1798538691
+  },
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"2424061241715308\", \"ai_label\": \"sent\", \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/2424061241715308/\"}",
+   "stderr": "",
+   "at": 1798538722
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"NB7pVdoFlAE\", \"url\": \"https://www.youtube.com/shorts/NB7pVdoFlAE\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798538724
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7724664945920460808\", \"raw\": {\"share_id\": \"v_pub_url~v2.7724664945920460808\"}}",
+   "stderr": "",
+   "at": 1798538725
+  }
+ }
+}
