@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-06_silent-subtle-mortgage-sword_yt",
+ "kind": "video",
+ "publish_at": "2026-12-29 12:00",
+ "posted_at": "2026-12-29T12:02+08:00",
+ "links": {
+  "yt": "https://www.youtube.com/shorts/TY6PmUnAlZU"
+ },
+ "results": {
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"TY6PmUnAlZU\", \"url\": \"https://www.youtube.com/shorts/TY6PmUnAlZU\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798516965
+  }
+ }
+}
