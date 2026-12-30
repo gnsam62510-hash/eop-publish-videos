@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-02_pov-card-for-incidentals_yt",
+ "kind": "video",
+ "publish_at": "2026-12-30 12:00",
+ "posted_at": "2026-12-30T12:03+08:00",
+ "links": {
+  "yt": "https://www.youtube.com/shorts/fjOR0-uCRhc"
+ },
+ "results": {
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"fjOR0-uCRhc\", \"url\": \"https://www.youtube.com/shorts/fjOR0-uCRhc\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798603395
+  }
+ }
+}
