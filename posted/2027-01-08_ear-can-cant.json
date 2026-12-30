@@ -1,0 +1,38 @@
+{
+ "slug": "2027-01-08_ear-can-cant",
+ "kind": "video",
+ "publish_at": "2026-12-30 18:00",
+ "posted_at": "2026-12-30T18:07+08:00",
+ "links": {
+  "fb": "https://www.facebook.com/reel/2457382065002273/",
+  "ig": "https://www.instagram.com/reel/DhkZbm3M3Ic/",
+  "yt": "https://www.youtube.com/shorts/c56xKMcB-5Q",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7725036307747048724"
+ },
+ "results": {
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"2457382065002273\", \"ai_label\": null, \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/2457382065002273/\"}",
+   "stderr": "",
+   "at": 1798625124
+  },
+  "ig": {
+   "ok": true,
+   "stdout": "{\"platform\": \"instagram\", \"trial\": true, \"id\": \"18115378064574872\", \"permalink\": \"https://www.instagram.com/reel/DhkZbm3M3Ic/\"}",
+   "stderr": "",
+   "at": 1798625172
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"c56xKMcB-5Q\", \"url\": \"https://www.youtube.com/shorts/c56xKMcB-5Q\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798625176
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7725036196107274248\", \"raw\": {\"share_id\": \"v_pub_url~v2.7725036196107274248\"}}",
+   "stderr": "",
+   "at": 1798625177
+  }
+ }
+}
