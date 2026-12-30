@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-30_ig-whip-on-that-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-30 21:00",
+ "posted_at": "2026-12-30T21:06+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhktwAVjzEr/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122198186042660299",
+  "tiktok": "publish_id p_pub_url~v2.7725081922791344148（TikTok 還在處理，連結稍後才有）"
+ },
+ "results": {
+  "ig": {
+   "id": "18424133569080496",
+   "link": "https://www.instagram.com/p/DhktwAVjzEr/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122198186042660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122198186042660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7725081922791344148",
+   "link": "publish_id p_pub_url~v2.7725081922791344148（TikTok 還在處理，連結稍後才有）",
+   "ok": true
+  }
+ }
+}
