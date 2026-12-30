@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-30_ig-did-you-find-everything-okay-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-30 11:00",
+ "posted_at": "2026-12-30T11:06+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhjpSpJjTSN/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122198149016660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7724927875450686721"
+ },
+ "results": {
+  "ig": {
+   "id": "17923649979555357",
+   "link": "https://www.instagram.com/p/DhjpSpJjTSN/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122198149016660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122198149016660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7724927640431478836",
+   "link": "https://www.tiktok.com/@eop_english/photo/7724927875450686721",
+   "ok": true
+  }
+ }
+}
