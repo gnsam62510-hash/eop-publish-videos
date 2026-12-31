@@ -1,0 +1,28 @@
+{
+ "slug": "2026-12-31_ig-carousel-7-threads",
+ "kind": "carousel",
+ "publish_at": "2026-12-31 11:00",
+ "posted_at": "2026-12-31T11:06+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhmOIcojHmq/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122198236856660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7725298941696183559"
+ },
+ "results": {
+  "ig": {
+   "id": "18092356859336883",
+   "link": "https://www.instagram.com/p/DhmOIcojHmq/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122198236856660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122198236856660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7725298873551489031",
+   "link": "https://www.tiktok.com/@eop_english/photo/7725298941696183559",
+   "ok": true
+  }
+ }
+}
