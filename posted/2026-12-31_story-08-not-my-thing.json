@@ -1,0 +1,22 @@
+{
+ "slug": "2026-12-31_story-08-not-my-thing",
+ "kind": "story",
+ "publish_at": "2026-12-31 20:00",
+ "posted_at": "2026-12-31T20:01+08:00",
+ "links": {
+  "ig_story_1": "https://www.instagram.com/stories/eop_english/4064267392103983830",
+  "ig_story_2": "https://www.instagram.com/stories/eop_english/4064267452703125299"
+ },
+ "results": {
+  "story_1.jpg": {
+   "ok": true,
+   "id": "18115130474211884",
+   "link": "https://www.instagram.com/stories/eop_english/4064267392103983830"
+  },
+  "story_2.jpg": {
+   "ok": true,
+   "id": "18178402282465223",
+   "link": "https://www.instagram.com/stories/eop_english/4064267452703125299"
+  }
+ }
+}
