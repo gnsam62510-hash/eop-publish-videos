@@ -1,0 +1,38 @@
+{
+ "slug": "2026-12-31_pov-open-a-tab",
+ "kind": "video",
+ "publish_at": "2026-12-31 18:00",
+ "posted_at": "2026-12-31T18:05+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/reel/Dhm9-Z2M8AL/",
+  "fb": "https://www.facebook.com/reel/1180855491506303/",
+  "yt": "https://www.youtube.com/shorts/CGNRA-WPl4Q",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7725407005069888788"
+ },
+ "results": {
+  "ig": {
+   "ok": true,
+   "stdout": "{\"platform\": \"instagram\", \"trial\": true, \"id\": \"18482505043137646\", \"permalink\": \"https://www.instagram.com/reel/Dhm9-Z2M8AL/\"}",
+   "stderr": "",
+   "at": 1798711444
+  },
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"1180855491506303\", \"ai_label\": \"sent\", \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/1180855491506303/\"}",
+   "stderr": "",
+   "at": 1798711488
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"CGNRA-WPl4Q\", \"url\": \"https://www.youtube.com/shorts/CGNRA-WPl4Q\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798711489
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7725406886694225940\", \"raw\": {\"share_id\": \"v_pub_url~v2.7725406886694225940\"}}",
+   "stderr": "",
+   "at": 1798711491
+  }
+ }
+}
