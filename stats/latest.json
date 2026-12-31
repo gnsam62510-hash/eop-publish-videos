@@ -1,18 +1,18 @@
 {
- "collected_taipei": "2026-12-31 03:44",
+ "collected_taipei": "2027-01-01 02:00",
  "days": 60,
  "status": {
   "instagram": {
    "ok": true,
    "level": "insights",
    "note": "",
-   "posts": 78
+   "posts": 79
   },
   "facebook": {
    "ok": true,
    "level": "insights",
    "note": "",
-   "posts": 61
+   "posts": 60
   },
   "youtube": {
    "ok": true,
@@ -24,10 +24,164 @@
    "ok": true,
    "level": "api",
    "note": "",
-   "posts": 74
+   "posts": 75
   }
  },
  "rows": [
+  {
+   "platform": "tiktok",
+   "id": "7725453721114561812",
+   "published_taipei": "2026-12-31 21:03",
+   "title": "Break a leg 是什麼意思？面試前朋友叫我「斷一條腿」？😨 其實是：祝你好運、表現順利！滑到最後還有 4 種「加",
+   "link": "https://www.tiktok.com/@eop_english/video/7725453721114561812",
+   "media_type": "video",
+   "duration_s": 0,
+   "views": 103,
+   "reach": 0,
+   "likes": 3,
+   "comments": 0,
+   "shares": 0,
+   "saves": 2,
+   "avg_watch_s": 7.37,
+   "hold_3s_pct": "",
+   "full_watch_pct": 5.6,
+   "data_level": "api",
+   "collected_taipei": "2027-01-01 02:00"
+  },
+  {
+   "platform": "instagram",
+   "id": "18011400380793502",
+   "published_taipei": "2026-12-31 21:03",
+   "title": "Break a leg 是什麼意思？面試前朋友叫我「斷一條腿」？😨 其實是：祝你好運、表現順利！滑到最後還有 4 種「加",
+   "link": "https://www.instagram.com/p/DhnShhoj7bR/",
+   "media_type": "carousel",
+   "likes": 1,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 40,
+   "reach": 18,
+   "saves": 0,
+   "shares": 0
+  },
+  {
+   "platform": "youtube",
+   "id": "CGNRA-WPl4Q",
+   "published_taipei": "2026-12-31 18:05",
+   "title": "Open a tab 是開分頁？酒吧掛帳英文怎麼說",
+   "link": "https://www.youtube.com/shorts/CGNRA-WPl4Q",
+   "media_type": "short",
+   "duration_s": 40,
+   "views": 736,
+   "likes": 20,
+   "comments": 0,
+   "data_level": "api",
+   "collected_taipei": "2027-01-01 02:00"
+  },
+  {
+   "platform": "tiktok",
+   "id": "7725407005069888788",
+   "published_taipei": "2026-12-31 18:04",
+   "title": "Do you want to open a tab? 是什麼意思？酒保要開分頁？先選 A、B、C 再看答案 🍸 其實中文",
+   "link": "https://www.tiktok.com/@eop_english/video/7725407005069888788",
+   "media_type": "video",
+   "duration_s": 39.25,
+   "views": 122,
+   "reach": 0,
+   "likes": 4,
+   "comments": 0,
+   "shares": 0,
+   "saves": 4,
+   "avg_watch_s": 7.97,
+   "hold_3s_pct": 36,
+   "full_watch_pct": 1.42,
+   "data_level": "api",
+   "collected_taipei": "2027-01-01 02:00"
+  },
+  {
+   "platform": "facebook",
+   "id": "1180855491506303",
+   "published_taipei": "2026-12-31 18:04",
+   "title": "Do you want to open a tab? 是什麼意思？酒保要幫你開新分頁嗎？🍸 其實 open a tab ",
+   "link": "https://www.facebook.com/reel/1180855491506303/",
+   "media_type": "reel",
+   "duration_s": 39.23,
+   "views": 22,
+   "likes": 0,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2027-01-01 02:00",
+   "reach": "",
+   "avg_watch_s": 2.96
+  },
+  {
+   "platform": "instagram",
+   "id": "18482505043137646",
+   "published_taipei": "2026-12-31 18:03",
+   "title": "Do you want to open a tab? 是什麼意思？酒保要幫你開新分頁嗎？🍸 其實 open a tab ",
+   "link": "https://www.instagram.com/reel/Dhm9-Z2M8AL/",
+   "media_type": "reel",
+   "likes": 3,
+   "comments": 1,
+   "data_level": "insights",
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 117,
+   "reach": 103,
+   "saves": 1,
+   "shares": 0,
+   "avg_watch_s": 12.87,
+   "hold_3s_pct": 25.7
+  },
+  {
+   "platform": "youtube",
+   "id": "gXUQAT6SHIo",
+   "published_taipei": "2026-12-31 12:02",
+   "title": "「辛苦了」英文怎麼說？You killed it 是什麼意思",
+   "link": "https://www.youtube.com/shorts/gXUQAT6SHIo",
+   "media_type": "short",
+   "duration_s": 42,
+   "views": 258,
+   "likes": 6,
+   "comments": 0,
+   "data_level": "api",
+   "collected_taipei": "2027-01-01 02:00"
+  },
+  {
+   "platform": "tiktok",
+   "id": "7725298941696183559",
+   "published_taipei": "2026-12-31 11:05",
+   "title": "Carousel 7 是什麼意思？機場人員叫我去 7 號「旋轉木馬」？🎠 其實是：7 號行李轉盤！滑到最後還有 4 個機",
+   "link": "https://www.tiktok.com/@eop_english/video/7725298941696183559",
+   "media_type": "video",
+   "duration_s": 0,
+   "views": 491,
+   "reach": 0,
+   "likes": 8,
+   "comments": 0,
+   "shares": 0,
+   "saves": 3,
+   "avg_watch_s": 11.8,
+   "hold_3s_pct": "",
+   "full_watch_pct": 3.57,
+   "data_level": "api",
+   "collected_taipei": "2027-01-01 02:00"
+  },
+  {
+   "platform": "instagram",
+   "id": "18092356859336883",
+   "published_taipei": "2026-12-31 11:05",
+   "title": "Carousel 7 是什麼意思？機場人員叫我去 7 號「旋轉木馬」？🎠 其實是：7 號行李轉盤！滑到最後還有 4 個機",
+   "link": "https://www.instagram.com/p/DhmOIcojHmq/",
+   "media_type": "carousel",
+   "likes": 2,
+   "comments": 0,
+   "data_level": "insights",
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 100,
+   "reach": 36,
+   "saves": 1,
+   "shares": 0
+  },
   {
    "platform": "tiktok",
    "id": "7725082617749458197",
@@ -36,17 +190,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7725082617749458197",
    "media_type": "video",
    "duration_s": 0,
-   "views": 232,
+   "views": 456,
    "reach": 0,
-   "likes": 2,
+   "likes": 5,
    "comments": 0,
    "shares": 0,
-   "saves": 1,
-   "avg_watch_s": 10.01,
+   "saves": 3,
+   "avg_watch_s": 12.35,
    "hold_3s_pct": "",
-   "full_watch_pct": 5.54,
+   "full_watch_pct": 3.9,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -55,13 +209,13 @@
    "title": "Do you want whip on that? 是什麼意思？店員問我熱可可要不要加「鞭子」？😳 其實是：要不要加鮮奶",
    "link": "https://www.instagram.com/p/DhktwAVjzEr/",
    "media_type": "carousel",
-   "likes": 0,
+   "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 77,
-   "reach": 30,
-   "saves": 1,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 128,
+   "reach": 52,
+   "saves": 2,
    "shares": 0
   },
   {
@@ -72,11 +226,11 @@
    "link": "https://www.youtube.com/shorts/c56xKMcB-5Q",
    "media_type": "short",
    "duration_s": 51,
-   "views": 1074,
-   "likes": 14,
+   "views": 1151,
+   "likes": 15,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "tiktok",
@@ -86,17 +240,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7725036307747048724",
    "media_type": "video",
    "duration_s": 50.82,
-   "views": 98,
+   "views": 117,
    "reach": 0,
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "shares": 0,
-   "saves": 0,
-   "avg_watch_s": 9.6,
-   "hold_3s_pct": 35,
-   "full_watch_pct": 4.92,
+   "saves": 1,
+   "avg_watch_s": 9.24,
+   "hold_3s_pct": 34,
+   "full_watch_pct": 4.64,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -108,7 +262,7 @@
    "likes": 6,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 141,
    "reach": 118,
    "saves": 0,
@@ -124,13 +278,13 @@
    "link": "https://www.facebook.com/reel/2457382065002273/",
    "media_type": "reel",
    "duration_s": 50.8,
-   "views": 23,
+   "views": 41,
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
-   "avg_watch_s": 2.87
+   "avg_watch_s": 2.4
   },
   {
    "platform": "youtube",
@@ -140,11 +294,11 @@
    "link": "https://www.youtube.com/shorts/fjOR0-uCRhc",
    "media_type": "short",
    "duration_s": 46,
-   "views": 492,
-   "likes": 8,
+   "views": 970,
+   "likes": 14,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "tiktok",
@@ -154,17 +308,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7724927875450686721",
    "media_type": "video",
    "duration_s": 0,
-   "views": 2894,
+   "views": 3840,
    "reach": 0,
-   "likes": 16,
+   "likes": 26,
    "comments": 0,
-   "shares": 0,
-   "saves": 9,
-   "avg_watch_s": 13.39,
+   "shares": 1,
+   "saves": 12,
+   "avg_watch_s": 13.05,
    "hold_3s_pct": "",
-   "full_watch_pct": 6.53,
+   "full_watch_pct": 6.4,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -176,9 +330,9 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 76,
-   "reach": 31,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 85,
+   "reach": 35,
    "saves": 0,
    "shares": 0
   },
@@ -190,17 +344,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7724711504544550165",
    "media_type": "video",
    "duration_s": 0,
-   "views": 898,
-   "reach": 0,
-   "likes": 6,
+   "views": 1030,
+   "reach": 490,
+   "likes": 7,
    "comments": 0,
    "shares": 1,
    "saves": 7,
-   "avg_watch_s": 13.42,
+   "avg_watch_s": 13.21,
    "hold_3s_pct": "",
-   "full_watch_pct": 5.76,
+   "full_watch_pct": 5.98,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -212,9 +366,9 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 79,
-   "reach": 40,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 90,
+   "reach": 45,
    "saves": 1,
    "shares": 0
   },
@@ -226,11 +380,11 @@
    "link": "https://www.youtube.com/shorts/NB7pVdoFlAE",
    "media_type": "short",
    "duration_s": 39,
-   "views": 1131,
-   "likes": 15,
+   "views": 1142,
+   "likes": 16,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "tiktok",
@@ -240,17 +394,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7724664993152601352",
    "media_type": "video",
    "duration_s": 38.87,
-   "views": 202,
-   "reach": 0,
+   "views": 205,
+   "reach": 134,
    "likes": 7,
    "comments": 0,
    "shares": 0,
    "saves": 3,
-   "avg_watch_s": 11.34,
+   "avg_watch_s": 11.32,
    "hold_3s_pct": 36,
-   "full_watch_pct": 5.46,
+   "full_watch_pct": 5.39,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -262,13 +416,13 @@
    "likes": 6,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 333,
-   "reach": 295,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 334,
+   "reach": 296,
    "saves": 1,
    "shares": 1,
-   "avg_watch_s": 12.2,
-   "hold_3s_pct": 35.9
+   "avg_watch_s": 12.16,
+   "hold_3s_pct": 35.8
   },
   {
    "platform": "facebook",
@@ -282,7 +436,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 12.76
   },
@@ -294,11 +448,11 @@
    "link": "https://www.youtube.com/shorts/hsqgAEyooHE",
    "media_type": "short",
    "duration_s": 164,
-   "views": 1,
+   "views": 4,
    "likes": 0,
    "comments": 0,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -308,11 +462,14 @@
    "link": "https://www.youtube.com/shorts/TY6PmUnAlZU",
    "media_type": "short",
    "duration_s": 40,
-   "views": 1219,
-   "likes": 33,
+   "views": 1309,
+   "likes": 36,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "data_level": "analytics",
+   "collected_taipei": "2027-01-01 02:00",
+   "avg_watch_s": 35,
+   "full_watch_pct": 89.07,
+   "shares": 0
   },
   {
    "platform": "tiktok",
@@ -322,17 +479,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7724555721454456084",
    "media_type": "video",
    "duration_s": 0,
-   "views": 216,
-   "reach": 0,
+   "views": 238,
+   "reach": 119,
    "likes": 4,
    "comments": 0,
    "shares": 0,
    "saves": 2,
-   "avg_watch_s": 14.84,
+   "avg_watch_s": 14.67,
    "hold_3s_pct": "",
-   "full_watch_pct": 3.41,
+   "full_watch_pct": 3.79,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -344,9 +501,9 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 109,
-   "reach": 51,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 127,
+   "reach": 57,
    "saves": 1,
    "shares": 0
   },
@@ -358,17 +515,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7724340490723708167",
    "media_type": "video",
    "duration_s": 0,
-   "views": 1966,
-   "reach": 764,
-   "likes": 14,
+   "views": 2041,
+   "reach": 1788,
+   "likes": 16,
    "comments": 0,
    "shares": 0,
    "saves": 7,
    "avg_watch_s": 11.18,
    "hold_3s_pct": "",
-   "full_watch_pct": 3.14,
+   "full_watch_pct": 3.06,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -380,7 +537,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 61,
    "reach": 28,
    "saves": 1,
@@ -394,11 +551,14 @@
    "link": "https://www.youtube.com/shorts/RfBtIwqn91A",
    "media_type": "short",
    "duration_s": 54,
-   "views": 678,
+   "views": 682,
    "likes": 17,
    "comments": 1,
-   "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "data_level": "analytics",
+   "collected_taipei": "2027-01-01 02:00",
+   "avg_watch_s": 34,
+   "full_watch_pct": 64.23,
+   "shares": 0
   },
   {
    "platform": "tiktok",
@@ -408,17 +568,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7724292993116540181",
    "media_type": "video",
    "duration_s": 53.61,
-   "views": 210,
-   "reach": 106,
+   "views": 211,
+   "reach": 205,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "saves": 3,
-   "avg_watch_s": 6.71,
+   "avg_watch_s": 6.8,
    "hold_3s_pct": 28,
-   "full_watch_pct": 1.12,
+   "full_watch_pct": 1.47,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -432,7 +592,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 5.09
   },
@@ -447,8 +607,11 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "data_level": "analytics",
+   "collected_taipei": "2027-01-01 02:00",
+   "avg_watch_s": 16,
+   "full_watch_pct": 9.85,
+   "shares": 0
   },
   {
    "platform": "youtube",
@@ -458,14 +621,14 @@
    "link": "https://www.youtube.com/shorts/uoYN8hepvus",
    "media_type": "short",
    "duration_s": 44,
-   "views": 455,
-   "likes": 15,
+   "views": 456,
+   "likes": 16,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
-   "avg_watch_s": 37,
-   "full_watch_pct": 84.47,
-   "shares": 0
+   "collected_taipei": "2027-01-01 02:00",
+   "avg_watch_s": 39,
+   "full_watch_pct": 89.26,
+   "shares": 2
   },
   {
    "platform": "tiktok",
@@ -475,17 +638,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7724185105031236870",
    "media_type": "video",
    "duration_s": 0,
-   "views": 363,
-   "reach": 277,
+   "views": 365,
+   "reach": 354,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 2,
-   "avg_watch_s": 6.75,
+   "avg_watch_s": 6.79,
    "hold_3s_pct": "",
-   "full_watch_pct": 2.97,
+   "full_watch_pct": 2.92,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -497,7 +660,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 88,
    "reach": 36,
    "saves": 1,
@@ -511,17 +674,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7723968835925134598",
    "media_type": "video",
    "duration_s": 0,
-   "views": 266,
-   "reach": 218,
+   "views": 270,
+   "reach": 244,
    "likes": 4,
    "comments": 0,
    "shares": 0,
    "saves": 3,
-   "avg_watch_s": 12.08,
+   "avg_watch_s": 12.36,
    "hold_3s_pct": "",
-   "full_watch_pct": 7.28,
+   "full_watch_pct": 7.52,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -533,7 +696,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 92,
    "reach": 32,
    "saves": 1,
@@ -547,13 +710,13 @@
    "link": "https://www.youtube.com/shorts/qQHWVv_BKPY",
    "media_type": "short",
    "duration_s": 39,
-   "views": 31,
+   "views": 36,
    "likes": 1,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
-   "avg_watch_s": 107,
-   "full_watch_pct": 275.62,
+   "collected_taipei": "2027-01-01 02:00",
+   "avg_watch_s": 61,
+   "full_watch_pct": 158.48,
    "shares": 0
   },
   {
@@ -564,17 +727,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7723922840273161480",
    "media_type": "video",
    "duration_s": 38.74,
-   "views": 142,
-   "reach": 138,
+   "views": 143,
+   "reach": 140,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "avg_watch_s": 4.46,
+   "avg_watch_s": 4.58,
    "hold_3s_pct": 21,
-   "full_watch_pct": 2.38,
+   "full_watch_pct": 2.37,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -586,7 +749,7 @@
    "likes": 0,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 113,
    "reach": 104,
    "saves": 0,
@@ -606,7 +769,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 6.7
   },
@@ -622,7 +785,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 18,
    "full_watch_pct": 10.17,
    "shares": 0
@@ -635,14 +798,14 @@
    "link": "https://www.youtube.com/shorts/FaVsiCB9CkU",
    "media_type": "short",
    "duration_s": 35,
-   "views": 1181,
+   "views": 1186,
    "likes": 23,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 30,
-   "full_watch_pct": 86.05,
-   "shares": 2
+   "full_watch_pct": 86.2,
+   "shares": 5
   },
   {
    "platform": "tiktok",
@@ -652,17 +815,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7723813482818325781",
    "media_type": "video",
    "duration_s": 0,
-   "views": 1280,
-   "reach": 1089,
+   "views": 1304,
+   "reach": 1245,
    "likes": 9,
    "comments": 0,
    "shares": 0,
    "saves": 2,
-   "avg_watch_s": 10.31,
+   "avg_watch_s": 10.36,
    "hold_3s_pct": "",
-   "full_watch_pct": 5.07,
+   "full_watch_pct": 5.12,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -674,9 +837,9 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 153,
-   "reach": 73,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 158,
+   "reach": 75,
    "saves": 1,
    "shares": 0
   },
@@ -692,10 +855,10 @@
    "likes": 14,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 31,
-   "full_watch_pct": 79.45,
-   "shares": 5
+   "full_watch_pct": 79.01,
+   "shares": 6
   },
   {
    "platform": "youtube",
@@ -709,9 +872,9 @@
    "likes": 19,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 39,
-   "full_watch_pct": 79.67,
+   "full_watch_pct": 78.99,
    "shares": 3
   },
   {
@@ -723,16 +886,16 @@
    "media_type": "video",
    "duration_s": 0,
    "views": 562,
-   "reach": 557,
+   "reach": 560,
    "likes": 2,
    "comments": 0,
    "shares": 0,
    "saves": 3,
-   "avg_watch_s": 9.79,
+   "avg_watch_s": 9.78,
    "hold_3s_pct": "",
-   "full_watch_pct": 6.51,
+   "full_watch_pct": 6.5,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -741,12 +904,12 @@
    "title": "How would you like your eggs? 是什麼意思？服務生問我「喜不喜歡我的蛋」？🍳 其實是：你的蛋",
    "link": "https://www.instagram.com/p/Dhaavcuibgi/",
    "media_type": "carousel",
-   "likes": 1,
+   "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 168,
-   "reach": 78,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 177,
+   "reach": 80,
    "saves": 2,
    "shares": 1
   },
@@ -758,17 +921,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7723550897741040917",
    "media_type": "video",
    "duration_s": 39.81,
-   "views": 166,
+   "views": 167,
    "reach": 165,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "saves": 0,
-   "avg_watch_s": 8.04,
+   "avg_watch_s": 8.17,
    "hold_3s_pct": 36,
-   "full_watch_pct": 2.75,
+   "full_watch_pct": 2.74,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -782,7 +945,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 13.23
   },
@@ -798,7 +961,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 83,
    "full_watch_pct": 51.84,
    "shares": 0
@@ -811,17 +974,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7723443157110639873",
    "media_type": "video",
    "duration_s": 0,
-   "views": 1071,
-   "reach": 1029,
+   "views": 1088,
+   "reach": 1053,
    "likes": 13,
    "comments": 0,
    "shares": 1,
    "saves": 7,
-   "avg_watch_s": 10.53,
+   "avg_watch_s": 10.46,
    "hold_3s_pct": "",
-   "full_watch_pct": 4.76,
+   "full_watch_pct": 4.67,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -833,9 +996,9 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 187,
-   "reach": 66,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 191,
+   "reach": 69,
    "saves": 2,
    "shares": 0
   },
@@ -847,17 +1010,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7723226960540765492",
    "media_type": "video",
    "duration_s": 0,
-   "views": 515,
+   "views": 516,
    "reach": 515,
    "likes": 5,
    "comments": 0,
    "shares": 0,
-   "saves": 2,
-   "avg_watch_s": 9.45,
+   "saves": 3,
+   "avg_watch_s": 9.44,
    "hold_3s_pct": "",
-   "full_watch_pct": 2.1,
+   "full_watch_pct": 2.09,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -869,7 +1032,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 108,
    "reach": 43,
    "saves": 1,
@@ -887,9 +1050,9 @@
    "likes": 22,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 30,
-   "full_watch_pct": 82.97,
+   "full_watch_pct": 82.95,
    "shares": 1
   },
   {
@@ -906,11 +1069,11 @@
    "comments": 0,
    "shares": 0,
    "saves": 1,
-   "avg_watch_s": 20.38,
+   "avg_watch_s": 20.28,
    "hold_3s_pct": 27,
-   "full_watch_pct": 3.28,
+   "full_watch_pct": 3.26,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -924,7 +1087,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 4.41
   },
@@ -938,7 +1101,7 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 138,
    "reach": 129,
    "saves": 1,
@@ -954,11 +1117,11 @@
    "link": "https://www.youtube.com/shorts/yTpA1kyPILc",
    "media_type": "short",
    "duration_s": 174,
-   "views": 4,
+   "views": 5,
    "likes": 0,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 112,
    "full_watch_pct": 64.39,
    "shares": 0
@@ -981,7 +1144,7 @@
    "hold_3s_pct": "",
    "full_watch_pct": 6.4,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -993,9 +1156,9 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 138,
-   "reach": 40,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 143,
+   "reach": 42,
    "saves": 1,
    "shares": 0
   },
@@ -1007,17 +1170,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7722856160394611988",
    "media_type": "video",
    "duration_s": 0,
-   "views": 2519,
-   "reach": 2508,
+   "views": 2523,
+   "reach": 2512,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 9,
-   "avg_watch_s": 12.28,
+   "avg_watch_s": 12.26,
    "hold_3s_pct": "",
-   "full_watch_pct": 5.63,
+   "full_watch_pct": 5.62,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1029,9 +1192,9 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 177,
-   "reach": 77,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 180,
+   "reach": 79,
    "saves": 1,
    "shares": 0
   },
@@ -1047,9 +1210,9 @@
    "likes": 23,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 23,
-   "full_watch_pct": 42.61,
+   "full_watch_pct": 42.57,
    "shares": 3
   },
   {
@@ -1061,7 +1224,7 @@
    "media_type": "video",
    "duration_s": 55.2,
    "views": 213,
-   "reach": 212,
+   "reach": 213,
    "likes": 5,
    "comments": 0,
    "shares": 0,
@@ -1070,7 +1233,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 1.13,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -1084,7 +1247,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 10.74
   },
@@ -1098,13 +1261,13 @@
    "likes": 32,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 1128,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 1130,
    "reach": 1039,
    "saves": 8,
    "shares": 10,
-   "avg_watch_s": 10.73,
-   "hold_3s_pct": 55.1
+   "avg_watch_s": 10.71,
+   "hold_3s_pct": 55
   },
   {
    "platform": "youtube",
@@ -1118,9 +1281,9 @@
    "likes": 16,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 24,
-   "full_watch_pct": 51.16,
+   "full_watch_pct": 51.1,
    "shares": 0
   },
   {
@@ -1131,8 +1294,8 @@
    "link": "https://www.tiktok.com/@eop_english/video/7722716192565153030",
    "media_type": "video",
    "duration_s": 47.4,
-   "views": 501,
-   "reach": 500,
+   "views": 502,
+   "reach": 501,
    "likes": 24,
    "comments": 0,
    "shares": 2,
@@ -1141,7 +1304,7 @@
    "hold_3s_pct": 46,
    "full_watch_pct": 1.84,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1153,7 +1316,7 @@
    "likes": 2,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 127,
    "reach": 117,
    "saves": 0,
@@ -1173,7 +1336,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 5.86
   },
@@ -1185,8 +1348,8 @@
    "link": "https://www.tiktok.com/@eop_english/video/7722701242895486229",
    "media_type": "video",
    "duration_s": 0,
-   "views": 7958,
-   "reach": 7762,
+   "views": 7960,
+   "reach": 7945,
    "likes": 32,
    "comments": 3,
    "shares": 1,
@@ -1195,7 +1358,7 @@
    "hold_3s_pct": "",
    "full_watch_pct": 4.03,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1207,7 +1370,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 306,
    "reach": 130,
    "saves": 3,
@@ -1221,11 +1384,11 @@
    "link": "https://www.youtube.com/shorts/f8F8aMb7Fpg",
    "media_type": "short",
    "duration_s": 172,
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 48,
    "full_watch_pct": 28.06,
    "shares": 0
@@ -1242,7 +1405,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 35,
    "full_watch_pct": 20.47,
    "shares": 0
@@ -1259,7 +1422,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 29,
    "full_watch_pct": 16.79,
    "shares": 0
@@ -1276,7 +1439,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 27,
    "full_watch_pct": 15.58,
    "shares": 0
@@ -1289,17 +1452,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7722496616917110017",
    "media_type": "video",
    "duration_s": 0,
-   "views": 13050,
-   "reach": 12835,
+   "views": 13056,
+   "reach": 13048,
    "likes": 105,
    "comments": 0,
    "shares": 4,
-   "saves": 37,
+   "saves": 36,
    "avg_watch_s": 13.88,
    "hold_3s_pct": "",
    "full_watch_pct": 7.23,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1311,9 +1474,9 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 251,
-   "reach": 121,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 252,
+   "reach": 122,
    "saves": 3,
    "shares": 1
   },
@@ -1325,13 +1488,13 @@
    "link": "https://www.youtube.com/shorts/DJg6lfW7hnM",
    "media_type": "short",
    "duration_s": 489,
-   "views": 10,
+   "views": 11,
    "likes": 1,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
-   "avg_watch_s": 52,
-   "full_watch_pct": 10.81,
+   "collected_taipei": "2027-01-01 02:00",
+   "avg_watch_s": 40,
+   "full_watch_pct": 8.29,
    "shares": 0
   },
   {
@@ -1346,7 +1509,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 28,
    "full_watch_pct": 54.56,
    "shares": 0
@@ -1359,7 +1522,7 @@
    "link": "https://www.tiktok.com/@eop_english/video/7719747722055634182",
    "media_type": "video",
    "duration_s": 52.37,
-   "views": 190,
+   "views": 191,
    "reach": 189,
    "likes": 7,
    "comments": 0,
@@ -1369,7 +1532,7 @@
    "hold_3s_pct": 47,
    "full_watch_pct": 3.11,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1381,7 +1544,7 @@
    "likes": 2,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 108,
    "reach": 103,
    "saves": 0,
@@ -1401,7 +1564,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 6.5
   },
@@ -1415,7 +1578,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 273,
    "reach": 111,
    "saves": 2,
@@ -1429,13 +1592,13 @@
    "link": "https://www.youtube.com/shorts/k-kzXJ3tXmI",
    "media_type": "short",
    "duration_s": 46,
-   "views": 1210,
+   "views": 1211,
    "likes": 16,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 22,
-   "full_watch_pct": 48.41,
+   "full_watch_pct": 48.42,
    "shares": 5
   },
   {
@@ -1456,7 +1619,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 2.89,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1468,7 +1631,7 @@
    "likes": 1,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 114,
    "reach": 106,
    "saves": 1,
@@ -1488,7 +1651,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 0.38
   },
@@ -1504,7 +1667,7 @@
    "likes": 9,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 16,
    "full_watch_pct": 51.49,
    "shares": 4
@@ -1527,7 +1690,7 @@
    "hold_3s_pct": 45,
    "full_watch_pct": 0.72,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -1541,7 +1704,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 2.94
   },
@@ -1555,7 +1718,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 168,
    "reach": 59,
    "saves": 1,
@@ -1571,7 +1734,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 126,
    "reach": 49,
    "saves": 0,
@@ -1585,13 +1748,13 @@
    "link": "https://www.youtube.com/shorts/b3e5vT1hNgU",
    "media_type": "short",
    "duration_s": 40,
-   "views": 1303,
+   "views": 1304,
    "likes": 20,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 24,
-   "full_watch_pct": 60.73,
+   "full_watch_pct": 60.68,
    "shares": 7
   },
   {
@@ -1602,13 +1765,13 @@
    "link": "https://www.youtube.com/shorts/quKPPH3Q3jc",
    "media_type": "short",
    "duration_s": 31,
-   "views": 1136,
+   "views": 1137,
    "likes": 11,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 18,
-   "full_watch_pct": 58.84,
+   "full_watch_pct": 58.79,
    "shares": 0
   },
   {
@@ -1629,7 +1792,7 @@
    "hold_3s_pct": 49,
    "full_watch_pct": 3.5,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1641,13 +1804,13 @@
    "likes": 10,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 470,
+   "collected_taipei": "2027-01-01 02:00",
+   "views": 471,
    "reach": 401,
    "saves": 12,
    "shares": 2,
-   "avg_watch_s": 10.25,
-   "hold_3s_pct": 53.6
+   "avg_watch_s": 10.3,
+   "hold_3s_pct": 53.7
   },
   {
    "platform": "facebook",
@@ -1661,7 +1824,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 0.89
   },
@@ -1683,7 +1846,7 @@
    "hold_3s_pct": 36,
    "full_watch_pct": 0.7,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -1697,7 +1860,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 11.26
   },
@@ -1711,7 +1874,7 @@
    "likes": 3,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 115,
    "reach": 106,
    "saves": 1,
@@ -1731,7 +1894,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 4.58
   },
@@ -1743,13 +1906,13 @@
    "link": "https://www.youtube.com/shorts/0TwArn3xUk0",
    "media_type": "short",
    "duration_s": 42,
-   "views": 1067,
+   "views": 1068,
    "likes": 8,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 26,
-   "full_watch_pct": 63.75,
+   "full_watch_pct": 63.66,
    "shares": 8
   },
   {
@@ -1770,7 +1933,7 @@
    "hold_3s_pct": 40,
    "full_watch_pct": 4.15,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -1784,7 +1947,7 @@
    "likes": 19,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 16,
    "full_watch_pct": 52.75,
    "shares": 4
@@ -1797,17 +1960,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7719004851048418612",
    "media_type": "video",
    "duration_s": 31.8,
-   "views": 453,
-   "reach": 451,
+   "views": 454,
+   "reach": 453,
    "likes": 20,
    "comments": 1,
    "shares": 2,
    "saves": 7,
-   "avg_watch_s": 7.65,
+   "avg_watch_s": 7.63,
    "hold_3s_pct": 44,
-   "full_watch_pct": 2.71,
+   "full_watch_pct": 2.7,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -1821,7 +1984,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 15.16
   },
@@ -1835,7 +1998,7 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 213,
    "reach": 83,
    "saves": 2,
@@ -1851,7 +2014,7 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 204,
    "reach": 76,
    "saves": 0,
@@ -1865,13 +2028,13 @@
    "link": "https://www.youtube.com/shorts/Z_DtMTjk0vE",
    "media_type": "short",
    "duration_s": 51,
-   "views": 1210,
+   "views": 1212,
    "likes": 10,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 21,
-   "full_watch_pct": 41.38,
+   "full_watch_pct": 41.35,
    "shares": 3
   },
   {
@@ -1892,7 +2055,7 @@
    "hold_3s_pct": 62,
    "full_watch_pct": 2.41,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1904,7 +2067,7 @@
    "likes": 21,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1254,
    "reach": 1145,
    "saves": 6,
@@ -1924,7 +2087,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 3.64
   },
@@ -1938,7 +2101,7 @@
    "likes": 10,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 328,
    "reach": 130,
    "saves": 2,
@@ -1956,9 +2119,9 @@
    "likes": 23,
    "comments": 1,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 24,
-   "full_watch_pct": 51.56,
+   "full_watch_pct": 51.65,
    "shares": 2
   },
   {
@@ -1970,16 +2133,16 @@
    "media_type": "video",
    "duration_s": 47.27,
    "views": 476,
-   "reach": 475,
+   "reach": 476,
    "likes": 18,
    "comments": 0,
    "shares": 1,
    "saves": 6,
-   "avg_watch_s": 8.24,
+   "avg_watch_s": 8.23,
    "hold_3s_pct": 51,
    "full_watch_pct": 1.85,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -1991,7 +2154,7 @@
    "likes": 8,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 193,
    "reach": 157,
    "saves": 4,
@@ -2011,7 +2174,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 3.26
   },
@@ -2027,9 +2190,9 @@
    "likes": 12,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 19,
-   "full_watch_pct": 60.43,
+   "full_watch_pct": 60.4,
    "shares": 3
   },
   {
@@ -2041,16 +2204,16 @@
    "media_type": "video",
    "duration_s": 31.6,
    "views": 379,
-   "reach": 377,
+   "reach": 378,
    "likes": 15,
    "comments": 1,
    "shares": 1,
    "saves": 6,
-   "avg_watch_s": 5.49,
+   "avg_watch_s": 5.48,
    "hold_3s_pct": 40,
-   "full_watch_pct": 2.23,
+   "full_watch_pct": 2.22,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -2064,7 +2227,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 8.48
   },
@@ -2078,7 +2241,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 179,
    "reach": 69,
    "saves": 2,
@@ -2092,13 +2255,13 @@
    "link": "https://www.youtube.com/shorts/8v1Yajlm3V4",
    "media_type": "short",
    "duration_s": 44,
-   "views": 1355,
+   "views": 1356,
    "likes": 12,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 17,
-   "full_watch_pct": 39.5,
+   "full_watch_pct": 39.47,
    "shares": 1
   },
   {
@@ -2109,7 +2272,7 @@
    "link": "https://www.tiktok.com/@eop_english/video/7718264267010526470",
    "media_type": "video",
    "duration_s": 43.1,
-   "views": 377,
+   "views": 379,
    "reach": 377,
    "likes": 13,
    "comments": 0,
@@ -2119,7 +2282,7 @@
    "hold_3s_pct": 49,
    "full_watch_pct": 1.81,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -2131,7 +2294,7 @@
    "likes": 35,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1252,
    "reach": 1121,
    "saves": 6,
@@ -2151,7 +2314,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 0.5
   },
@@ -2163,13 +2326,13 @@
    "link": "https://www.youtube.com/shorts/rB9f3FlcScY",
    "media_type": "short",
    "duration_s": 31,
-   "views": 1161,
+   "views": 1162,
    "likes": 20,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 15,
-   "full_watch_pct": 50.7,
+   "full_watch_pct": 50.71,
    "shares": 0
   },
   {
@@ -2180,7 +2343,7 @@
    "link": "https://www.tiktok.com/@eop_english/video/7718262779450281222",
    "media_type": "video",
    "duration_s": 30.46,
-   "views": 343,
+   "views": 344,
    "reach": 343,
    "likes": 13,
    "comments": 0,
@@ -2190,7 +2353,7 @@
    "hold_3s_pct": 43,
    "full_watch_pct": 2.24,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -2204,7 +2367,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 8.12
   },
@@ -2218,7 +2381,7 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 322,
    "reach": 121,
    "saves": 4,
@@ -2234,7 +2397,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 245,
    "reach": 86,
    "saves": 0,
@@ -2248,13 +2411,13 @@
    "link": "https://www.youtube.com/shorts/2UD3UygtGgs",
    "media_type": "short",
    "duration_s": 47,
-   "views": 1258,
+   "views": 1260,
    "likes": 22,
    "comments": 1,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 22,
-   "full_watch_pct": 47.94,
+   "full_watch_pct": 47.91,
    "shares": 6
   },
   {
@@ -2265,17 +2428,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7717984787436145926",
    "media_type": "video",
    "duration_s": 46.68,
-   "views": 451,
-   "reach": 450,
+   "views": 453,
+   "reach": 451,
    "likes": 18,
    "comments": 1,
    "shares": 2,
    "saves": 8,
-   "avg_watch_s": 8.56,
+   "avg_watch_s": 8.55,
    "hold_3s_pct": 57,
    "full_watch_pct": 1.87,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -2289,7 +2452,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 11.28
   },
@@ -2303,7 +2466,7 @@
    "likes": 26,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1250,
    "reach": 1121,
    "saves": 9,
@@ -2319,13 +2482,13 @@
    "link": "https://www.youtube.com/shorts/mc4nPP2ta24",
    "media_type": "short",
    "duration_s": 31,
-   "views": 1275,
+   "views": 1277,
    "likes": 27,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 22,
-   "full_watch_pct": 71.51,
+   "full_watch_pct": 71.43,
    "shares": 0
   },
   {
@@ -2346,7 +2509,7 @@
    "hold_3s_pct": 40,
    "full_watch_pct": 2.06,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -2360,7 +2523,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 5.13
   },
@@ -2374,7 +2537,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 267,
    "reach": 90,
    "saves": 1,
@@ -2390,7 +2553,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 235,
    "reach": 83,
    "saves": 1,
@@ -2406,7 +2569,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 226,
    "reach": 82,
    "saves": 0,
@@ -2424,7 +2587,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 3.52
   },
@@ -2436,11 +2599,11 @@
    "link": "https://www.youtube.com/shorts/S0qTj4YYY-8",
    "media_type": "short",
    "duration_s": 45,
-   "views": 1302,
+   "views": 1304,
    "likes": 14,
    "comments": 1,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 22,
    "full_watch_pct": 48.93,
    "shares": 7
@@ -2463,7 +2626,7 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 6.74,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -2475,7 +2638,7 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 188,
    "reach": 157,
    "saves": 3,
@@ -2495,7 +2658,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 14.11
   },
@@ -2507,11 +2670,11 @@
    "link": "https://www.youtube.com/shorts/JWINtCMlaO4",
    "media_type": "short",
    "duration_s": 31,
-   "views": 535,
+   "views": 537,
    "likes": 11,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 25,
    "full_watch_pct": 82.74,
    "shares": 3
@@ -2534,7 +2697,7 @@
    "hold_3s_pct": 47,
    "full_watch_pct": 1.53,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -2546,7 +2709,7 @@
    "likes": 5,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 330,
    "reach": 300,
    "saves": 4,
@@ -2566,7 +2729,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 3.82
   },
@@ -2578,11 +2741,11 @@
    "link": "https://www.youtube.com/shorts/0kvj_oJ7_70",
    "media_type": "short",
    "duration_s": 48,
-   "views": 1365,
+   "views": 1367,
    "likes": 14,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 22,
    "full_watch_pct": 47.51,
    "shares": 2
@@ -2605,7 +2768,7 @@
    "hold_3s_pct": 53,
    "full_watch_pct": 2.92,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -2617,7 +2780,7 @@
    "likes": 5,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 156,
    "reach": 140,
    "saves": 2,
@@ -2637,7 +2800,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 4.57
   },
@@ -2649,11 +2812,11 @@
    "link": "https://www.youtube.com/shorts/h-8ex6WnBZQ",
    "media_type": "short",
    "duration_s": 45,
-   "views": 1541,
+   "views": 1543,
    "likes": 17,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 21,
    "full_watch_pct": 48.21,
    "shares": 11
@@ -2676,7 +2839,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 3.47,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -2688,7 +2851,7 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 161,
    "reach": 141,
    "saves": 1,
@@ -2708,7 +2871,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 0
   },
@@ -2720,11 +2883,11 @@
    "link": "https://www.youtube.com/shorts/qn5JescN684",
    "media_type": "short",
    "duration_s": 56,
-   "views": 1340,
+   "views": 1342,
    "likes": 23,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 29,
    "full_watch_pct": 52.12,
    "shares": 7
@@ -2738,16 +2901,16 @@
    "media_type": "video",
    "duration_s": 55.33,
    "views": 331,
-   "reach": 330,
+   "reach": 331,
    "likes": 16,
    "comments": 0,
    "shares": 2,
    "saves": 3,
-   "avg_watch_s": 11.95,
+   "avg_watch_s": 11.93,
    "hold_3s_pct": 55,
-   "full_watch_pct": 4.16,
+   "full_watch_pct": 4.15,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -2759,7 +2922,7 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 171,
    "reach": 142,
    "saves": 2,
@@ -2779,7 +2942,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 8.73
   },
@@ -2791,11 +2954,11 @@
    "link": "https://www.youtube.com/shorts/1U3or1jVQJY",
    "media_type": "short",
    "duration_s": 50,
-   "views": 1454,
+   "views": 1455,
    "likes": 29,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 25,
    "full_watch_pct": 50.86,
    "shares": 14
@@ -2818,7 +2981,7 @@
    "hold_3s_pct": 55,
    "full_watch_pct": 2.33,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -2830,7 +2993,7 @@
    "likes": 4,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 157,
    "reach": 126,
    "saves": 2,
@@ -2850,7 +3013,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 5.05
   },
@@ -2872,7 +3035,7 @@
    "hold_3s_pct": 63,
    "full_watch_pct": 1.63,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -2882,11 +3045,11 @@
    "link": "https://www.youtube.com/shorts/LpycG9SYAiA",
    "media_type": "short",
    "duration_s": 41,
-   "views": 1358,
-   "likes": 19,
+   "views": 1359,
+   "likes": 20,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 16,
    "full_watch_pct": 40.33,
    "shares": 0
@@ -2901,7 +3064,7 @@
    "likes": 28,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1399,
    "reach": 1216,
    "saves": 8,
@@ -2921,7 +3084,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 7.78
   },
@@ -2933,11 +3096,11 @@
    "link": "https://www.youtube.com/shorts/svlNomUyVFw",
    "media_type": "short",
    "duration_s": 31,
-   "views": 1023,
+   "views": 1024,
    "likes": 12,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 15,
    "full_watch_pct": 51.03,
    "shares": 1
@@ -2960,7 +3123,7 @@
    "hold_3s_pct": 27,
    "full_watch_pct": 3.32,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -2970,11 +3133,11 @@
    "link": "https://www.youtube.com/shorts/wtiMzoo6_I4",
    "media_type": "short",
    "duration_s": 44,
-   "views": 1184,
+   "views": 1185,
    "likes": 16,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 26,
    "full_watch_pct": 60.04,
    "shares": 4
@@ -2997,7 +3160,7 @@
    "hold_3s_pct": 34,
    "full_watch_pct": 1.73,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3009,7 +3172,7 @@
    "likes": 8,
    "comments": 2,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 513,
    "reach": 457,
    "saves": 1,
@@ -3029,7 +3192,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 0
   },
@@ -3045,7 +3208,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 11.96
   },
@@ -3059,7 +3222,7 @@
    "likes": 3,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 169,
    "reach": 149,
    "saves": 0,
@@ -3079,7 +3242,7 @@
    "likes": 44,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 25,
    "full_watch_pct": 45.81,
    "shares": 13
@@ -3102,7 +3265,7 @@
    "hold_3s_pct": 61,
    "full_watch_pct": 3.36,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3114,7 +3277,7 @@
    "likes": 1,
    "comments": 1,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 174,
    "reach": 144,
    "saves": 2,
@@ -3134,7 +3297,7 @@
    "likes": 7,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 10.81
   },
@@ -3148,7 +3311,7 @@
    "likes": 3,
    "comments": 2,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 243,
    "reach": 196,
    "saves": 3,
@@ -3168,7 +3331,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 7.63
   },
@@ -3184,7 +3347,7 @@
    "likes": 10,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 17,
    "full_watch_pct": 33.6,
    "shares": 0
@@ -3207,7 +3370,7 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 0.79,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "facebook",
@@ -3221,7 +3384,7 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 6.43
   },
@@ -3237,7 +3400,7 @@
    "likes": 29,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 26,
    "full_watch_pct": 49.75,
    "shares": 7
@@ -3260,7 +3423,7 @@
    "hold_3s_pct": 47,
    "full_watch_pct": 2.95,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3272,7 +3435,7 @@
    "likes": 42,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1592,
    "reach": 1426,
    "saves": 16,
@@ -3292,7 +3455,7 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 8.4
   },
@@ -3308,7 +3471,7 @@
    "likes": 23,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 18,
    "full_watch_pct": 43.63,
    "shares": 0
@@ -3331,7 +3494,7 @@
    "hold_3s_pct": 32,
    "full_watch_pct": 3.41,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3343,7 +3506,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 191,
    "reach": 173,
    "saves": 1,
@@ -3363,7 +3526,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 6.63
   },
@@ -3379,7 +3542,7 @@
    "likes": 22,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 43,
    "full_watch_pct": 94.9,
    "shares": 3
@@ -3392,7 +3555,7 @@
    "link": "https://www.tiktok.com/@eop_english/video/7710201881137663252",
    "media_type": "video",
    "duration_s": 45,
-   "views": 190,
+   "views": 191,
    "reach": 190,
    "likes": 8,
    "comments": 0,
@@ -3402,7 +3565,7 @@
    "hold_3s_pct": 42,
    "full_watch_pct": 1.27,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3414,7 +3577,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 162,
    "reach": 149,
    "saves": 1,
@@ -3434,7 +3597,7 @@
    "likes": 7,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 9.2
   },
@@ -3450,7 +3613,7 @@
    "likes": 36,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 23,
    "full_watch_pct": 47.51,
    "shares": 7
@@ -3473,7 +3636,7 @@
    "hold_3s_pct": 51,
    "full_watch_pct": 4.55,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3485,7 +3648,7 @@
    "likes": 50,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1779,
    "reach": 1597,
    "saves": 11,
@@ -3505,7 +3668,7 @@
    "likes": 10,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 9.31
   },
@@ -3517,11 +3680,11 @@
    "link": "https://www.youtube.com/shorts/WJFc1v27_bY",
    "media_type": "short",
    "duration_s": 48,
-   "views": 1234,
+   "views": 1235,
    "likes": 27,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 28,
    "full_watch_pct": 59.23,
    "shares": 1
@@ -3544,7 +3707,7 @@
    "hold_3s_pct": 55,
    "full_watch_pct": 3.02,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3556,7 +3719,7 @@
    "likes": 3,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 236,
    "reach": 193,
    "saves": 2,
@@ -3576,7 +3739,7 @@
    "likes": 14,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 8.89
   },
@@ -3592,9 +3755,9 @@
    "likes": 29,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 23,
-   "full_watch_pct": 51.8,
+   "full_watch_pct": 51.72,
    "shares": 3
   },
   {
@@ -3615,7 +3778,7 @@
    "hold_3s_pct": 55,
    "full_watch_pct": 3.49,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3627,7 +3790,7 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 350,
    "reach": 264,
    "saves": 2,
@@ -3647,7 +3810,7 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 9.32
   },
@@ -3669,7 +3832,7 @@
    "hold_3s_pct": 58,
    "full_watch_pct": 3.92,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -3683,7 +3846,7 @@
    "likes": 32,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 22,
    "full_watch_pct": 48.37,
    "shares": 1
@@ -3698,7 +3861,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 218,
    "reach": 192,
    "saves": 3,
@@ -3718,7 +3881,7 @@
    "likes": 6,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 9.56
   },
@@ -3730,17 +3893,17 @@
    "link": "https://www.tiktok.com/@eop_english/video/7708323279743847701",
    "media_type": "video",
    "duration_s": 45.87,
-   "views": 24115,
-   "reach": 23877,
-   "likes": 513,
+   "views": 24314,
+   "reach": 24012,
+   "likes": 516,
    "comments": 2,
    "shares": 53,
    "saves": 218,
-   "avg_watch_s": 12.59,
+   "avg_watch_s": 12.57,
    "hold_3s_pct": 65,
-   "full_watch_pct": 4.09,
+   "full_watch_pct": 4.07,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -3750,11 +3913,11 @@
    "link": "https://www.youtube.com/shorts/Q1QUxSFlbyE",
    "media_type": "short",
    "duration_s": 46,
-   "views": 1525,
+   "views": 1527,
    "likes": 45,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 28,
    "full_watch_pct": 62.89,
    "shares": 5
@@ -3769,7 +3932,7 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 264,
    "reach": 217,
    "saves": 6,
@@ -3785,11 +3948,11 @@
    "link": "https://www.facebook.com/reel/1166361282616940/",
    "media_type": "reel",
    "duration_s": 45.88,
-   "views": 81630,
-   "likes": 1243,
+   "views": 81713,
+   "likes": 1245,
    "comments": 5,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 16.83
   },
@@ -3805,7 +3968,7 @@
    "likes": 8,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 46,
    "full_watch_pct": 107.94,
    "shares": 0
@@ -3828,7 +3991,7 @@
    "hold_3s_pct": 35,
    "full_watch_pct": 1.69,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3840,7 +4003,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 174,
    "reach": 142,
    "saves": 1,
@@ -3858,7 +4021,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 59,
    "reach": 46,
    "saves": 0,
@@ -3878,7 +4041,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 6.08
   },
@@ -3894,7 +4057,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 12.66
   },
@@ -3916,7 +4079,7 @@
    "hold_3s_pct": 31,
    "full_watch_pct": 2.03,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -3930,7 +4093,7 @@
    "likes": 7,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 27,
    "full_watch_pct": 63.95,
    "shares": 0
@@ -3947,9 +4110,9 @@
    "likes": 27,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 26,
-   "full_watch_pct": 55.64,
+   "full_watch_pct": 55.67,
    "shares": 1
   },
   {
@@ -3970,7 +4133,7 @@
    "hold_3s_pct": 56,
    "full_watch_pct": 5.77,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -3982,7 +4145,7 @@
    "likes": 40,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1482,
    "reach": 1290,
    "saves": 4,
@@ -4002,7 +4165,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 13.23
   },
@@ -4018,7 +4181,7 @@
    "likes": 35,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 29,
    "full_watch_pct": 61.92,
    "shares": 6
@@ -4041,7 +4204,7 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 9.12,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -4053,7 +4216,7 @@
    "likes": 44,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1616,
    "reach": 1453,
    "saves": 20,
@@ -4073,7 +4236,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 11.62
   },
@@ -4089,7 +4252,7 @@
    "likes": 22,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 25,
    "full_watch_pct": 71.65,
    "shares": 5
@@ -4103,16 +4266,16 @@
    "media_type": "video",
    "duration_s": 35.82,
    "views": 324,
-   "reach": 320,
+   "reach": 321,
    "likes": 11,
    "comments": 0,
    "shares": 2,
    "saves": 2,
-   "avg_watch_s": 6.19,
+   "avg_watch_s": 6.17,
    "hold_3s_pct": 44,
    "full_watch_pct": 2.49,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -4124,7 +4287,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 213,
    "reach": 193,
    "saves": 1,
@@ -4144,7 +4307,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 6.59
   },
@@ -4166,7 +4329,7 @@
    "hold_3s_pct": 58,
    "full_watch_pct": 3.39,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -4180,7 +4343,7 @@
    "likes": 42,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 29,
    "full_watch_pct": 52.9,
    "shares": 5
@@ -4195,7 +4358,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 290,
    "reach": 209,
    "saves": 3,
@@ -4215,7 +4378,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 12.02
   },
@@ -4237,7 +4400,7 @@
    "hold_3s_pct": 49,
    "full_watch_pct": 5.64,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -4251,7 +4414,7 @@
    "likes": 11,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 20,
    "full_watch_pct": 78.81,
    "shares": 0
@@ -4266,7 +4429,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 225,
    "reach": 182,
    "saves": 1,
@@ -4286,7 +4449,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 18.66
   },
@@ -4299,16 +4462,16 @@
    "media_type": "video",
    "duration_s": 47.23,
    "views": 356,
-   "reach": 345,
+   "reach": 346,
    "likes": 19,
    "comments": 0,
    "shares": 4,
    "saves": 8,
-   "avg_watch_s": 11.1,
+   "avg_watch_s": 11.07,
    "hold_3s_pct": 50,
-   "full_watch_pct": 5.46,
+   "full_watch_pct": 5.45,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -4322,7 +4485,7 @@
    "likes": 16,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 26,
    "full_watch_pct": 56.12,
    "shares": 2
@@ -4337,7 +4500,7 @@
    "likes": 49,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 1827,
    "reach": 1643,
    "saves": 12,
@@ -4357,7 +4520,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 10.71
   },
@@ -4379,7 +4542,7 @@
    "hold_3s_pct": 59,
    "full_watch_pct": 4.46,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -4393,7 +4556,7 @@
    "likes": 47,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 27,
    "full_watch_pct": 63.35,
    "shares": 7
@@ -4416,7 +4579,7 @@
    "hold_3s_pct": 60,
    "full_watch_pct": 3.62,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -4427,10 +4590,10 @@
    "media_type": "short",
    "duration_s": 51,
    "views": 1343,
-   "likes": 27,
+   "likes": 28,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 27,
    "full_watch_pct": 53.12,
    "shares": 2
@@ -4445,7 +4608,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 277,
    "reach": 222,
    "saves": 1,
@@ -4465,7 +4628,7 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 11.8
   },
@@ -4479,7 +4642,7 @@
    "likes": 6,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 275,
    "reach": 202,
    "saves": 2,
@@ -4499,7 +4662,7 @@
    "likes": 5,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 8.62
   },
@@ -4521,7 +4684,7 @@
    "hold_3s_pct": 40,
    "full_watch_pct": 4.06,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -4535,7 +4698,7 @@
    "likes": 12,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 25,
    "full_watch_pct": 59.48,
    "shares": 2
@@ -4550,7 +4713,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 166,
    "reach": 131,
    "saves": 0,
@@ -4570,7 +4733,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 11.15
   },
@@ -4586,7 +4749,7 @@
    "likes": 15,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 35,
    "full_watch_pct": 67.66,
    "shares": 1
@@ -4609,7 +4772,7 @@
    "hold_3s_pct": 48,
    "full_watch_pct": 7.04,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -4621,7 +4784,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 202,
    "reach": 163,
    "saves": 1,
@@ -4641,7 +4804,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 13.29
   },
@@ -4657,7 +4820,7 @@
    "likes": 16,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 32,
    "full_watch_pct": 81.26,
    "shares": 5
@@ -4680,7 +4843,7 @@
    "hold_3s_pct": 45,
    "full_watch_pct": 8.4,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -4692,7 +4855,7 @@
    "likes": 1,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 201,
    "reach": 179,
    "saves": 0,
@@ -4712,7 +4875,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 7.74
   },
@@ -4728,7 +4891,7 @@
    "likes": 23,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "avg_watch_s": 23,
    "full_watch_pct": 42.04,
    "shares": 2
@@ -4741,7 +4904,7 @@
    "link": "https://www.tiktok.com/@eop_english/video/7703942622389341460",
    "media_type": "video",
    "duration_s": 54.27,
-   "views": 545,
+   "views": 546,
    "reach": 529,
    "likes": 29,
    "comments": 1,
@@ -4751,7 +4914,7 @@
    "hold_3s_pct": 52,
    "full_watch_pct": 4.79,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "instagram",
@@ -4763,7 +4926,7 @@
    "likes": 13,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 437,
    "reach": 385,
    "saves": 2,
@@ -4783,7 +4946,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 9.02
   },
@@ -4805,7 +4968,7 @@
    "hold_3s_pct": 29,
    "full_watch_pct": 3.42,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
+   "collected_taipei": "2027-01-01 02:00"
   },
   {
    "platform": "youtube",
@@ -4815,13 +4978,13 @@
    "link": "https://www.youtube.com/shorts/gsTxdZzlZSc",
    "media_type": "short",
    "duration_s": 3,
-   "views": 52,
+   "views": 53,
    "likes": 0,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
-   "avg_watch_s": 5,
-   "full_watch_pct": 169.58,
+   "collected_taipei": "2027-01-01 02:00",
+   "avg_watch_s": 4,
+   "full_watch_pct": 165.16,
    "shares": 0
   },
   {
@@ -4834,7 +4997,7 @@
    "likes": 2,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 249,
    "reach": 157,
    "saves": 2,
@@ -4852,7 +5015,7 @@
    "likes": 4,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "views": 196,
    "reach": 169,
    "saves": 2,
@@ -4872,7 +5035,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 3.36
   },
@@ -4888,7 +5051,7 @@
    "likes": 0,
    "comments": 0,
    "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
+   "collected_taipei": "2027-01-01 02:00",
    "reach": "",
    "avg_watch_s": 7.75
   },
@@ -4904,10 +5067,10 @@
    "likes": 21,
    "comments": 0,
    "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
-   "avg_watch_s": 33,
-   "full_watch_pct": 60.05,
-   "shares": 4
+   "collected_taipei": "2027-01-01 02:00",
+   "avg_watch_s": 36,
+   "full_watch_pct": 65.33,
+   "shares": 1
   },
   {
    "platform": "tiktok",
@@ -4927,149 +5090,7 @@
    "hold_3s_pct": 40,
    "full_watch_pct": 6.48,
    "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
-  },
-  {
-   "platform": "youtube",
-   "id": "zQog4bFIWnU",
-   "published_taipei": "2026-11-01 18:01",
-   "title": "Let's hit the road 是什麼意思？「出發吧」英文怎麼說",
-   "link": "https://www.youtube.com/shorts/zQog4bFIWnU",
-   "media_type": "short",
-   "duration_s": 49,
-   "views": 1263,
-   "likes": 26,
-   "comments": 0,
-   "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
-   "avg_watch_s": 21,
-   "full_watch_pct": 44.59,
-   "shares": 1
-  },
-  {
-   "platform": "tiktok",
-   "id": "7703140917246430485",
-   "published_taipei": "2026-11-01 18:01",
-   "title": "我們該走了英文怎麼說？Let's hit the road＝該出發了，不是打馬路 🚗 聚餐散場就用它！留言說說你最常先說",
-   "link": "https://www.tiktok.com/@eop_english/video/7703140917246430485",
-   "media_type": "video",
-   "duration_s": 48.3,
-   "views": 725,
-   "reach": 657,
-   "likes": 40,
-   "comments": 0,
-   "shares": 5,
-   "saves": 19,
-   "avg_watch_s": 16.35,
-   "hold_3s_pct": 61,
-   "full_watch_pct": 4.99,
-   "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
-  },
-  {
-   "platform": "instagram",
-   "id": "17886712707623120",
-   "published_taipei": "2026-11-01 17:59",
-   "title": "📌 聚餐散場想先走，這 3 句英文存起來： Let’s hit the road.＝我們該走了、該出發了（不是「打馬路」",
-   "link": "https://www.instagram.com/reel/DfMdyAxyaVu/",
-   "media_type": "reel",
-   "likes": 45,
-   "comments": 0,
-   "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 1674,
-   "reach": 1535,
-   "saves": 21,
-   "shares": 10,
-   "avg_watch_s": 9.74,
-   "hold_3s_pct": 50.5
-  },
-  {
-   "platform": "facebook",
-   "id": "1951368406222395",
-   "published_taipei": "2026-11-01 17:59",
-   "title": "📌 聚餐散場想先走，這 3 句英文存起來： Let’s hit the road.＝我們該走了、該出發了（不是「打馬路」",
-   "link": "https://www.facebook.com/reel/1951368406222395/",
-   "media_type": "reel",
-   "duration_s": 48.32,
-   "views": 107,
-   "likes": 0,
-   "comments": 0,
-   "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "reach": "",
-   "avg_watch_s": 9.98
-  },
-  {
-   "platform": "youtube",
-   "id": "TJW55OFo3SY",
-   "published_taipei": "2026-11-01 17:50",
-   "title": "Give me a hand 是什麼意思？「幫我一下」英文怎麼說",
-   "link": "https://www.youtube.com/shorts/TJW55OFo3SY",
-   "media_type": "short",
-   "duration_s": 43,
-   "views": 1283,
-   "likes": 15,
-   "comments": 0,
-   "data_level": "analytics",
-   "collected_taipei": "2026-12-31 03:44",
-   "avg_watch_s": 15,
-   "full_watch_pct": 35.99,
-   "shares": 5
-  },
-  {
-   "platform": "tiktok",
-   "id": "7703138222817152276",
-   "published_taipei": "2026-11-01 17:50",
-   "title": "請同事幫忙英文怎麼說？Can you give me a hand?＝可以幫我一下嗎？不是把手給我 🙌 搬東西、整理東西",
-   "link": "https://www.tiktok.com/@eop_english/video/7703138222817152276",
-   "media_type": "video",
-   "duration_s": 42.5,
-   "views": 307,
-   "reach": 307,
-   "likes": 10,
-   "comments": 0,
-   "shares": 3,
-   "saves": 1,
-   "avg_watch_s": 6.47,
-   "hold_3s_pct": 49,
-   "full_watch_pct": 2.02,
-   "data_level": "api",
-   "collected_taipei": "2026-12-31 03:44"
-  },
-  {
-   "platform": "instagram",
-   "id": "18502114267097913",
-   "published_taipei": "2026-11-01 17:48",
-   "title": "Give me a hand 是要你把手給他？😅 give me a hand＝幫我一下（不是「把手給我」）。請別人出點",
-   "link": "https://www.instagram.com/reel/DfMckLvSw-G/",
-   "media_type": "reel",
-   "likes": 1,
-   "comments": 0,
-   "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "views": 202,
-   "reach": 175,
-   "saves": 1,
-   "shares": 3,
-   "avg_watch_s": 5.22,
-   "hold_3s_pct": 37.9
-  },
-  {
-   "platform": "facebook",
-   "id": "1816908916299933",
-   "published_taipei": "2026-11-01 17:48",
-   "title": "Give me a hand 是要你把手給他？😅 give me a hand＝幫我一下（不是「把手給我」）。請別人出點",
-   "link": "https://www.facebook.com/reel/1816908916299933/",
-   "media_type": "reel",
-   "duration_s": 42.52,
-   "views": 55,
-   "likes": 0,
-   "comments": 0,
-   "data_level": "insights",
-   "collected_taipei": "2026-12-31 03:44",
-   "reach": "",
-   "avg_watch_s": 8.04
+   "collected_taipei": "2027-01-01 02:00"
   }
  ]
 }
