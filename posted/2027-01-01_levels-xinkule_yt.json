@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-01_levels-xinkule_yt",
+ "kind": "video",
+ "publish_at": "2026-12-31 12:00",
+ "posted_at": "2026-12-31T12:01+08:00",
+ "links": {
+  "yt": "https://www.youtube.com/shorts/gXUQAT6SHIo"
+ },
+ "results": {
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"gXUQAT6SHIo\", \"url\": \"https://www.youtube.com/shorts/gXUQAT6SHIo\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798689715
+  }
+ }
+}
