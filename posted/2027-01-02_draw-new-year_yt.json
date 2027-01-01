@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-02_draw-new-year_yt",
+ "kind": "video",
+ "publish_at": "2027-01-01 12:00",
+ "posted_at": "2027-01-01T12:01+08:00",
+ "links": {
+  "yt": "https://www.youtube.com/shorts/G8QkjzzFvAA"
+ },
+ "results": {
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"G8QkjzzFvAA\", \"url\": \"https://www.youtube.com/shorts/G8QkjzzFvAA\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798776110
+  }
+ }
+}
