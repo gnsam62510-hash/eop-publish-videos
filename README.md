@@ -13,7 +13,7 @@ GitHub Actions（`.github/workflows/publish.yml`）每 5 分鐘看一次排隊�
 - **發完**：`posted/<slug>.json` 記下各平台連結，素材資料夾自動刪掉。
 - **出錯**：寫 `<slug>/FAILED.json`、開一個 GitHub issue（會寄信）、這輪標紅。不會自己重發，避免重複發文。修好後刪掉 FAILED.json，下一輪只補發失敗的平台。
 - **擋下來不發的情況**：AI 短劇排了 IG、AI 短劇 FB 文案沒有「AI 生成」、AI 畫的圖文說明欄沒有「圖片為 AI 生成」、平台不是 IG/FB/YouTube/TikTok（影片不發 Threads）、缺檔、比原定時間晚 3 小時以上。
-- **機器人只抓要發的影片**：機器人開工時只下載文字檔（約 10 MB），影片和圖片留在 GitHub 上，時間到了才把那一支的檔案抓下來（`scheduler.py` 的 `bring`，抓不到就改用網址發）。以前每次開工都抓全部影片和全部歷史（2027/1/2 是 8 GB、4 分鐘，GitHub 免費機器的硬碟是 14 GB）。自己電腦上的完整倉庫照舊，不受影響。
+- **機器人只抓要發的影片**：機器人開工時只下載文字檔（約 10 MB），影片和圖片留在 GitHub 上，時間到了才把那一支的檔案抓下來（`scheduler.py` 的 `bring`，抓不到就改用網址發）。以前每次開工都抓全部影片和全部歷史（2027/1/2 是 8 GB、4 分鐘，而且影片越多越久）；在 GitHub 的機器上實測，現在 2 秒、12 MB，抓一支影片 1 秒。自己電腦上的完整倉庫照舊，不受影響。
 - **連線檢查**：push 任何檔案到 `requests/`，機器人會跑三個平台的不發文檢查，結果寫在 `status/last_check.json`。
 - **金鑰**：只有一個 GitHub Secret `EOP_PUBLISH_SECRETS`（JSON），由 `tools/ci_env.py` 拆開並在紀錄中遮蔽。
 

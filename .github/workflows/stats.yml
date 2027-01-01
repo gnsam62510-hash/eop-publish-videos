@@ -31,7 +31,7 @@ jobs:
         with:
           # Slim: only the texts come along (about 10 MB). The films and pictures of an item are fetched when its time has
           # come (scheduler.py, bring; this job never needs them). With all of them the robot needed 8 GB and 4 minutes before it could start,
-          # and it has 14 GB.
+          # and more with every new video.
           filter: blob:none
           sparse-checkout-cone-mode: false
           sparse-checkout: |
