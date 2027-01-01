@@ -27,6 +27,18 @@ jobs:
     concurrency: { group: check, cancel-in-progress: false }
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Slim: only the texts come along (about 10 MB). The films and pictures of an item are fetched when its time has
+          # come (scheduler.py, bring). With all of them the robot needed 8 GB and 4 minutes before it could start,
+          # and it has 14 GB.
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !*.mp4
+            !*.png
+            !*.jpg
+            !*.jpeg
       - name: 有沒有檢查要求
         id: req
         run: echo "check=$([ -n "$(ls requests 2>/dev/null)" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
@@ -53,7 +65,19 @@ jobs:
     concurrency: { group: publish, cancel-in-progress: false }
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
+        with:
+          fetch-depth: 0
+          # Slim: only the texts come along (about 10 MB). The films and pictures of an item are fetched when its time has
+          # come (scheduler.py, bring). With all of them the robot needed 8 GB and 4 minutes before it could start,
+          # and it has 14 GB.
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !*.mp4
+            !*.png
+            !*.jpg
+            !*.jpeg
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: 載入金鑰

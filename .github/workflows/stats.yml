@@ -28,6 +28,18 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Slim: only the texts come along (about 10 MB). The films and pictures of an item are fetched when its time has
+          # come (scheduler.py, bring; this job never needs them). With all of them the robot needed 8 GB and 4 minutes before it could start,
+          # and it has 14 GB.
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !*.mp4
+            !*.png
+            !*.jpg
+            !*.jpeg
       - name: 今天抓過了嗎
         id: due
         run: |

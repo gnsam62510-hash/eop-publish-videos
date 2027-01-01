@@ -22,6 +22,9 @@ Commands:
 After a successful post: posted/<slug>.json gets the links, the item folder is deleted.
 After a failure: <slug>/FAILED.json is written (the item is never retried automatically, so nothing is
 posted twice), a GitHub issue is opened (GitHub e-mails the owner) and the run is marked failed.
+
+The robot's own checkout is slim (publish.yml, sparse-checkout): the films and pictures stay on GitHub, and those of one
+item are fetched by bring() when its time has come. A normal full clone works as before.
 """
 import datetime as dt, glob, json, os, re, subprocess, sys, time, urllib.request
 
@@ -53,6 +56,47 @@ def read(d, name):
     return open(os.path.join(d, name), encoding="utf-8").read()
 
 
+_slim = _tracked = None
+
+
+def slim():
+    """Is this the robot's checkout, without the films and pictures?"""
+    global _slim
+    if _slim is None:
+        r = subprocess.run(["git", "config", "--get", "core.sparseCheckout"], cwd=ROOT, capture_output=True, text=True)
+        _slim = r.stdout.strip() == "true"
+    return _slim
+
+
+def there(path):
+    """The file exists: on the disk, or (slim checkout) in the repository."""
+    global _tracked
+    if os.path.exists(path):
+        return True
+    if not slim():
+        return False
+    if _tracked is None:
+        r = subprocess.run(["git", "ls-files", "-z"], cwd=ROOT, capture_output=True, text=True)
+        _tracked = set(r.stdout.split("\0"))
+    return os.path.relpath(path, ROOT) in _tracked
+
+
+def bring(slug, waits=(0, 10, 40)):
+    """Slim checkout: fetch the films and pictures of this one item. If GitHub does not answer we go on without them:
+    every platform gets the address of the file anyway, and YouTube downloads it (youtube_publish.read_video)."""
+    if not slim():
+        return True
+    for w in waits:
+        time.sleep(w)
+        # "/slug/*" and not "/slug/": only a pattern for the files themselves wins over "!*.mp4"
+        r = subprocess.run(["git", "-c", "core.sparseCheckoutCone=false", "sparse-checkout", "add", f"/{slug}/*"], cwd=ROOT,
+                           capture_output=True, text=True)
+        if r.returncode == 0:
+            return True
+    print(f"{slug}: 影片或圖片沒有先抓下來，改用網址發（{r.stderr.strip()[-300:]}）", flush=True)
+    return False
+
+
 def problems(slug, d, job):
     """Brand rules Alex set. Any problem -> the item is not posted."""
     p = []
@@ -65,7 +109,7 @@ def problems(slug, d, job):
         if not 1 <= len(imgs) <= 5:
             p.append(f"限時動態一次 1–5 張，現在 {len(imgs)} 張")
         for i in imgs:
-            if not i.lower().endswith((".jpg", ".jpeg")) or not os.path.exists(os.path.join(d, i)):
+            if not i.lower().endswith((".jpg", ".jpeg")) or not there(os.path.join(d, i)):
                 p.append(f"缺圖或不是 JPEG：{i}")
         if job.get("platforms", ["ig"]) != ["ig"]:
             p.append("限時動態只發 IG")
@@ -75,7 +119,7 @@ def problems(slug, d, job):
         if not 2 <= len(imgs) <= 10:
             p.append(f"圖文要 2–10 張，現在 {len(imgs)} 張")
         for i in imgs:
-            if not i.lower().endswith((".jpg", ".jpeg")) or not os.path.exists(os.path.join(d, i)):
+            if not i.lower().endswith((".jpg", ".jpeg")) or not there(os.path.join(d, i)):
                 p.append(f"缺圖或不是 JPEG：{i}")
         plats = job.get("platforms", ["ig"])
         if not plats or not set(plats) <= CAROUSEL_PLATFORMS:
@@ -120,7 +164,7 @@ def problems(slug, d, job):
     for k in ("video_url", "cover_url"):
         if not job.get(k, "").startswith(RAW + slug + "/"):
             p.append(f"{k} 要指向本倉庫的 {slug}/")
-        elif not os.path.exists(os.path.join(ROOT, job[k][len(RAW):])):
+        elif not there(os.path.join(ROOT, job[k][len(RAW):])):
             p.append(f"倉庫裡找不到 {job[k][len(RAW):]}")
     if "ai_generated" not in job:
         p.append("job.json 要寫 ai_generated: true/false")
@@ -324,6 +368,7 @@ def cmd_run():
         if p:
             fail(slug, d, job, p); any_fail = True; continue
         print(f"posting {slug} ({job.get('kind', 'video')}, due {job['publish_at']})", flush=True)
+        bring(slug)
         try:
             links, failed, res = {"carousel": post_carousel, "story": post_story}.get(job.get("kind"), post_video)(slug, d, job)
         except Exception as e:
@@ -334,7 +379,7 @@ def cmd_run():
         json.dump({"slug": slug, "kind": job.get("kind", "video"), "publish_at": job["publish_at"],
                    "posted_at": now().isoformat(timespec="minutes"), "links": links, "results": res},
                   open(os.path.join(ROOT, "posted", slug + ".json"), "w"), ensure_ascii=False, indent=1)
-        subprocess.run(["git", "rm", "-rq", "--", slug], cwd=ROOT, check=False)
+        subprocess.run(["git", "rm", "-rq", "--sparse", "--", slug], cwd=ROOT, check=False)
         subprocess.run(["rm", "-rf", "--", d], check=False)
         print(json.dumps({"posted": slug, "links": links}, ensure_ascii=False), flush=True)
     return 1 if any_fail else 0
