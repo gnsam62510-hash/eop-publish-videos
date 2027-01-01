@@ -1,0 +1,28 @@
+{
+ "slug": "2027-01-01_ig-still-working-on-that-threads",
+ "kind": "carousel",
+ "publish_at": "2027-01-01 21:00",
+ "posted_at": "2027-01-01T21:07+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/Dhp3YtyCSk7/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122198358956660299",
+  "tiktok": "publish_id p_pub_url~v2.7725824161578518548（TikTok 還在處理，連結稍後才有）"
+ },
+ "results": {
+  "ig": {
+   "id": "18129651935514435",
+   "link": "https://www.instagram.com/p/Dhp3YtyCSk7/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122198358956660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122198358956660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7725824161578518548",
+   "link": "publish_id p_pub_url~v2.7725824161578518548（TikTok 還在處理，連結稍後才有）",
+   "ok": true
+  }
+ }
+}
