@@ -1,0 +1,31 @@
+{
+ "slug": "2027-01-01_redpen-new-year",
+ "kind": "video",
+ "publish_at": "2027-01-01 18:00",
+ "posted_at": "2027-01-01T18:06+08:00",
+ "links": {
+  "fb": "https://www.facebook.com/reel/2800442940421926/",
+  "yt": "https://www.youtube.com/shorts/pT17PzM4Cjs",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7725778298478841140"
+ },
+ "results": {
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"2800442940421926\", \"ai_label\": \"sent\", \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/2800442940421926/\"}",
+   "stderr": "",
+   "at": 1798797938
+  },
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"pT17PzM4Cjs\", \"url\": \"https://www.youtube.com/shorts/pT17PzM4Cjs\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798797940
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7725778121378646068\", \"raw\": {\"share_id\": \"v_pub_url~v2.7725778121378646068\"}}",
+   "stderr": "",
+   "at": 1798797941
+  }
+ }
+}
