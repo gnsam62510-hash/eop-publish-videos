@@ -13,12 +13,14 @@ Usage:
       --fb-caption-file fb.txt [--fb-title "..."] [--ig-normal] [--ai-generated] [--only ig|fb] [--dry-run]
 Prints one JSON line per platform: {"platform":..,"id":..,"permalink":..} or {"error":..}.
 """
-import argparse, json, os, sys, time, urllib.parse, urllib.request
+import argparse, json, mimetypes, os, sys, time, urllib.parse, urllib.request, uuid
 
 V = "v26.0"
 PAGE_ID = "536983366160288"          # EOP 線上英文家教
 IG_ID = "17841471492406521"          # eop_english
 G = f"https://graph.facebook.com/{V}"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+RAW = "https://raw.githubusercontent.com/gnsam62510-hash/eop-publish-videos/main/"
 
 
 def env_token():
@@ -39,6 +41,23 @@ def call(method, url, params=None, headers=None, data=None):
     except urllib.error.HTTPError as e:
         body = e.read().decode(errors="replace")
         raise RuntimeError(f"HTTP {e.code} {method} {url.split('?')[0]}: {body[:500]}") from None
+
+
+def local_file(url):
+    """Queued pictures and videos lie in this repo's own checkout: the path of the file behind `url`, or None.
+    Facebook normally fetches a file from its public GitHub address. On 2026-12-28 it could not (code 324,
+    "Missing or invalid image file", at 11:04, 11:44 and 11:49, while the same 7 pictures were fine), so when
+    that fails we hand over the file itself."""
+    if url.startswith(RAW):
+        path = os.path.join(ROOT, urllib.parse.unquote(url[len(RAW):]))
+        if os.path.isfile(path):
+            return path
+    return None
+
+
+def warn(platform, text, error):
+    print(json.dumps({"platform": platform, "warning": text, "error": str(error)[:300]}, ensure_ascii=False),
+          file=sys.stderr, flush=True)
 
 
 def wait_container(cid, label, timeout=600):
@@ -94,6 +113,18 @@ def page_token():
     raise RuntimeError("system user cannot see the Page token")
 
 
+def rupload(vid, pt, headers, data=None):
+    req = urllib.request.Request(f"https://rupload.facebook.com/video-upload/{V}/{vid}", method="POST", data=data,
+                                 headers=dict({"Authorization": f"OAuth {pt}"}, **headers))
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            up = json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"rupload HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+    if not up.get("success"):
+        raise RuntimeError(f"rupload failed: {up}")
+
+
 def fb_reels_upload(a, pt, extra):
     """Meta's official Reels publishing flow (start -> hosted-file upload -> finish).
     Posts made by our app through the plain /{page}/videos endpoint (12/5-12/15) all stayed
@@ -102,15 +133,16 @@ def fb_reels_upload(a, pt, extra):
     header: works on GitHub Actions, but not behind the Claude proxy (see post_fb fallback)."""
     vid = call("POST", f"{G}/{PAGE_ID}/video_reels",
                {"upload_phase": "start", "access_token": pt})["video_id"]
-    req = urllib.request.Request(f"https://rupload.facebook.com/video-upload/{V}/{vid}", method="POST",
-                                 headers={"Authorization": f"OAuth {pt}", "file_url": a.video_url})
     try:
-        with urllib.request.urlopen(req, timeout=300) as r:
-            up = json.loads(r.read() or b"{}")
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"rupload HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
-    if not up.get("success"):
-        raise RuntimeError(f"rupload failed: {up}")
+        rupload(vid, pt, {"file_url": a.video_url})
+    except Exception as e:
+        path = local_file(a.video_url)
+        if not path:
+            raise
+        warn("facebook", "Facebook could not fetch the video, sending the file itself", e)
+        with open(path, "rb") as f:
+            data = f.read()
+        rupload(vid, pt, {"offset": "0", "file_size": str(len(data))}, data)
     params = {"upload_phase": "finish", "video_id": vid, "video_state": "PUBLISHED",
               "description": open(a.fb_caption_file, encoding="utf-8").read(), "access_token": pt}
     params.update(extra)
@@ -180,12 +212,31 @@ def post_fb(a):
     raise RuntimeError(f"FB video {vid} not published after 600s")
 
 
+def fb_photo(url, pt):
+    """Upload one photo without publishing it and return its id."""
+    params = {"published": "false", "access_token": pt}
+    try:
+        return call("POST", f"{G}/{PAGE_ID}/photos", dict(params, url=url))["id"]
+    except RuntimeError as e:
+        path = local_file(url)
+        if not path:
+            raise
+        warn("facebook", "Facebook could not fetch the picture, sending the file itself", e)
+    with open(path, "rb") as f:
+        data = f.read()
+    mark = uuid.uuid4().hex
+    kind = mimetypes.guess_type(path)[0] or "application/octet-stream"
+    body = (f'--{mark}\r\nContent-Disposition: form-data; name="source"; filename="{os.path.basename(path)}"\r\n'
+            f"Content-Type: {kind}\r\n\r\n").encode() + data + f"\r\n--{mark}--\r\n".encode()
+    return call("POST", f"{G}/{PAGE_ID}/photos", params,
+                headers={"Content-Type": f"multipart/form-data; boundary={mark}"}, data=body)["id"]
+
+
 def post_fb_photos(image_urls, caption):
     """One Facebook Page post with several photos (used for the IG carousels, 2026-12-23).
-    Each photo is first uploaded unpublished from its public URL, then one feed post attaches them all."""
+    Each photo is first uploaded unpublished, then one feed post attaches them all."""
     pt = page_token()
-    ids = [call("POST", f"{G}/{PAGE_ID}/photos", {"url": u, "published": "false", "access_token": pt})["id"]
-           for u in image_urls]
+    ids = [fb_photo(u, pt) for u in image_urls]
     r = call("POST", f"{G}/{PAGE_ID}/feed",
              {"message": caption, "attached_media": json.dumps([{"media_fbid": i} for i in ids]), "access_token": pt})
     link = None
