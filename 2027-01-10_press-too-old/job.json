@@ -7,8 +7,7 @@
  "platforms": [
   "fb",
   "ig",
-  "youtube",
-  "tiktok"
+  "youtube"
  ],
  "ig_caption_file": "ig_caption.txt",
  "first_comment_file": "first_comment.txt",

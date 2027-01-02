@@ -5,9 +5,7 @@
  "ai_generated": false,
  "series": "film-quiz",
  "platforms": [
-  "fb",
-  "ig",
-  "youtube"
+  "fb"
  ],
  "ig_caption_file": "ig_caption.txt",
  "first_comment_file": "first_comment.txt",
@@ -16,5 +14,5 @@
  "yt_desc_file": "yt_desc.txt",
  "yt_tags_file": "yt_tags.txt",
  "tiktok_caption_file": "tiktok_caption.txt",
- "publish_at": "2027-01-08 18:00"
+ "publish_at": "2027-05-04 18:00"
 }
