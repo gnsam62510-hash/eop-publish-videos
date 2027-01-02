@@ -1,0 +1,17 @@
+{
+ "slug": "2027-01-05_pov-be-right-with-you_yt",
+ "kind": "video",
+ "publish_at": "2027-01-02 12:00",
+ "posted_at": "2027-01-02T12:01+08:00",
+ "links": {
+  "yt": "https://www.youtube.com/shorts/acsFNUbBuVU"
+ },
+ "results": {
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"acsFNUbBuVU\", \"url\": \"https://www.youtube.com/shorts/acsFNUbBuVU\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798862508
+  }
+ }
+}
