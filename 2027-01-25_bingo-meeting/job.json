@@ -6,8 +6,6 @@
  "series": "film-quiz",
  "platforms": [
   "fb",
-  "ig",
-  "youtube",
   "tiktok"
  ],
  "ig_caption_file": "ig_caption.txt",
@@ -17,5 +15,5 @@
  "yt_desc_file": "yt_desc.txt",
  "yt_tags_file": "yt_tags.txt",
  "tiktok_caption_file": "tiktok_caption.txt",
- "publish_at": "2027-01-25 18:00"
+ "publish_at": "2027-05-24 18:00"
 }
