@@ -5,7 +5,6 @@
  "ai_generated": false,
  "series": "film-respond",
  "platforms": [
-  "ig",
   "fb",
   "tiktok"
  ],
@@ -16,5 +15,5 @@
  "yt_desc_file": "yt_desc.txt",
  "yt_tags_file": "yt_tags.txt",
  "tiktok_caption_file": "tiktok_caption.txt",
- "publish_at": "2027-01-29 18:00"
+ "publish_at": "2027-05-18 18:00"
 }
