@@ -1,0 +1,28 @@
+{
+ "slug": "2027-01-02_ig-what-makes-you-tick-threads",
+ "kind": "carousel",
+ "publish_at": "2027-01-02 11:00",
+ "posted_at": "2027-01-02T11:05+08:00",
+ "links": {
+  "ig": "https://www.instagram.com/p/DhrXi3Sjf3L/",
+  "fb": "https://www.facebook.com/122197489880660299/posts/122198410946660299",
+  "tiktok": "https://www.tiktok.com/@eop_english/photo/7726040822973598994"
+ },
+ "results": {
+  "ig": {
+   "id": "17906537781387217",
+   "link": "https://www.instagram.com/p/DhrXi3Sjf3L/",
+   "ok": true
+  },
+  "fb": {
+   "id": "536983366160288_122198410946660299",
+   "link": "https://www.facebook.com/122197489880660299/posts/122198410946660299",
+   "ok": true
+  },
+  "tiktok": {
+   "id": "p_pub_url~v2.7726040572045232146",
+   "link": "https://www.tiktok.com/@eop_english/photo/7726040822973598994",
+   "ok": true
+  }
+ }
+}
