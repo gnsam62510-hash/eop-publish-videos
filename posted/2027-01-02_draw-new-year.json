@@ -1,0 +1,24 @@
+{
+ "slug": "2027-01-02_draw-new-year",
+ "kind": "video",
+ "publish_at": "2027-01-02 18:00",
+ "posted_at": "2027-01-02T18:04+08:00",
+ "links": {
+  "fb": "https://www.facebook.com/reel/3137186326646806/",
+  "tiktok": "https://www.tiktok.com/@eop_english/video/7726148896967118086"
+ },
+ "results": {
+  "fb": {
+   "ok": true,
+   "stdout": "{\"platform\": \"facebook\", \"id\": \"3137186326646806\", \"ai_label\": null, \"method\": \"reels\", \"permalink\": \"https://www.facebook.com/reel/3137186326646806/\"}",
+   "stderr": "",
+   "at": 1798884224
+  },
+  "tiktok": {
+   "ok": true,
+   "stdout": "{\"ok\": true, \"publish_id\": \"v_pub_url~v2.7726148830181492788\", \"raw\": {\"share_id\": \"v_pub_url~v2.7726148830181492788\"}}",
+   "stderr": "",
+   "at": 1798884225
+  }
+ }
+}

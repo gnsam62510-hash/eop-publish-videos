@@ -1,0 +1,17 @@
+{
+ "slug": "2026-12-30_chat-wyd-tn_yt",
+ "kind": "video",
+ "publish_at": "2027-01-02 18:00",
+ "posted_at": "2027-01-02T18:03+08:00",
+ "links": {
+  "yt": "https://www.youtube.com/shorts/IkdFSFULxf4"
+ },
+ "results": {
+  "youtube": {
+   "ok": true,
+   "stdout": "{\"platform\": \"youtube\", \"id\": \"IkdFSFULxf4\", \"url\": \"https://www.youtube.com/shorts/IkdFSFULxf4\", \"privacy\": \"public\", \"upload_status\": \"uploaded\"}",
+   "stderr": "",
+   "at": 1798884193
+  }
+ }
+}
