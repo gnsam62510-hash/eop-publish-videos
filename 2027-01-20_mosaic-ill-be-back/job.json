@@ -5,8 +5,7 @@
  "ai_generated": false,
  "series": "film-quiz",
  "platforms": [
-  "fb",
-  "tiktok"
+  "fb"
  ],
  "ig_caption_file": "ig_caption.txt",
  "first_comment_file": "first_comment.txt",
